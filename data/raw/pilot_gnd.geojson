@@ -1,0 +1,233 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1103010",
+        "name_en": "Sedawatte",
+        "name_si": "\u0dc3\u0dda\u0daf\u0dc0\u0dad\u0dca\u0dad",
+        "name_ta": "\u0b9a\u0bc7\u0ba4\u0bb5\u0ba4\u0bcd\u0ba4",
+        "dsd_name": "Kolonnawa",
+        "district": "Colombo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.88,
+              6.942
+            ],
+            [
+              79.902,
+              6.942
+            ],
+            [
+              79.902,
+              6.956
+            ],
+            [
+              79.88,
+              6.956
+            ],
+            [
+              79.88,
+              6.942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1103020",
+        "name_en": "Wellampitiya",
+        "name_si": "\u0dc0\u0dd0\u0dbd\u0dca\u0dbd\u0db8\u0dca\u0db4\u0dd2\u0da7\u0dd2\u0dba",
+        "name_ta": "\u0bb5\u0bc6\u0bb2\u0bcd\u0bb2\u0bae\u0bcd\u0baa\u0bbf\u0b9f\u0bcd\u0b9f\u0bbf\u0baf",
+        "dsd_name": "Kolonnawa",
+        "district": "Colombo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.885,
+              6.932
+            ],
+            [
+              79.91,
+              6.932
+            ],
+            [
+              79.91,
+              6.945
+            ],
+            [
+              79.885,
+              6.945
+            ],
+            [
+              79.885,
+              6.932
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1103030",
+        "name_en": "Kotikawatta",
+        "name_si": "\u0d9a\u0ddc\u0da7\u0dd2\u0d9a\u0dcf\u0dc0\u0dad\u0dca\u0dad",
+        "name_ta": "\u0b95\u0bca\u0b9f\u0bcd\u0b9f\u0bbf\u0b95\u0bbe\u0bb5\u0ba4\u0bcd\u0ba4",
+        "dsd_name": "Kolonnawa",
+        "district": "Colombo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.905,
+              6.938
+            ],
+            [
+              79.935,
+              6.938
+            ],
+            [
+              79.935,
+              6.955
+            ],
+            [
+              79.905,
+              6.955
+            ],
+            [
+              79.905,
+              6.938
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1105010",
+        "name_en": "Kaduwela",
+        "name_si": "\u0d9a\u0da9\u0dd4\u0dc0\u0dd9\u0dbd",
+        "name_ta": "\u0b95\u0b9f\u0bc1\u0bb5\u0bc6\u0bb2",
+        "dsd_name": "Kaduwela",
+        "district": "Colombo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.96,
+              6.925
+            ],
+            [
+              80.005,
+              6.925
+            ],
+            [
+              80.005,
+              6.955
+            ],
+            [
+              79.96,
+              6.955
+            ],
+            [
+              79.96,
+              6.925
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1201010",
+        "name_en": "Kelaniya",
+        "name_si": "\u0d9a\u0dd0\u0dbd\u0dab\u0dd2\u0dba",
+        "name_ta": "\u0b95\u0bb3\u0ba9\u0bbf",
+        "dsd_name": "Kelaniya",
+        "district": "Gampaha"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.905,
+              6.952
+            ],
+            [
+              79.945,
+              6.952
+            ],
+            [
+              79.945,
+              6.975
+            ],
+            [
+              79.905,
+              6.975
+            ],
+            [
+              79.905,
+              6.952
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1202010",
+        "name_en": "Biyagama",
+        "name_si": "\u0db6\u0dd2\u0dba\u0d9c\u0db8",
+        "name_ta": "\u0baa\u0bbf\u0baf\u0b95\u0bae",
+        "dsd_name": "Biyagama",
+        "district": "Gampaha"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.945,
+              6.94
+            ],
+            [
+              79.995,
+              6.94
+            ],
+            [
+              79.995,
+              6.968
+            ],
+            [
+              79.945,
+              6.968
+            ],
+            [
+              79.945,
+              6.94
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

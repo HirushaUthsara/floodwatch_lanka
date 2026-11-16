@@ -1,0 +1,55 @@
+{
+  "title": "FloodWatch Lanka - Data Ingestion & Staging Manifest",
+  "timestamp": "2026-11-16T09:26:51Z",
+  "elapsed_seconds": 65.67,
+  "pilot_bbox": [
+    79.8,
+    6.8,
+    80.4,
+    7.2
+  ],
+  "calculation_crs": "EPSG:5235 (SLD99)",
+  "interchange_crs": "EPSG:4326 (WGS 84)",
+  "components": {
+    "sentinel1_sar": {
+      "directory": "data/raw/sentinel1",
+      "files": {
+        "june2024_vv_event": "s1_20240604_vv.tif",
+        "june2024_vh_event": "s1_20240604_vh.tif",
+        "june2024_vv_ref": "s1_20240523_vv.tif",
+        "may2016_vv_event": "s1_20160517_vv.tif",
+        "may2016_vv_ref": "s1_20160505_vv.tif"
+      },
+      "status": "READY"
+    },
+    "terrain_drainage": {
+      "directory": "data/raw/terrain",
+      "files": {
+        "dem": "copernicus_dem_30m.tif",
+        "slope": "slope_deg.tif",
+        "hand": "hand_30m.tif",
+        "jrc": "jrc_occurrence.tif"
+      },
+      "status": "READY"
+    },
+    "osm_infrastructure": {
+      "directory": "data/raw/osm",
+      "files": {
+        "roads": "kelani_roads.geojson",
+        "facilities": "kelani_facilities.geojson",
+        "meta": "osm_metadata.json"
+      },
+      "status": "READY"
+    },
+    "un_ocha_gnd": {
+      "directory": "data/raw/gnd",
+      "files": {
+        "all_gnd": "gnd_colombo_gampaha.geojson",
+        "floodplain_gnd": "gnd_kelani_floodplain.geojson",
+        "meta": "gnd_metadata.json"
+      },
+      "total_gnd_count": 1734,
+      "status": "READY"
+    }
+  }
+}

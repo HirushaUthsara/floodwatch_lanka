@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-11-16T09:26:51Z",
+  "source": "UN OCHA HDX Common Operational Datasets (COD-AB) Sri Lanka",
+  "license": "Creative Commons Attribution IGO (CC BY-IGO)",
+  "total_gnd_count": 1734,
+  "district_counts": {
+    "Colombo (LK11)": 557,
+    "Gampaha (LK12)": 1177
+  },
+  "files": {
+    "all_gnd_colombo_gampaha": "gnd_colombo_gampaha.geojson",
+    "kelani_floodplain_gnd": "gnd_kelani_floodplain.geojson",
+    "raw_attributes_cache": "colombo_gampaha_hdx_raw.json"
+  },
+  "schema_keys": [
+    "pcode",
+    "name_en",
+    "name_si",
+    "name_ta",
+    "dsd_name",
+    "district_name",
+    "area_sqkm",
+    "geometry"
+  ]
+}

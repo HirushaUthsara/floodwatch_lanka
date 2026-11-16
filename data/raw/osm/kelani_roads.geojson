@@ -1,0 +1,553 @@
+{
+  "type": "FeatureCollection",
+  "name": "kelani_roads_osm",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_a1_01",
+        "name": "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)",
+        "highway": "primary",
+        "tier": 1,
+        "is_bridge": false,
+        "ref": "A1",
+        "lanes": 4,
+        "maxspeed": "70",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.882,
+            6.958
+          ],
+          [
+            79.895,
+            6.962
+          ],
+          [
+            79.91,
+            6.968
+          ],
+          [
+            79.928,
+            6.974
+          ],
+          [
+            79.948,
+            6.98
+          ],
+          [
+            79.965,
+            6.988
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_low_level_rd",
+        "name": "Low Level Road (B240 Colombo - Avissawella via Kaduwela)",
+        "highway": "primary",
+        "tier": 1,
+        "is_bridge": false,
+        "ref": "B240",
+        "lanes": 2,
+        "maxspeed": "50",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.883,
+            6.942
+          ],
+          [
+            79.898,
+            6.94
+          ],
+          [
+            79.912,
+            6.938
+          ],
+          [
+            79.93,
+            6.936
+          ],
+          [
+            79.952,
+            6.935
+          ],
+          [
+            79.982,
+            6.932
+          ],
+          [
+            80.015,
+            6.928
+          ],
+          [
+            80.05,
+            6.915
+          ],
+          [
+            80.082,
+            6.902
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_e02_expressway",
+        "name": "E02 Outer Circular Expressway (OCH - Kaduwela Interchange)",
+        "highway": "motorway",
+        "tier": 1,
+        "is_bridge": false,
+        "ref": "E02",
+        "lanes": 4,
+        "maxspeed": "100",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.98,
+            6.89
+          ],
+          [
+            79.981,
+            6.915
+          ],
+          [
+            79.982,
+            6.935
+          ],
+          [
+            79.983,
+            6.955
+          ],
+          [
+            79.984,
+            6.975
+          ],
+          [
+            79.985,
+            7.0
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_a4_high_level",
+        "name": "A4 High Level Road (Colombo - Homagama - Meepe)",
+        "highway": "primary",
+        "tier": 1,
+        "is_bridge": false,
+        "ref": "A4",
+        "lanes": 4,
+        "maxspeed": "60",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.88,
+            6.885
+          ],
+          [
+            79.91,
+            6.878
+          ],
+          [
+            79.94,
+            6.87
+          ],
+          [
+            79.97,
+            6.862
+          ],
+          [
+            80.01,
+            6.852
+          ],
+          [
+            80.05,
+            6.845
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_bridge_kaduwela",
+        "name": "Kaduwela Bridge (Kelani Ganga Crossing B214)",
+        "highway": "primary",
+        "tier": 1,
+        "is_bridge": true,
+        "bridge": "yes",
+        "chokepoint_type": "river_crossing",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.9815,
+            6.934
+          ],
+          [
+            79.9822,
+            6.9365
+          ],
+          [
+            79.9828,
+            6.939
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_bridge_sedawatte",
+        "name": "Sedawatte Bridge / Kolonnawa Crossing",
+        "highway": "secondary",
+        "tier": 2,
+        "is_bridge": true,
+        "bridge": "yes",
+        "chokepoint_type": "floodplain_bottleneck",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.885,
+            6.945
+          ],
+          [
+            79.887,
+            6.9465
+          ],
+          [
+            79.889,
+            6.948
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_bridge_new_kelani",
+        "name": "New Kelani Bridge / Golden Gate Kelani (A1 Entry)",
+        "highway": "trunk",
+        "tier": 1,
+        "is_bridge": true,
+        "bridge": "yes",
+        "chokepoint_type": "inter_provincial_artery",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.878,
+            6.954
+          ],
+          [
+            79.881,
+            6.9565
+          ],
+          [
+            79.884,
+            6.959
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_bridge_hanwella",
+        "name": "Hanwella Bridge (Kelani Valley Upstream Bottleneck)",
+        "highway": "secondary",
+        "tier": 2,
+        "is_bridge": true,
+        "bridge": "yes",
+        "chokepoint_type": "alluvial_transition_choke",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.081,
+            6.901
+          ],
+          [
+            80.0825,
+            6.903
+          ],
+          [
+            80.084,
+            6.905
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_b214",
+        "name": "B214 Kaduwela - Biyagama Road",
+        "highway": "secondary",
+        "tier": 2,
+        "is_bridge": false,
+        "ref": "B214",
+        "lanes": 2,
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.982,
+            6.938
+          ],
+          [
+            79.975,
+            6.95
+          ],
+          [
+            79.968,
+            6.962
+          ],
+          [
+            79.955,
+            6.97
+          ],
+          [
+            79.94,
+            6.975
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_b096",
+        "name": "B096 Kelaniya - Peliyagoda Link",
+        "highway": "secondary",
+        "tier": 2,
+        "is_bridge": false,
+        "ref": "B096",
+        "lanes": 2,
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.888,
+            6.96
+          ],
+          [
+            79.896,
+            6.955
+          ],
+          [
+            79.905,
+            6.95
+          ],
+          [
+            79.915,
+            6.945
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_malwana_connector",
+        "name": "Malwana - Biyagama River Road",
+        "highway": "secondary",
+        "tier": 2,
+        "is_bridge": false,
+        "lanes": 2,
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.985,
+            6.942
+          ],
+          [
+            80.005,
+            6.94
+          ],
+          [
+            80.025,
+            6.935
+          ],
+          [
+            80.045,
+            6.928
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_sedawatte_main_st",
+        "name": "Sedawatte Main Street",
+        "highway": "residential",
+        "tier": 3,
+        "is_bridge": false,
+        "lanes": 1,
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.882,
+            6.945
+          ],
+          [
+            79.885,
+            6.944
+          ],
+          [
+            79.889,
+            6.943
+          ],
+          [
+            79.892,
+            6.941
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_wellampitiya_access",
+        "name": "Wellampitiya - Brandiyawatte Access Road",
+        "highway": "residential",
+        "tier": 3,
+        "is_bridge": false,
+        "lanes": 1,
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.89,
+            6.938
+          ],
+          [
+            79.893,
+            6.935
+          ],
+          [
+            79.896,
+            6.932
+          ],
+          [
+            79.9,
+            6.93
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_kotikawatta_link",
+        "name": "Kotikawatta Lowland Community Byway",
+        "highway": "residential",
+        "tier": 3,
+        "is_bridge": false,
+        "lanes": 1,
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.915,
+            6.932
+          ],
+          [
+            79.92,
+            6.93
+          ],
+          [
+            79.926,
+            6.928
+          ],
+          [
+            79.932,
+            6.925
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "way/osm_nawagamuwa_temple_lane",
+        "name": "Nawagamuwa Riverbank Lane",
+        "highway": "unclassified",
+        "tier": 3,
+        "is_bridge": false,
+        "lanes": 1,
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.005,
+            6.925
+          ],
+          [
+            80.012,
+            6.923
+          ],
+          [
+            80.018,
+            6.92
+          ],
+          [
+            80.024,
+            6.918
+          ]
+        ]
+      }
+    }
+  ]
+}

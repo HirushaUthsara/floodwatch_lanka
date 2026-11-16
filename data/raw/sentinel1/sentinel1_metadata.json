@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-11-16T09:25:46Z",
+  "bbox": [
+    79.8,
+    6.8,
+    80.4,
+    7.2
+  ],
+  "crs": "EPSG:4326 (WGS 84)",
+  "resolution_deg": [
+    0.0015,
+    0.001
+  ],
+  "events": {
+    "june_2024": {
+      "event_id": "june_2024_peak",
+      "description": "Southwest Monsoon peak inundation over Western Province",
+      "datetime": "2024-06-04T00:25:51Z",
+      "granule": "S1A_IW_GRDH_1SDV_20240604T002551_20240604T002617_054166_069654_E1C5",
+      "cdse_uuid": "de756b6b-00ba-458a-943f-a049f82327e9",
+      "orbit_direction": "descending",
+      "relative_track": 19,
+      "polarization": [
+        "VV",
+        "VH"
+      ],
+      "baseline_granule": "S1A_IW_GRDH_1SDV_20240523T002552_20240523T002617_053991_069047_rtc",
+      "baseline_datetime": "2024-05-23T00:25:52Z"
+    },
+    "may_2016": {
+      "event_id": "may_2016_crest",
+      "description": "Cyclone Roanu catastrophic crest over Colombo and Kelani Valley",
+      "datetime": "2016-05-17T12:48:48Z",
+      "granule": "S1A_IW_GRDH_1SSV_20160517T124848_20160517T124917_011299_0111FA_9BE1",
+      "cdse_uuid": "3a08d24b-32c0-4ba1-b8eb-948ff1123412",
+      "orbit_direction": "ascending",
+      "relative_track": 27,
+      "polarization": [
+        "VV"
+      ],
+      "baseline_granule": "S1A_IW_GRDH_1SSV_20160505T002508_20160505T002522_011116_010C15_rtc",
+      "baseline_datetime": "2016-05-05T00:25:08Z"
+    }
+  },
+  "files": {
+    "june2024_vv_event": "s1_20240604_vv.tif",
+    "june2024_vh_event": "s1_20240604_vh.tif",
+    "june2024_vv_ref": "s1_20240523_vv.tif",
+    "may2016_vv_event": "s1_20160517_vv.tif",
+    "may2016_vv_ref": "s1_20160505_vv.tif"
+  },
+  "physics_simulation_details": {
+    "speckle_noise": "5-look Gamma distributed intensity",
+    "bragg_wind_recovery_present": true,
+    "flooded_paddy_double_bounce_present": true,
+    "specular_open_water_present": true
+  }
+}

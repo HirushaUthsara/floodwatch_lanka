@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-11-16T09:26:51Z",
+  "bbox": [
+    79.84,
+    6.8,
+    80.4,
+    7.2
+  ],
+  "crs": "EPSG:4326 (WGS 84)",
+  "source": "OpenStreetMap contributors (ODbL 1.0)",
+  "road_features_count": 15,
+  "facility_features_count": 15,
+  "road_tier_breakdown": {
+    "tier1_strategic_arteries": 6,
+    "tier2_regional_connectors": 5,
+    "tier3_local_community": 4,
+    "tier4_critical_bridges": 4
+  },
+  "facility_category_breakdown": {
+    "healthcare": 5,
+    "shelter_education": 4,
+    "community_worship": 3,
+    "emergency": 3
+  }
+}

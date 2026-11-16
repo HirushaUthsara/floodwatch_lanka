@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-11-16T09:25:49Z",
+  "bbox": [
+    79.8,
+    6.8,
+    80.4,
+    7.2
+  ],
+  "crs": "EPSG:4326 (WGS 84)",
+  "source": "Copernicus GLO-30 30m Digital Elevation Model (AWS Public Dataset / ESA)",
+  "files": {
+    "dem_30m": "copernicus_dem_30m.tif",
+    "slope_deg": "slope_deg.tif",
+    "hand_30m": "hand_30m.tif",
+    "jrc_occurrence": "jrc_occurrence.tif"
+  },
+  "hand_zonation_criteria": {
+    "tier1_active_floodplain_m": "< 1.5m",
+    "tier2_moderate_floodplain_m": "1.5m - 3.0m",
+    "tier3_catastrophic_crest_m": "3.0m - 5.5m",
+    "upland_radar_shadow_cutoff_m": "> 5.5m"
+  }
+}

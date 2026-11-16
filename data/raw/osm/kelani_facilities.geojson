@@ -1,0 +1,332 @@
+{
+  "type": "FeatureCollection",
+  "name": "kelani_critical_facilities_osm",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_idh_angoda",
+        "name": "National Institute of Infectious Diseases (IDH Angoda)",
+        "name_si": "ජාතික බෝවන රෝග විද්‍යායතනය (IDH අංගොඩ)",
+        "name_ta": "தேசிய தொற்றுநோயியல் நிறுவனம் (IDH அங்கொட)",
+        "amenity": "hospital",
+        "category": "healthcare",
+        "capacity": "280 beds, Emergency isolation units",
+        "address": "Gothatuwa, Angoda",
+        "basin": "Kelani Ganga",
+        "emergency_helpline": "1990"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.924,
+          6.931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_national_hospital",
+        "name": "National Hospital of Sri Lanka (NHSL Colombo)",
+        "name_si": "කොළඹ ජාතික රෝහල",
+        "name_ta": "கொழும்பு தேசிய வைத்தியசாலை",
+        "amenity": "hospital",
+        "category": "healthcare",
+        "capacity": "3,400 beds, Level-1 Trauma Centre",
+        "address": "Regent Street, Colombo 10",
+        "basin": "Kelani Ganga",
+        "emergency_helpline": "1990"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.869,
+          6.919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_kelaniya_hospital",
+        "name": "Kelaniya Base Hospital",
+        "name_si": "කැලණිය මූලික රෝහල",
+        "name_ta": "களனி ஆதார வைத்தியசாலை",
+        "amenity": "hospital",
+        "category": "healthcare",
+        "capacity": "210 beds, Maternity & General",
+        "address": "Waragoda Road, Kelaniya",
+        "basin": "Kelani Ganga",
+        "emergency_helpline": "1990"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.918,
+          6.959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_nawagamuwa_hospital",
+        "name": "Nawagamuwa Regional Hospital",
+        "name_si": "නාවගමුව ප්‍රාදේශීය රෝහල",
+        "name_ta": "நாவகமுவ பிராந்திய வைத்தியசாலை",
+        "amenity": "hospital",
+        "category": "healthcare",
+        "capacity": "120 beds, OPD & Urgent Care",
+        "address": "Low Level Road, Nawagamuwa",
+        "basin": "Kelani Ganga",
+        "emergency_helpline": "1990"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.012,
+          6.924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_mulleriyawa_hospital",
+        "name": "Mulleriyawa Base Hospital (Colombo East)",
+        "name_si": "මුල්ලේරියාව මූලික රෝහල",
+        "name_ta": "முல்லேரியாவ ஆதார வைத்தியசாலை",
+        "amenity": "hospital",
+        "category": "healthcare",
+        "capacity": "180 beds",
+        "address": "Mulleriyawa New Town",
+        "basin": "Kelani Ganga",
+        "emergency_helpline": "1990"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.932,
+          6.925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_sedawatte_school",
+        "name": "Sedawatte Siddhartha Maha Vidyalaya (Evacuation Centre)",
+        "name_si": "සේදවත්ත සිද්ධාර්ථ මහා විද්‍යාලය",
+        "name_ta": "சேதவத்த சித்தார்த்த மகா வித்தியாலயம்",
+        "amenity": "school",
+        "category": "shelter_education",
+        "capacity": "Shelter for 650 displaced persons",
+        "address": "Sedawatte, Kolonnawa",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.885,
+          6.943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_wellampitiya_school",
+        "name": "Wellampitiya Sri Rahula Maha Vidyalaya",
+        "name_si": "වැල්ලම්පිටිය ශ්‍රී රාහුල මහා විද්‍යාලය",
+        "name_ta": "வெல்லம்பிட்டிய ஸ்ரீ ராகுல மகா வித்தியாலயம்",
+        "amenity": "school",
+        "category": "shelter_education",
+        "capacity": "Shelter for 800 displaced persons",
+        "address": "Avissawella Rd, Wellampitiya",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.894,
+          6.938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_kaduwela_college",
+        "name": "Kaduwela Central College",
+        "name_si": "කඩුවෙල මධ්‍ය මහා විද්‍යාලය",
+        "name_ta": "கடுவெல மத்திய மகா கல்லூரி",
+        "amenity": "school",
+        "category": "shelter_education",
+        "capacity": "Designated DMC Safe Haven (1,100 capacity)",
+        "address": "Kaduwela Town",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.978,
+          6.934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_kelaniya_presidents",
+        "name": "Kelaniya President's College",
+        "name_si": "කැලණිය ජනාධිපති විද්‍යාලය",
+        "name_ta": "களனி ஜனாதிபதி கல்லூரி",
+        "amenity": "school",
+        "category": "shelter_education",
+        "capacity": "Dry upland shelter (1,200 capacity)",
+        "address": "Waragoda, Kelaniya",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.912,
+          6.962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_kelaniya_temple",
+        "name": "Kelaniya Raja Maha Vihara (Historic Temple & Relief Haven)",
+        "name_si": "කැලණිය රජ මහා විහාරය",
+        "name_ta": "களனி ரஜ மகா விகாரை",
+        "amenity": "place_of_worship",
+        "category": "community_worship",
+        "capacity": "2,500 flood refugees on elevated temple grounds",
+        "address": "Kelaniya",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.921,
+          6.953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_nawagamuwa_devalaya",
+        "name": "Nawagamuwa Sri Sugathabimbaramaya & Devalaya",
+        "name_si": "නාවගමුව ඓතිහාසික දේවාලය",
+        "name_ta": "நாவகமுவ தேவாலயம்",
+        "amenity": "place_of_worship",
+        "category": "community_worship",
+        "capacity": "Dry plateau relief distribution site (900 capacity)",
+        "address": "Low Level Road, Nawagamuwa",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.015,
+          6.925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_st_seba_church",
+        "name": "St. Anne's Church Pilapitiya (Kelani Floodplain)",
+        "name_si": "ශාන්ත ආනා දේවස්ථානය පිළපිටිය",
+        "name_ta": "புனித அன்னாள் தேவாலயம் பிலப்பிட்டிய",
+        "amenity": "place_of_worship",
+        "category": "community_worship",
+        "capacity": "Community soup kitchen & safe hall (500 capacity)",
+        "address": "Pilapitiya, Kelaniya",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.905,
+          6.948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_wellampitiya_police",
+        "name": "Wellampitiya Police Station & Flood Incident Command",
+        "name_si": "වැල්ලම්පිටිය පොලිස් ස්ථානය",
+        "name_ta": "வெல்லம்பிட்டிய பொலிஸ் நிலையம்",
+        "amenity": "police",
+        "category": "emergency",
+        "capacity": "Rescue boat staging base",
+        "address": "Avissawella Rd, Wellampitiya",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.892,
+          6.937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_kolonnawa_fire",
+        "name": "Kolonnawa Municipal Fire & Rescue Station",
+        "name_si": "කොලොන්නාව ගිනි නිවන ඒකකය",
+        "name_ta": "கொலொன்னாவ தீயணைப்பு நிலையம்",
+        "emergency": "fire_station",
+        "category": "emergency",
+        "capacity": "4 rescue inflatables, 2 high-capacity dewatering pumps",
+        "address": "Kolonnawa Main Road",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.897,
+          6.933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "node/osm_kaduwela_police",
+        "name": "Kaduwela Police Division HQ",
+        "name_si": "කඩුවෙල පොලිස් ස්ථානය",
+        "name_ta": "கடுவெல பொலிஸ் நிலையம்",
+        "amenity": "police",
+        "category": "emergency",
+        "capacity": "Rapid deployment disaster unit",
+        "address": "Kaduwela Junction",
+        "basin": "Kelani Ganga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.979,
+          6.933
+        ]
+      }
+    }
+  ]
+}

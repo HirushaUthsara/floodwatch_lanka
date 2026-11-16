@@ -1,0 +1,187 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/hosp_idh",
+        "name": "IDH Infectious Diseases Hospital, Angoda",
+        "name:en": "IDH Infectious Diseases Hospital, Angoda",
+        "name:si": "\u0d85\u0d82\u0d9c\u0ddc\u0da9 \u0db6\u0ddd\u0dc0\u0db1 \u0dbb\u0ddd\u0d9c \u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dcf\u0dba\u0dad\u0db1\u0dba (IDH)",
+        "name:ta": "\u0b85\u0b99\u0bcd\u0b95\u0bca\u0b9f \u0ba4\u0bca\u0bb1\u0bcd\u0bb1\u0bc1\u0ba8\u0bcb\u0baf\u0bcd \u0bae\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0bb5\u0bae\u0ba9\u0bc8",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.925,
+          6.948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/hosp_kelaniya",
+        "name": "Kelaniya Base Hospital",
+        "name:en": "Kelaniya Base Hospital",
+        "name:si": "\u0d9a\u0dd0\u0dbd\u0dab\u0dd2\u0dba \u0db8\u0dd6\u0dbd\u0dd2\u0d9a \u0dbb\u0ddd\u0dc4\u0dbd",
+        "name:ta": "\u0b95\u0bb3\u0ba9\u0bbf \u0b86\u0ba4\u0bbe\u0bb0 \u0bb5\u0bc8\u0ba4\u0bcd\u0ba4\u0bbf\u0baf\u0b9a\u0bbe\u0bb2\u0bc8",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.922,
+          6.96
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/school_kolonnawa",
+        "name": "Kolonnawa Central College (Evacuation Camp)",
+        "name:en": "Kolonnawa Central College (Evacuation Camp)",
+        "name:si": "\u0d9a\u0ddc\u0dbd\u0ddc\u0db1\u0dca\u0db1\u0dcf\u0dc0 \u0db8\u0db0\u0dca\u200d\u0dba \u0db8\u0dc4\u0dcf \u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dcf\u0dbd\u0dba (\u0d86\u0db4\u0daf\u0dcf \u0d9a\u0db3\u0dc0\u0dd4\u0dbb)",
+        "name:ta": "\u0b95\u0bca\u0bb2\u0bca\u0ba9\u0bcd\u0ba9\u0bbe\u0bb5 \u0bae\u0ba4\u0bcd\u0ba4\u0bbf\u0baf \u0b95\u0bb2\u0bcd\u0bb2\u0bc2\u0bb0\u0bbf",
+        "amenity": "school"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.896,
+          6.947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/school_sedawatte",
+        "name": "Sedawatte Siddhartha Maha Vidyalaya",
+        "name:en": "Sedawatte Siddhartha Maha Vidyalaya",
+        "name:si": "\u0dc3\u0dda\u0daf\u0dc0\u0dad\u0dca\u0dad \u0dc3\u0dd2\u0daf\u0dca\u0db0\u0dcf\u0dbb\u0dca\u0dae \u0db8\u0dc4\u0dcf \u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dcf\u0dbd\u0dba",
+        "name:ta": "\u0b9a\u0bc7\u0ba4\u0bb5\u0ba4\u0bcd\u0ba4 \u0b9a\u0bbf\u0ba4\u0bcd\u0ba4\u0bbe\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4 \u0bae\u0b95\u0bbe \u0bb5\u0bbf\u0ba4\u0bcd\u0ba4\u0bbf\u0baf\u0bbe\u0bb2\u0baf\u0bae\u0bcd",
+        "amenity": "school"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.889,
+          6.948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/school_kaduwela",
+        "name": "Kaduwela Mahamaya Balika Vidyalaya",
+        "name:en": "Kaduwela Mahamaya Balika Vidyalaya",
+        "name:si": "\u0d9a\u0da9\u0dd4\u0dc0\u0dd9\u0dbd \u0db8\u0dc4\u0dcf\u0db8\u0dcf\u0dba\u0dcf \u0db6\u0dcf\u0dbd\u0dd2\u0d9a\u0dcf \u0dc0\u0dd2\u0daf\u0dca\u200d\u0dba\u0dcf\u0dbd\u0dba",
+        "name:ta": "\u0b95\u0b9f\u0bc1\u0bb5\u0bc6\u0bb2 \u0bae\u0b95\u0bbe\u0bae\u0bbe\u0baf\u0bbe \u0baa\u0bc6\u0ba3\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bbe\u0b9f\u0b9a\u0bbe\u0bb2\u0bc8",
+        "amenity": "school"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.981,
+          6.94
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/temple_kelaniya",
+        "name": "Kelaniya Raja Maha Vihara (Safe Haven)",
+        "name:en": "Kelaniya Raja Maha Vihara (Safe Haven)",
+        "name:si": "\u0d9a\u0dd0\u0dbd\u0dab\u0dd2\u0dba \u0dbb\u0da2\u0db8\u0dc4\u0dcf \u0dc0\u0dd2\u0dc4\u0dcf\u0dbb\u0dba",
+        "name:ta": "\u0b95\u0bb3\u0ba9\u0bbf \u0bb0\u0b9c \u0bae\u0b95\u0bbe \u0bb5\u0bbf\u0b95\u0bbe\u0bb0\u0bc8",
+        "amenity": "place_of_worship",
+        "religion": "buddhist"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.924,
+          6.953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/temple_sedawatte",
+        "name": "Sedawatte Sri Kalyanarama Viharaya",
+        "name:en": "Sedawatte Sri Kalyanarama Viharaya",
+        "name:si": "\u0dc3\u0dda\u0daf\u0dc0\u0dad\u0dca\u0dad \u0dc1\u0dca\u200d\u0dbb\u0dd3 \u0d9a\u0dbd\u0dca\u200d\u0dba\u0dcf\u0dab\u0dcf\u0dbb\u0dcf\u0db8 \u0dc0\u0dd2\u0dc4\u0dcf\u0dbb\u0dba",
+        "name:ta": "\u0b9a\u0bc7\u0ba4\u0bb5\u0ba4\u0bcd\u0ba4 \u0bb8\u0bcd\u0bb0\u0bc0 \u0b95\u0bb2\u0bcd\u0baf\u0bbe\u0ba3\u0bbe\u0bb0\u0bbe\u0bae \u0bb5\u0bbf\u0b95\u0bbe\u0bb0\u0bc8",
+        "amenity": "place_of_worship",
+        "religion": "buddhist"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.891,
+          6.946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/police_wellampitiya",
+        "name": "Wellampitiya Police Station",
+        "name:en": "Wellampitiya Police Station",
+        "name:si": "\u0dc0\u0dd0\u0dbd\u0dca\u0dbd\u0db8\u0dca\u0db4\u0dd2\u0da7\u0dd2\u0dba \u0db4\u0ddc\u0dbd\u0dd2\u0dc3\u0dca \u0dc3\u0dca\u0dae\u0dcf\u0db1\u0dba",
+        "name:ta": "\u0bb5\u0bc6\u0bb2\u0bcd\u0bb2\u0bae\u0bcd\u0baa\u0bbf\u0b9f\u0bcd\u0b9f\u0bbf\u0baf \u0baa\u0bca\u0bb2\u0bbf\u0bb8\u0bcd \u0ba8\u0bbf\u0bb2\u0bc8\u0baf\u0bae\u0bcd",
+        "amenity": "police"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.898,
+          6.944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/substation_kotikawatta",
+        "name": "Kotikawatta Primary Electrical Substation (CEB)",
+        "name:en": "Kotikawatta Primary Electrical Substation (CEB)",
+        "name:si": "\u0d9a\u0ddc\u0da7\u0dd2\u0d9a\u0dcf\u0dc0\u0dad\u0dca\u0dad \u0db4\u0dca\u200d\u0dbb\u0db0\u0dcf\u0db1 \u0dc0\u0dd2\u0daf\u0dd4\u0dbd\u0dd2 \u0d8b\u0db4\u0db4\u0ddc\u0dc5",
+        "name:ta": "\u0b95\u0bca\u0b9f\u0bcd\u0b9f\u0bbf\u0b95\u0bbe\u0bb5\u0ba4\u0bcd\u0ba4 \u0bae\u0bbf\u0ba9\u0bcd \u0ba4\u0bc1\u0ba3\u0bc8 \u0ba8\u0bbf\u0bb2\u0bc8\u0baf\u0bae\u0bcd",
+        "power": "substation"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.914,
+          6.947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "osm_id": "node/hosp_national",
+        "name": "Colombo National Hospital of Sri Lanka",
+        "name:en": "Colombo National Hospital of Sri Lanka",
+        "name:si": "\u0d9a\u0ddc\u0dc5\u0db9 \u0da2\u0dcf\u0dad\u0dd2\u0d9a \u0dbb\u0ddd\u0dc4\u0dbd",
+        "name:ta": "\u0b95\u0bca\u0bb4\u0bc1\u0bae\u0bcd\u0baa\u0bc1 \u0ba4\u0bc7\u0b9a\u0bbf\u0baf \u0bb5\u0bc8\u0ba4\u0bcd\u0ba4\u0bbf\u0baf\u0b9a\u0bbe\u0bb2\u0bc8",
+        "amenity": "hospital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.868,
+          6.918
+        ]
+      }
+    }
+  ]
+}
