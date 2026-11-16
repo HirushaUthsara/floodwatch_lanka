@@ -61,11 +61,14 @@ export const MapComponent: React.FC<MapComponentProps> = ({
         'esri-satellite': {
           type: 'raster',
           tiles: [
-            'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'
+            'https://mt0.google.com/vt/lyrs=s&x={x}&y={y}&z={z}',
+            'https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}',
+            'https://mt2.google.com/vt/lyrs=s&x={x}&y={y}&z={z}',
+            'https://mt3.google.com/vt/lyrs=s&x={x}&y={y}&z={z}'
           ],
           tileSize: 256,
-          maxzoom: 19,
-          attribution: 'Tiles &copy; Esri &mdash; Source: Esri, i-cubed, USDA, USGS, AEX, GeoEye, Getmapping, Aerogrid, IGN, IGP, UPR-EGP, and the GIS User Community'
+          maxzoom: 20,
+          attribution: 'Imagery &copy; Google Earth &mdash; Photorealistic 3D Globe'
         },
         'carto-dark': {
           type: 'raster',
