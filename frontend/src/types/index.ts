@@ -6,7 +6,27 @@ export type FloodEvent = 'june_2024' | 'may_2016';
 
 export type BasinId = 'all' | 'kelani' | 'kalu';
 
-export type CameraPreset = 'tactical_overhead' | 'perspective_3d' | 'delta_focus' | 'highland_focus';
+export type CameraPreset = 
+  | 'island'
+  | 'kelani'
+  | 'kalu'
+  | 'delta'
+  | 'tactical_overhead'
+  | 'perspective_3d'
+  | 'delta_focus'
+  | 'highland_focus';
+
+export interface FloodTooltipInfo {
+  x: number;
+  y: number;
+  stageName: string;
+  waterDepthM: number;
+  areaSqKm: number;
+  riskLevel: string;
+  basin: string;
+  affectedRoadKm: number;
+  affectedBridges: number;
+}
 
 export type BasemapId = 'satellite' | 'dark' | 'terrain';
 

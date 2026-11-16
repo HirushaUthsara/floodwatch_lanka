@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Language } from '../types';
 import { translations } from '../i18n/translations';
-import { Play, Pause, Waves, Route, AlertTriangle, Gauge } from 'lucide-react';
+import { Play, Pause, Waves, Gauge, AlertTriangle } from 'lucide-react';
 
 interface RiverStageSimulatorProps {
   language: Language;
@@ -27,45 +27,47 @@ export const RiverStageSimulator: React.FC<RiverStageSimulatorProps> = ({
   }, [isPlaying, currentStage, onStageChange]);
 
   const stages = [
-    { level: 0, label: t.stageNormal, height: "0.0m", roadsKm: 0.00, bridges: 0, areaSqkm: 1.30 },
-    { level: 1, label: t.stageAlert, height: "+1.5m", roadsKm: 0.44, bridges: 0, areaSqkm: 7.82 },
-    { level: 2, label: t.stageMinor, height: "+2.5m", roadsKm: 1.83, bridges: 1, areaSqkm: 9.64 },
-    { level: 3, label: t.stageMajor, height: "+4.0m", roadsKm: 5.12, bridges: 3, areaSqkm: 11.85 },
-    { level: 4, label: "Critical (+5.5m)", height: "+5.5m", roadsKm: 8.35, bridges: 4, areaSqkm: 13.73 }
+    { level: 0, label: t.stageNormal, height: "0.0m", depthLabel: "Normal (0.0m)", color: "from-sky-500 to-cyan-500", roadsKm: 0.00, bridges: 0, areaSqkm: 1.30 },
+    { level: 1, label: t.stageAlert, height: "+1.5m", depthLabel: "Alert (+1.5m)", color: "from-blue-500 to-cyan-600", roadsKm: 0.44, bridges: 0, areaSqkm: 7.82 },
+    { level: 2, label: t.stageMinor, height: "+2.5m", depthLabel: "Minor (+2.5m)", color: "from-amber-500 to-yellow-600", roadsKm: 1.83, bridges: 1, areaSqkm: 9.64 },
+    { level: 3, label: t.stageMajor, height: "+4.0m", depthLabel: "Major (+4.0m)", color: "from-orange-500 to-red-600", roadsKm: 5.12, bridges: 3, areaSqkm: 11.85 },
+    { level: 4, label: "Critical (+5.5m)", height: "+5.5m", depthLabel: "Critical (+5.5m)", color: "from-rose-600 to-red-700", roadsKm: 8.35, bridges: 4, areaSqkm: 13.73 }
   ];
 
   const currentInfo = stages[currentStage] || stages[0];
 
   return (
-    <div className="bg-navy-950/95 backdrop-blur-xl border border-navy-700/90 rounded-2xl p-3.5 shadow-2xl w-full max-w-lg select-none">
+    <div className="bg-slate-950/80 backdrop-blur-2xl border border-white/15 rounded-3xl p-3 sm:p-3.5 shadow-[0_20px_60px_rgba(0,0,0,0.85)] w-full max-w-lg select-none text-white">
       {/* Simulator Header */}
-      <div className="flex items-center justify-between pb-2.5 border-b border-navy-800">
+      <div className="flex items-center justify-between pb-2 border-b border-white/10">
         <div className="flex items-center space-x-2">
-          <Gauge size={16} className="text-cyan-400" />
-          <h3 className="text-xs font-bold tracking-tight text-white flex items-center space-x-1.5">
+          <div className="w-5 h-5 rounded-full bg-cyan-500/20 text-cyan-300 flex items-center justify-center">
+            <Gauge size={12} />
+          </div>
+          <span className="text-xs font-bold tracking-tight text-white flex items-center space-x-1.5">
             <span>{t.riverStageSimulator}</span>
-            <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-cyan-950 text-cyan-300 border border-cyan-800/60 font-mono">
-              EPSG:5235 Metric Engine
+            <span className="text-[9px] font-mono px-2 py-0.5 rounded-full bg-white/10 text-cyan-300 border border-white/10">
+              3D Extrusion Engine
             </span>
-          </h3>
+          </span>
         </div>
 
         <button
           onClick={() => setIsPlaying(!isPlaying)}
-          className={`flex items-center space-x-1 px-2.5 py-1 rounded-lg text-xs font-semibold transition-all ${
+          className={`flex items-center space-x-1.5 px-3 py-1 rounded-full text-[11px] font-bold transition-all shadow-sm ${
             isPlaying
-              ? 'bg-rose-600 text-white shadow-md shadow-rose-950/80 animate-pulse'
-              : 'bg-navy-850 hover:bg-navy-800 text-sky-400 border border-navy-700'
+              ? 'bg-rose-500 text-white animate-pulse'
+              : 'bg-white/10 hover:bg-white/15 text-cyan-300 border border-white/10'
           }`}
           title="Auto-step through flood wave progression"
         >
-          {isPlaying ? <Pause size={12} /> : <Play size={12} />}
-          <span className="text-[11px]">{isPlaying ? 'Pause Wave' : 'Simulate Wave'}</span>
+          {isPlaying ? <Pause size={11} /> : <Play size={11} />}
+          <span>{isPlaying ? 'Pause' : 'Play Wave'}</span>
         </button>
       </div>
 
-      {/* Stage Buttons & Interactive Stepper (5 stages) */}
-      <div className="mt-3 grid grid-cols-5 gap-1">
+      {/* Apple-style Segmented Stage Stepper */}
+      <div className="mt-2.5 grid grid-cols-5 gap-1.5">
         {stages.map((st) => {
           const isSelected = currentStage === st.level;
           return (
@@ -75,17 +77,16 @@ export const RiverStageSimulator: React.FC<RiverStageSimulatorProps> = ({
                 setIsPlaying(false);
                 onStageChange(st.level);
               }}
-              className={`p-1.5 rounded-xl text-left transition-all relative overflow-hidden ${
+              className={`py-1.5 px-1 rounded-2xl text-center transition-all relative overflow-hidden ${
                 isSelected
-                  ? 'bg-navy-800 border-2 border-sky-400 shadow-lg shadow-sky-950/50'
-                  : 'bg-navy-900/80 hover:bg-navy-850 border border-navy-800/80 text-slate-400 hover:text-slate-200'
+                  ? 'bg-gradient-to-b ' + st.color + ' text-white font-bold shadow-lg scale-105 ring-2 ring-white/40'
+                  : 'bg-white/5 hover:bg-white/10 border border-white/10 text-slate-400 hover:text-white'
               }`}
             >
-              <div className="flex items-center justify-between text-[10px] font-mono">
-                <span className="font-bold">{st.height}</span>
-                {isSelected && <span className="w-1.5 h-1.5 rounded-full bg-sky-400 animate-ping"></span>}
+              <div className="text-[10px] font-mono font-bold leading-none">
+                {st.height}
               </div>
-              <div className={`text-[10px] font-semibold mt-1 truncate ${isSelected ? 'text-white' : ''}`}>
+              <div className="text-[9px] font-medium mt-1 truncate">
                 {st.label.split(' ')[0]}
               </div>
             </button>
@@ -94,29 +95,29 @@ export const RiverStageSimulator: React.FC<RiverStageSimulatorProps> = ({
       </div>
 
       {/* Real-time Dynamic Exposure Telemetry */}
-      <div className="mt-3 pt-2.5 border-t border-navy-800/80 grid grid-cols-3 gap-2 text-center text-xs">
-        <div className="bg-navy-900/60 p-1.5 rounded-lg border border-navy-800/50">
-          <span className="text-[10px] text-slate-400 flex items-center justify-center space-x-1 mb-0.5">
-            <Waves size={11} className="text-sky-400" />
-            <span>Water Area</span>
+      <div className="mt-2.5 pt-2 border-t border-white/10 grid grid-cols-3 gap-2 text-center text-xs">
+        <div className="bg-white/5 p-1.5 rounded-2xl border border-white/5">
+          <span className="text-[9px] text-slate-400 flex items-center justify-center space-x-1 mb-0.5">
+            <Waves size={10} className="text-cyan-400" />
+            <span>3D Flood Area</span>
           </span>
-          <span className="font-bold font-mono text-sky-300">{currentInfo.areaSqkm.toFixed(2)} km²</span>
+          <span className="font-mono font-bold text-white text-xs">{currentInfo.areaSqkm.toFixed(2)} km²</span>
         </div>
 
-        <div className="bg-navy-900/60 p-1.5 rounded-lg border border-navy-800/50">
-          <span className="text-[10px] text-slate-400 flex items-center justify-center space-x-1 mb-0.5">
-            <Route size={11} className="text-rose-400" />
+        <div className="bg-white/5 p-1.5 rounded-2xl border border-white/5">
+          <span className="text-[9px] text-slate-400 flex items-center justify-center space-x-1 mb-0.5">
             <span>Severed Roads</span>
           </span>
-          <span className="font-bold font-mono text-rose-400">{currentInfo.roadsKm.toFixed(2)} km</span>
+          <span className="font-mono font-bold text-rose-300 text-xs">{currentInfo.roadsKm.toFixed(2)} km</span>
         </div>
 
-        <div className="bg-navy-900/60 p-1.5 rounded-lg border border-navy-800/50">
-          <span className="text-[10px] text-slate-400 flex items-center justify-center space-x-1 mb-0.5">
-            <AlertTriangle size={11} className="text-amber-400" />
-            <span>Cut Bridges</span>
+        <div className="bg-white/5 p-1.5 rounded-2xl border border-white/5">
+          <span className="text-[9px] text-slate-400 flex items-center justify-center space-x-1 mb-0.5">
+            <span>Severed Bridges</span>
           </span>
-          <span className="font-bold font-mono text-amber-400">{currentInfo.bridges} sites</span>
+          <span className={`font-mono font-bold text-xs ${currentInfo.bridges > 0 ? 'text-rose-400' : 'text-emerald-400'}`}>
+            {currentInfo.bridges} {currentInfo.bridges === 1 ? 'Bridge' : 'Bridges'}
+          </span>
         </div>
       </div>
     </div>

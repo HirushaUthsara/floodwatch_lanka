@@ -51,6 +51,7 @@ interface AnalyticsDrawerProps {
   gndList: GNDProperties[];
   riverGauges: RiverGaugeStation[];
   weatherFeed: WeatherTelemetry | null;
+  onClose?: () => void;
 }
 
 export const AnalyticsDrawer: React.FC<AnalyticsDrawerProps> = ({
@@ -71,6 +72,7 @@ export const AnalyticsDrawer: React.FC<AnalyticsDrawerProps> = ({
   gndList,
   riverGauges,
   weatherFeed,
+  onClose,
 }) => {
   const t = translations[language];
   const [activeTab, setActiveTab] = useState<'overview' | 'gauges' | 'roads' | 'weather'>('overview');
@@ -84,9 +86,9 @@ export const AnalyticsDrawer: React.FC<AnalyticsDrawerProps> = ({
   };
 
   return (
-    <div className="w-full md:w-96 lg:w-[420px] h-full bg-navy-950/95 backdrop-blur-xl border-r border-navy-700/80 flex flex-col z-20 shadow-2xl select-none overflow-hidden">
+    <div className="w-full md:w-96 lg:w-[410px] h-full bg-slate-950/85 backdrop-blur-2xl border border-white/15 rounded-3xl shadow-[0_25px_60px_rgba(0,0,0,0.9)] flex flex-col z-20 select-none overflow-hidden text-white">
       {/* Drawer Header */}
-      <div className="p-3.5 border-b border-navy-800 flex items-center justify-between shrink-0">
+      <div className="p-3.5 border-b border-white/10 flex items-center justify-between shrink-0">
         <div className="flex items-center space-x-2">
           <BarChart3 size={18} className="text-cyan-400" />
           <h2 className="font-bold text-sm tracking-tight text-white">
@@ -95,41 +97,53 @@ export const AnalyticsDrawer: React.FC<AnalyticsDrawerProps> = ({
         </div>
 
         {/* Navigation Tabs */}
-        <div className="flex items-center bg-navy-900 border border-navy-800 rounded-xl p-0.5 text-xs">
-          <button
-            onClick={() => setActiveTab('overview')}
-            className={`px-2 py-1 rounded-lg transition-colors font-medium ${
-              activeTab === 'overview' ? 'bg-sky-600 text-white' : 'text-slate-400 hover:text-slate-200'
-            }`}
-          >
-            Overview
-          </button>
-          <button
-            onClick={() => setActiveTab('gauges')}
-            className={`px-2 py-1 rounded-lg transition-colors font-medium flex items-center space-x-1 ${
-              activeTab === 'gauges' ? 'bg-cyan-600 text-white' : 'text-slate-400 hover:text-slate-200'
-            }`}
-          >
-            <Radio size={11} className="text-cyan-300" />
-            <span>Gauges</span>
-          </button>
-          <button
-            onClick={() => setActiveTab('roads')}
-            className={`px-2 py-1 rounded-lg transition-colors font-medium ${
-              activeTab === 'roads' ? 'bg-rose-600 text-white' : 'text-slate-400 hover:text-slate-200'
-            }`}
-          >
-            Arteries
-          </button>
-          <button
-            onClick={() => setActiveTab('weather')}
-            className={`px-2 py-1 rounded-lg transition-colors font-medium flex items-center space-x-1 ${
-              activeTab === 'weather' ? 'bg-indigo-600 text-white' : 'text-slate-400 hover:text-slate-200'
-            }`}
-          >
-            <CloudRain size={11} />
-            <span>Rain</span>
-          </button>
+        <div className="flex items-center space-x-1">
+          <div className="flex items-center bg-white/5 border border-white/10 rounded-full p-0.5 text-xs">
+            <button
+              onClick={() => setActiveTab('overview')}
+              className={`px-2 py-0.5 rounded-full transition-colors font-medium text-[11px] ${
+                activeTab === 'overview' ? 'bg-white/20 text-white font-bold' : 'text-slate-400 hover:text-slate-200'
+              }`}
+            >
+              Overview
+            </button>
+            <button
+              onClick={() => setActiveTab('gauges')}
+              className={`px-2 py-0.5 rounded-full transition-colors font-medium text-[11px] flex items-center space-x-1 ${
+                activeTab === 'gauges' ? 'bg-cyan-500/30 text-cyan-300 font-bold' : 'text-slate-400 hover:text-slate-200'
+              }`}
+            >
+              <Radio size={10} className="text-cyan-300" />
+              <span>Gauges</span>
+            </button>
+            <button
+              onClick={() => setActiveTab('roads')}
+              className={`px-2 py-0.5 rounded-full transition-colors font-medium text-[11px] ${
+                activeTab === 'roads' ? 'bg-rose-500/30 text-rose-300 font-bold' : 'text-slate-400 hover:text-slate-200'
+              }`}
+            >
+              Roads
+            </button>
+            <button
+              onClick={() => setActiveTab('weather')}
+              className={`px-2 py-0.5 rounded-full transition-colors font-medium text-[11px] flex items-center space-x-1 ${
+                activeTab === 'weather' ? 'bg-indigo-500/30 text-indigo-300 font-bold' : 'text-slate-400 hover:text-slate-200'
+              }`}
+            >
+              <CloudRain size={10} />
+              <span>Rain</span>
+            </button>
+          </div>
+
+          {onClose && (
+            <button
+              onClick={onClose}
+              className="p-1 rounded-full text-slate-400 hover:text-white hover:bg-white/10 transition-colors"
+              aria-label="Close Analytics Sheet"
+            >
+              <X size={15} />
+            </button>
+          )}
         </div>
       </div>
 

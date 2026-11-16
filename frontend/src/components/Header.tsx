@@ -7,14 +7,14 @@ import {
   PanelLeftClose, 
   PanelLeftOpen, 
   Layers, 
-  Radio, 
-  Compass, 
   History, 
-  Activity,
-  Satellite,
-  HelpCircle
+  Activity, 
+  Satellite, 
+  HelpCircle,
+  CloudRain,
+  MapPin,
+  Globe
 } from 'lucide-react';
-import { GodsEyeControls } from './GodsEyeControls';
 
 interface HeaderProps {
   language: Language;
@@ -33,6 +33,8 @@ interface HeaderProps {
   onToggleLayersPanel: () => void;
   orbitHUDOpen: boolean;
   onToggleOrbitHUD: () => void;
+  rainEnabled?: boolean;
+  onToggleRain?: () => void;
   onOpenGuide: () => void;
   onShare: () => void;
 }
@@ -54,192 +56,221 @@ export const Header: React.FC<HeaderProps> = ({
   onToggleLayersPanel,
   orbitHUDOpen,
   onToggleOrbitHUD,
+  rainEnabled = false,
+  onToggleRain,
   onOpenGuide,
   onShare,
 }) => {
   const t = translations[language];
 
   return (
-    <header className="h-16 bg-navy-950/95 backdrop-blur-md border-b border-navy-700/80 px-3 md:px-4 flex items-center justify-between z-30 shrink-0 select-none">
-      {/* Brand & Left Navigation */}
-      <div className="flex items-center space-x-2.5">
+    <div className="absolute top-3 inset-x-0 z-30 flex justify-center pointer-events-none px-3">
+      {/* Apple Dynamic Island Floating Navigation Pill */}
+      <header className="pointer-events-auto flex items-center space-x-2 sm:space-x-3 bg-slate-950/75 backdrop-blur-2xl border border-white/15 rounded-full px-3.5 sm:px-5 py-2 shadow-[0_20px_50px_rgba(0,0,0,0.85)] max-w-full overflow-x-auto scrollbar-none select-none">
+        
+        {/* Toggle Sidebar Button */}
         <button
           onClick={onToggleSidebar}
-          className="p-2 rounded-xl bg-navy-850 hover:bg-navy-800 text-slate-300 hover:text-white border border-navy-700 transition-colors"
-          title={sidebarOpen ? "Collapse Analytics Sidebar" : "Open Analytics Sidebar"}
+          className={`p-1.5 sm:p-2 rounded-full transition-all ${
+            sidebarOpen 
+              ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 shadow-sm' 
+              : 'text-slate-400 hover:text-white hover:bg-white/10'
+          }`}
+          title={sidebarOpen ? "Collapse Analytics Sheet" : "Open Analytics Sheet"}
           aria-label="Toggle Sidebar"
         >
-          {sidebarOpen ? <PanelLeftClose size={18} /> : <PanelLeftOpen size={18} />}
+          {sidebarOpen ? <PanelLeftClose size={16} /> : <PanelLeftOpen size={16} />}
         </button>
 
-        <div className="flex items-center space-x-2.5">
-          <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-cyan-600 via-sky-600 to-indigo-600 flex items-center justify-center shadow-lg shadow-sky-900/40 text-white">
-            <Waves size={21} className="stroke-[2.2]" />
+        {/* Brand Icon & Name */}
+        <div className="flex items-center space-x-2 shrink-0">
+          <div className="w-7 h-7 rounded-full bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center text-white shadow-md shadow-cyan-950">
+            <Waves size={15} className="stroke-[2.5]" />
           </div>
-          <div>
-            <div className="flex items-center space-x-2">
-              <span className="font-extrabold text-base md:text-lg tracking-tight text-white flex items-center space-x-1.5">
-                <span>{t.appName}</span>
-                <span className="hidden sm:inline-block text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-950 text-rose-300 border border-rose-800/80 flex items-center space-x-1">
-                  <span className="w-1.5 h-1.5 rounded-full bg-rose-400 animate-ping"></span>
-                  <span>{appMode === 'live' ? t.liveStatus : 'ARCHIVE'}</span>
-                </span>
-              </span>
-            </div>
-            <div className="text-[11px] text-slate-400 hidden xl:block -mt-0.5 truncate max-w-sm">
-              {t.appSubtitle}
-            </div>
-          </div>
+          <span className="font-extrabold text-xs sm:text-sm tracking-tight text-white hidden md:inline">
+            FloodWatch <span className="text-cyan-400 font-mono text-[10px]">3D</span>
+          </span>
         </div>
-      </div>
 
-      {/* Center Controls: Mode Switcher & 3D Camera Controls */}
-      <div className="flex items-center space-x-2 md:space-x-3">
-        {/* Master Mode Switcher: LIVE WATCH vs HISTORICAL ARCHIVE */}
-        <div className="flex items-center bg-navy-900 border border-navy-700 rounded-xl p-1 text-xs">
+        <div className="h-4 w-[1px] bg-white/15 shrink-0 hidden sm:block" />
+
+        {/* Minimalist Segmented Camera Views (Island, Kelani, Kalu, Delta) */}
+        <div className="flex items-center bg-white/5 border border-white/10 rounded-full p-0.5 text-xs shrink-0">
+          <button
+            onClick={() => onSelectCameraPreset('island')}
+            className={`flex items-center space-x-1 px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all ${
+              cameraPreset === 'island'
+                ? 'bg-white/20 text-white font-bold shadow-sm'
+                : 'text-slate-400 hover:text-slate-200'
+            }`}
+            title="Google Earth 3D View of entire Sri Lanka Island"
+          >
+            <span>🇱🇰</span>
+            <span className="hidden lg:inline">Island</span>
+          </button>
+          <button
+            onClick={() => onSelectCameraPreset('kelani')}
+            className={`flex items-center space-x-1 px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all ${
+              cameraPreset === 'kelani' || cameraPreset === 'perspective_3d'
+                ? 'bg-cyan-500/30 text-cyan-300 font-bold shadow-sm'
+                : 'text-slate-400 hover:text-slate-200'
+            }`}
+            title="Kelani River Basin 3D Oblique View"
+          >
+            <span>🌊</span>
+            <span className="hidden lg:inline">Kelani</span>
+          </button>
+          <button
+            onClick={() => onSelectCameraPreset('kalu')}
+            className={`flex items-center space-x-1 px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all ${
+              cameraPreset === 'kalu' || cameraPreset === 'highland_focus'
+                ? 'bg-amber-500/30 text-amber-300 font-bold shadow-sm'
+                : 'text-slate-400 hover:text-slate-200'
+            }`}
+            title="Kalu Ganga Basin 3D View"
+          >
+            <span>🏔️</span>
+            <span className="hidden lg:inline">Kalu</span>
+          </button>
+          <button
+            onClick={() => onSelectCameraPreset('delta')}
+            className={`flex items-center space-x-1 px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all ${
+              cameraPreset === 'delta' || cameraPreset === 'delta_focus'
+                ? 'bg-blue-500/30 text-blue-300 font-bold shadow-sm'
+                : 'text-slate-400 hover:text-slate-200'
+            }`}
+            title="Colombo Port & Kelani Estuary Delta Focus"
+          >
+            <span>⚓</span>
+            <span className="hidden lg:inline">Delta</span>
+          </button>
+        </div>
+
+        <div className="h-4 w-[1px] bg-white/15 shrink-0 hidden sm:block" />
+
+        {/* Live vs Archive Segmented Control */}
+        <div className="flex items-center bg-white/5 border border-white/10 rounded-full p-0.5 text-xs shrink-0">
           <button
             onClick={() => onAppModeChange('live')}
-            className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-lg font-bold transition-all ${
+            className={`flex items-center space-x-1 px-2.5 py-1 rounded-full text-[11px] font-bold transition-all ${
               appMode === 'live'
-                ? 'bg-gradient-to-r from-rose-600 to-red-600 text-white shadow-md shadow-rose-950/80'
+                ? 'bg-gradient-to-r from-rose-600 to-red-600 text-white shadow-sm'
                 : 'text-slate-400 hover:text-slate-200'
             }`}
           >
-            <Activity size={14} className={appMode === 'live' ? 'animate-pulse' : ''} />
-            <span className="hidden sm:inline">{t.liveWatch}</span>
-            <span className="sm:hidden">LIVE</span>
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+            <span>LIVE</span>
           </button>
-
           <button
             onClick={() => onAppModeChange('archive')}
-            className={`flex items-center space-x-1.5 px-3 py-1.5 rounded-lg font-bold transition-all ${
+            className={`flex items-center space-x-1 px-2.5 py-1 rounded-full text-[11px] font-bold transition-all ${
               appMode === 'archive'
-                ? 'bg-purple-600 text-white shadow-md shadow-purple-950/80'
+                ? 'bg-purple-600 text-white shadow-sm'
                 : 'text-slate-400 hover:text-slate-200'
             }`}
           >
-            <History size={14} />
-            <span className="hidden sm:inline">{t.historicalArchive}</span>
-            <span className="sm:hidden">ARCHIVE</span>
+            <span>ARCHIVE</span>
           </button>
         </div>
 
-        {/* In Archive Mode: Show Historical Scrubber */}
+        {/* In Archive Mode: Month Scrubber */}
         {appMode === 'archive' && (
-          <div className="flex items-center bg-navy-900 border border-navy-700 rounded-xl p-1 text-xs animate-in fade-in">
+          <div className="flex items-center bg-white/5 border border-white/10 rounded-full p-0.5 text-[10px] shrink-0 animate-in fade-in">
             <button
               onClick={() => onFloodEventChange('june_2024')}
-              className={`px-2.5 py-1 rounded-md font-semibold transition-all ${
-                floodEvent === 'june_2024'
-                  ? 'bg-sky-600 text-white shadow-sm'
-                  : 'text-slate-400 hover:text-slate-200'
+              className={`px-2 py-0.5 rounded-full font-semibold transition-all ${
+                floodEvent === 'june_2024' ? 'bg-sky-600 text-white' : 'text-slate-400'
               }`}
             >
-              Jun 2024
+              Jun 24
             </button>
             <button
               onClick={() => onFloodEventChange('may_2016')}
-              className={`px-2.5 py-1 rounded-md font-semibold transition-all ${
-                floodEvent === 'may_2016'
-                  ? 'bg-purple-600 text-white shadow-sm'
-                  : 'text-slate-400 hover:text-slate-200'
+              className={`px-2 py-0.5 rounded-full font-semibold transition-all ${
+                floodEvent === 'may_2016' ? 'bg-purple-600 text-white' : 'text-slate-400'
               }`}
             >
-              May 2016
+              May 16
             </button>
           </div>
         )}
 
-        {/* 3D "God's Eye" Perspective Camera Controls */}
-        <div className="hidden md:block">
-          <GodsEyeControls
-            language={language}
-            activePreset={cameraPreset}
-            onSelectPreset={onSelectCameraPreset}
-          />
-        </div>
-      </div>
+        <div className="h-4 w-[1px] bg-white/15 shrink-0" />
 
-      {/* Right Controls: Orbit HUD, Layer Toggle, Language Selector, Share */}
-      <div className="flex items-center space-x-2">
-        {/* Basin Selector */}
-        <div className="hidden 2xl:flex items-center space-x-1 bg-navy-900 border border-navy-700 rounded-xl p-1 text-xs">
-          <Compass size={13} className="text-slate-400 ml-1.5" />
-          <select
-            value={basin}
-            onChange={(e) => onBasinChange(e.target.value as BasinId)}
-            className="bg-transparent text-slate-200 font-medium py-1 px-1.5 focus:outline-none cursor-pointer text-xs"
+        {/* TV Weather News Rain Animation Toggle */}
+        {onToggleRain && (
+          <button
+            onClick={onToggleRain}
+            className={`flex items-center space-x-1 px-2.5 py-1 rounded-full text-[11px] font-semibold transition-all border shrink-0 ${
+              rainEnabled
+                ? 'bg-blue-600/30 text-blue-300 border-blue-400/60 shadow-[0_0_12px_rgba(59,130,246,0.5)]'
+                : 'text-slate-400 hover:text-white border-transparent hover:bg-white/10'
+            }`}
+            title="Toggle TV Weather Animated Rain Streaks"
           >
-            <option value="all" className="bg-navy-900 text-white">{t.allBasins}</option>
-            <option value="kelani" className="bg-navy-900 text-white">{t.kelaniBasin}</option>
-            <option value="kalu" className="bg-navy-900 text-white">{t.kaluBasin}</option>
-          </select>
-        </div>
+            <CloudRain size={13} className={rainEnabled ? 'text-blue-400 animate-bounce' : ''} />
+            <span className="hidden xl:inline">Rain</span>
+          </button>
+        )}
 
-        {/* Guide / How It Works Button */}
-        <button
-          onClick={onOpenGuide}
-          className="flex items-center space-x-1 px-2.5 py-1.5 rounded-xl text-xs font-semibold border bg-cyan-950/40 hover:bg-cyan-900/50 text-cyan-300 border-cyan-500/50 shadow-sm transition-all"
-          title="How It Works (System Guide)"
-        >
-          <HelpCircle size={14} className="text-cyan-400" />
-          <span className="hidden sm:inline">Guide</span>
-        </button>
-
-        {/* Orbit HUD Button */}
+        {/* Orbit HUD Toggle */}
         <button
           onClick={onToggleOrbitHUD}
-          className={`flex items-center space-x-1 px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${
+          className={`p-1.5 rounded-full transition-all shrink-0 ${
             orbitHUDOpen
-              ? 'bg-purple-600/30 text-purple-300 border-purple-500/60 shadow-lg shadow-purple-950/40'
-              : 'bg-navy-850 hover:bg-navy-800 text-slate-300 border-navy-700'
+              ? 'bg-purple-500/20 text-purple-300 border border-purple-500/40 shadow-sm'
+              : 'text-slate-400 hover:text-white hover:bg-white/10'
           }`}
           title="Toggle Sentinel-1 Orbit Tracker HUD"
         >
-          <Satellite size={14} className="text-purple-400" />
-          <span className="hidden lg:inline">Orbit HUD</span>
+          <Satellite size={15} />
         </button>
 
-        {/* Layer Panel Button */}
+        {/* Layers Control Toggle */}
         <button
           onClick={onToggleLayersPanel}
-          className={`flex items-center space-x-1 px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${
+          className={`p-1.5 rounded-full transition-all shrink-0 ${
             layersPanelOpen
-              ? 'bg-sky-600/30 text-sky-300 border-sky-500/60'
-              : 'bg-navy-850 hover:bg-navy-800 text-slate-300 border-navy-700'
+              ? 'bg-sky-500/20 text-sky-300 border border-sky-500/40 shadow-sm'
+              : 'text-slate-400 hover:text-white hover:bg-white/10'
           }`}
-          title="Toggle Layer Controls"
+          title="Toggle Map Layers Panel"
         >
-          <Layers size={14} />
-          <span className="hidden sm:inline">{t.layersTitle.split(' ')[0]}</span>
+          <Layers size={15} />
+        </button>
+
+        {/* How It Works Guide Modal */}
+        <button
+          onClick={onOpenGuide}
+          className="p-1.5 rounded-full text-slate-400 hover:text-cyan-300 hover:bg-white/10 transition-colors shrink-0"
+          title="System Architecture & Quick Guide"
+        >
+          <HelpCircle size={15} />
         </button>
 
         {/* Trilingual Language Selector */}
-        <div className="flex items-center bg-navy-900 border border-navy-700 rounded-xl p-0.5 text-xs">
+        <div className="flex items-center bg-white/5 border border-white/10 rounded-full p-0.5 text-[10px] shrink-0 font-mono">
           <button
             onClick={() => onLanguageChange('en')}
-            className={`px-2 py-1 rounded-lg font-bold transition-colors ${
-              language === 'en' ? 'bg-navy-700 text-white' : 'text-slate-400 hover:text-slate-200'
+            className={`px-1.5 py-0.5 rounded-full font-bold transition-all ${
+              language === 'en' ? 'bg-white/20 text-white' : 'text-slate-400 hover:text-slate-200'
             }`}
-            title="English"
           >
             EN
           </button>
           <button
             onClick={() => onLanguageChange('si')}
-            className={`px-2 py-1 rounded-lg font-bold transition-colors ${
-              language === 'si' ? 'bg-navy-700 text-white' : 'text-slate-400 hover:text-slate-200'
+            className={`px-1.5 py-0.5 rounded-full font-bold transition-all ${
+              language === 'si' ? 'bg-white/20 text-white' : 'text-slate-400 hover:text-slate-200'
             }`}
-            title="සිංහල"
           >
             සිං
           </button>
           <button
             onClick={() => onLanguageChange('ta')}
-            className={`px-2 py-1 rounded-lg font-bold transition-colors ${
-              language === 'ta' ? 'bg-navy-700 text-white' : 'text-slate-400 hover:text-slate-200'
+            className={`px-1.5 py-0.5 rounded-full font-bold transition-all ${
+              language === 'ta' ? 'bg-white/20 text-white' : 'text-slate-400 hover:text-slate-200'
             }`}
-            title="தமிழ்"
           >
             த
           </button>
@@ -248,13 +279,12 @@ export const Header: React.FC<HeaderProps> = ({
         {/* Share Button */}
         <button
           onClick={onShare}
-          className="p-2 rounded-xl bg-navy-850 hover:bg-navy-800 text-slate-300 hover:text-sky-300 border border-navy-700 transition-colors"
+          className="p-1.5 rounded-full text-slate-400 hover:text-cyan-300 hover:bg-white/10 transition-colors shrink-0"
           title={t.share}
-          aria-label={t.share}
         >
-          <Share2 size={16} />
+          <Share2 size={14} />
         </button>
-      </div>
-    </header>
+      </header>
+    </div>
   );
 };

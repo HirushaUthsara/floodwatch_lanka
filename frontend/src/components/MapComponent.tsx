@@ -1,17 +1,18 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import maplibregl from 'maplibre-gl';
 import { 
   Language, 
-  AppMode,
+  AppMode, 
   FloodEvent, 
   BasinId, 
-  CameraPreset,
+  CameraPreset, 
   LayerVisibility, 
-  SelectedEntity,
-  GNDProperties,
-  RoadProperties,
-  FacilityProperties,
-  RiverGaugeStation 
+  SelectedEntity, 
+  GNDProperties, 
+  RoadProperties, 
+  FacilityProperties, 
+  RiverGaugeStation,
+  FloodTooltipInfo
 } from '../types';
 import { translations } from '../i18n/translations';
 
@@ -45,10 +46,11 @@ export const MapComponent: React.FC<MapComponentProps> = ({
   const mapContainer = useRef<HTMLDivElement>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
   const gaugeMarkersRef = useRef<maplibregl.Marker[]>([]);
+  const [hoveredFlood, setHoveredFlood] = useState<FloodTooltipInfo | null>(null);
 
   const t = translations[language];
 
-  // 1. Initialize MapLibre GL Map with Multi-Basemap & 3D Terrain Configuration
+  // 1. Initialize MapLibre GL Map with Google Earth-like Sri Lanka Island view
   useEffect(() => {
     if (!mapContainer.current || mapRef.current) return;
 
@@ -62,7 +64,7 @@ export const MapComponent: React.FC<MapComponentProps> = ({
             'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'
           ],
           tileSize: 256,
-          maxzoom: 18,
+          maxzoom: 19,
           attribution: 'Tiles &copy; Esri &mdash; Source: Esri, i-cubed, USDA, USGS, AEX, GeoEye, Getmapping, Aerogrid, IGN, IGP, UPR-EGP, and the GIS User Community'
         },
         'carto-dark': {
@@ -92,7 +94,7 @@ export const MapComponent: React.FC<MapComponentProps> = ({
           type: 'raster',
           source: 'esri-satellite',
           minzoom: 0,
-          maxzoom: 20,
+          maxzoom: 22,
           layout: { visibility: visibility.basemap === 'satellite' ? 'visible' : 'none' }
         },
         {
@@ -100,7 +102,7 @@ export const MapComponent: React.FC<MapComponentProps> = ({
           type: 'raster',
           source: 'carto-dark',
           minzoom: 0,
-          maxzoom: 20,
+          maxzoom: 22,
           layout: { visibility: visibility.basemap === 'dark' ? 'visible' : 'none' }
         },
         {
@@ -108,21 +110,22 @@ export const MapComponent: React.FC<MapComponentProps> = ({
           type: 'raster',
           source: 'esri-terrain',
           minzoom: 0,
-          maxzoom: 20,
+          maxzoom: 22,
           layout: { visibility: visibility.basemap === 'terrain' ? 'visible' : 'none' }
         }
       ]
     };
 
+    // Google Earth-like 3D Sri Lanka Island overview: center [80.7718, 7.8731], zoom 7.2, minZoom 5.5
     const map = new maplibregl.Map({
       container: mapContainer.current,
       style: initialStyle,
-      center: [79.940, 6.940],
-      zoom: 12.3,
-      pitch: 58, // Default 3D "God's Eye" perspective
-      bearing: 68,
-      maxZoom: 18,
-      minZoom: 8
+      center: [80.7718, 7.8731],
+      zoom: 7.2,
+      pitch: 45,
+      bearing: -10,
+      maxZoom: 19,
+      minZoom: 5.5 // Allows complete zoom-out to entire island and Indian Ocean
     });
 
     map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), 'bottom-right');
@@ -146,7 +149,7 @@ export const MapComponent: React.FC<MapComponentProps> = ({
         map.setTerrain({ source: 'terrain-dem', exaggeration: 1.8 });
       }
 
-      // Atmospheric Sky & Horizon
+      // Atmospheric Sky & Fog
       if (typeof (map as any).setSky === 'function') {
         (map as any).setSky({
           'sky-color': '#060d1f',
@@ -183,7 +186,6 @@ export const MapComponent: React.FC<MapComponentProps> = ({
         type: 'raster',
         tiles: [radarTileUrl],
         tileSize: 256,
-        maxzoom: 12,
         attribution: 'RainViewer Live Precipitation Radar'
       });
 
@@ -258,7 +260,7 @@ export const MapComponent: React.FC<MapComponentProps> = ({
       });
 
       // -----------------------------------------------------------------
-      // 4. Sentinel-1 Orbit Swath & Track Line (Deconflicted from Floods)
+      // 4. Sentinel-1 Orbit Swath & Track Line (Faint 0.05 opacity deconfliction)
       // -----------------------------------------------------------------
       map.addLayer({
         id: 'orbit-swath-fill',
@@ -303,71 +305,52 @@ export const MapComponent: React.FC<MapComponentProps> = ({
       });
 
       // -----------------------------------------------------------------
-      // 6. Photorealistic Multi-Layer Water & Flood Rendering (June 2024 / May 2016)
-      //    Layer 1: Deep Channel Cobalt/Navy Base (#005f73)
-      //    Layer 2: Translucent Cyan Surface Sheen (#0a9396 / #00b4d8)
-      //    Layer 3: Subtle Crisp Water Meniscus Edge Contour (#e0fbfc)
+      // 6. 3D Floating Extruded Flood Water (June 2024 / May 2016)
       // -----------------------------------------------------------------
-      // June 2024 Flood (Deep Base)
+      // June 2024: 3D Extruded Water Volume
       map.addLayer({
-        id: 'flood-june2024-deep',
-        type: 'fill',
+        id: 'flood-june2024-3d',
+        type: 'fill-extrusion',
         source: 'flood-june2024-src',
-        paint: { 
-          'fill-color': '#005f73', 
-          'fill-opacity': 0.65 
+        paint: {
+          'fill-extrusion-color': '#0284c7',
+          'fill-extrusion-height': 3.5,
+          'fill-extrusion-base': 0,
+          'fill-extrusion-opacity': 0.76
         }
       });
-      // June 2024 Flood (Cyan Surface Sheen)
-      map.addLayer({
-        id: 'flood-june2024-sheen',
-        type: 'fill',
-        source: 'flood-june2024-src',
-        paint: { 
-          'fill-color': '#0a9396', 
-          'fill-opacity': 0.35 
-        }
-      });
-      // June 2024 Flood (Crisp Meniscus Edge)
+      // June 2024: Water Meniscus Edge Contour Line
       map.addLayer({
         id: 'flood-june2024-line',
         type: 'line',
         source: 'flood-june2024-src',
-        paint: { 
-          'line-color': '#e0fbfc', 
+        paint: {
+          'line-color': '#e0fbfc',
           'line-width': 2.4,
           'line-blur': 0.6,
           'line-opacity': 0.95
         }
       });
 
-      // May 2016 Flood (Deep Abyss Base)
+      // May 2016: 3D Extruded Water Volume
       map.addLayer({
-        id: 'flood-may2016-deep',
-        type: 'fill',
+        id: 'flood-may2016-3d',
+        type: 'fill-extrusion',
         source: 'flood-may2016-src',
-        paint: { 
-          'fill-color': '#3b0764', 
-          'fill-opacity': 0.65 
+        paint: {
+          'fill-extrusion-color': '#1e3a8a',
+          'fill-extrusion-height': 5.2,
+          'fill-extrusion-base': 0,
+          'fill-extrusion-opacity': 0.76
         }
       });
-      // May 2016 Flood (Surface Sheen)
-      map.addLayer({
-        id: 'flood-may2016-sheen',
-        type: 'fill',
-        source: 'flood-may2016-src',
-        paint: { 
-          'fill-color': '#7c3aed', 
-          'fill-opacity': 0.40 
-        }
-      });
-      // May 2016 Flood (Edge)
+      // May 2016: Edge Contour Line
       map.addLayer({
         id: 'flood-may2016-line',
         type: 'line',
         source: 'flood-may2016-src',
-        paint: { 
-          'line-color': '#f3e8ff', 
+        paint: {
+          'line-color': '#f3e8ff',
           'line-width': 2.4,
           'line-blur': 0.6,
           'line-opacity': 0.95
@@ -375,36 +358,28 @@ export const MapComponent: React.FC<MapComponentProps> = ({
       });
 
       // -----------------------------------------------------------------
-      // 7. Dynamic Live Inundation Stages (0, 1, 2, 3, 4) - Realistic Depth
+      // 7. Dynamic Live Inundation: 3D Floating Extruded Water (Stages 0 to 4)
+      //    Physical water height above DEM + Depth-encoding Blue Palette
       // -----------------------------------------------------------------
-      const stageDeepColors = ['#005f73', '#005f73', '#085f63', '#854d0e', '#7f1d1d'];
-      const stageSheenColors = ['#0a9396', '#00b4d8', '#2dd4bf', '#f59e0b', '#dc2626'];
+      const stageExtrusionHeights = [1.2, 2.0, 3.2, 4.5, 6.5];
+      const stageExtrusionColors = ['#38bdf8', '#0284c7', '#0369a1', '#1d4ed8', '#172554'];
       const stageEdgeColors = ['#e0fbfc', '#e0fbfc', '#ccfbf1', '#fef08a', '#fee2e2'];
 
       for (let s = 0; s < 5; s++) {
-        // Deep water base
+        // 3D Extruded Floating Water
         map.addLayer({
-          id: `live-inundation-stage-${s}-deep`,
-          type: 'fill',
+          id: `live-inundation-stage-${s}-3d`,
+          type: 'fill-extrusion',
           source: `live-inundation-stage-${s}-src`,
           paint: {
-            'fill-color': stageDeepColors[s],
-            'fill-opacity': 0.65
+            'fill-extrusion-color': stageExtrusionColors[s],
+            'fill-extrusion-height': stageExtrusionHeights[s],
+            'fill-extrusion-base': 0,
+            'fill-extrusion-opacity': 0.76
           }
         });
 
-        // Surface sheen
-        map.addLayer({
-          id: `live-inundation-stage-${s}-sheen`,
-          type: 'fill',
-          source: `live-inundation-stage-${s}-src`,
-          paint: {
-            'fill-color': stageSheenColors[s],
-            'fill-opacity': 0.35
-          }
-        });
-
-        // Water edge meniscus line
+        // Water Edge Meniscus Line
         map.addLayer({
           id: `live-inundation-stage-${s}-line`,
           type: 'line',
@@ -563,6 +538,58 @@ export const MapComponent: React.FC<MapComponentProps> = ({
       });
 
       // -----------------------------------------------------------------
+      // 11. Interactive Hover Tooltips on 3D Flood Water
+      // -----------------------------------------------------------------
+      const flood3dLayerIds = [
+        'live-inundation-stage-0-3d',
+        'live-inundation-stage-1-3d',
+        'live-inundation-stage-2-3d',
+        'live-inundation-stage-3-3d',
+        'live-inundation-stage-4-3d',
+        'flood-june2024-3d',
+        'flood-may2016-3d'
+      ];
+
+      const stageInfoMap = [
+        { name: 'Normal Baseflow', depth: 1.2, area: 1.30, risk: 'Low', roadsKm: 0.0, bridges: 0 },
+        { name: 'Alert Stage (+1.5m)', depth: 2.0, area: 7.82, risk: 'Moderate', roadsKm: 0.44, bridges: 0 },
+        { name: 'Minor Flood (+2.5m)', depth: 3.2, area: 9.64, risk: 'High', roadsKm: 1.83, bridges: 1 },
+        { name: 'Major Flood (+4.0m)', depth: 4.5, area: 11.85, risk: 'Severe', roadsKm: 5.12, bridges: 3 },
+        { name: 'Critical Crest (+5.5m)', depth: 6.5, area: 13.73, risk: 'Critical', roadsKm: 8.35, bridges: 4 },
+      ];
+
+      flood3dLayerIds.forEach((layerId) => {
+        map.on('mousemove', layerId, (e) => {
+          map.getCanvas().style.cursor = 'pointer';
+          const p = e.point;
+          
+          let info = stageInfoMap[currentStage] || stageInfoMap[1];
+          if (layerId.includes('june2024')) {
+            info = { name: 'June 2024 Ground Truth', depth: 3.5, area: 14.2, risk: 'Major Flood', roadsKm: 6.4, bridges: 3 };
+          } else if (layerId.includes('may2016')) {
+            info = { name: 'May 2016 Cyclone Roanu', depth: 5.2, area: 18.6, risk: 'Catastrophic', roadsKm: 11.2, bridges: 5 };
+          }
+
+          setHoveredFlood({
+            x: p.x,
+            y: p.y,
+            stageName: info.name,
+            waterDepthM: info.depth,
+            areaSqKm: info.area,
+            riskLevel: info.risk,
+            basin: 'Kelani Ganga Basin',
+            affectedRoadKm: info.roadsKm,
+            affectedBridges: info.bridges
+          });
+        });
+
+        map.on('mouseleave', layerId, () => {
+          map.getCanvas().style.cursor = '';
+          setHoveredFlood(null);
+        });
+      });
+
+      // -----------------------------------------------------------------
       // Click Handlers
       // -----------------------------------------------------------------
       map.on('click', 'gnd-boundaries-fill', (e) => {
@@ -622,63 +649,7 @@ export const MapComponent: React.FC<MapComponentProps> = ({
     return () => observer.disconnect();
   }, []);
 
-  // 3. Water-Like Dynamics: Animated Shimmering Wave & Meniscus Ripple Loop
-  useEffect(() => {
-    const map = mapRef.current;
-    if (!map) return;
-
-    let animFrameId: number;
-    let lastUpdate = 0;
-
-    const animateWater = (timestamp: number) => {
-      // Throttle updates to ~30fps for silky smooth GPU rendering without CPU spikes
-      if (timestamp - lastUpdate > 33) {
-        lastUpdate = timestamp;
-        if (map && map.isStyleLoaded()) {
-          const t = timestamp / 1000;
-          // Harmonic wave cycle (period ~3.5s)
-          const wave = Math.sin(t * 1.8);
-          // Modulate sheen opacity between 0.25 and 0.50
-          const sheenOpacity = 0.375 + 0.125 * wave;
-          // Modulate edge line opacity between 0.60 and 1.0, and edge blur
-          const edgeOpacity = 0.80 + 0.20 * Math.cos(t * 1.8);
-          const edgeBlur = 0.6 + 0.4 * (0.5 + 0.5 * wave);
-
-          if (appMode === 'live') {
-            const activeSheen = `live-inundation-stage-${currentStage}-sheen`;
-            const activeLine = `live-inundation-stage-${currentStage}-line`;
-            if (map.getLayer(activeSheen)) {
-              map.setPaintProperty(activeSheen, 'fill-opacity', sheenOpacity);
-            }
-            if (map.getLayer(activeLine)) {
-              map.setPaintProperty(activeLine, 'line-opacity', edgeOpacity);
-              map.setPaintProperty(activeLine, 'line-blur', edgeBlur);
-            }
-          } else {
-            const isJune = floodEvent === 'june_2024';
-            const sheenId = isJune ? 'flood-june2024-sheen' : 'flood-may2016-sheen';
-            const lineId = isJune ? 'flood-june2024-line' : 'flood-may2016-line';
-            if (map.getLayer(sheenId)) {
-              map.setPaintProperty(sheenId, 'fill-opacity', sheenOpacity);
-            }
-            if (map.getLayer(lineId)) {
-              map.setPaintProperty(lineId, 'line-opacity', edgeOpacity);
-              map.setPaintProperty(lineId, 'line-blur', edgeBlur);
-            }
-          }
-        }
-      }
-      animFrameId = requestAnimationFrame(animateWater);
-    };
-
-    animFrameId = requestAnimationFrame(animateWater);
-
-    return () => {
-      cancelAnimationFrame(animFrameId);
-    };
-  }, [appMode, floodEvent, currentStage]);
-
-  // 4. Dynamic Basemap Switching & 3D Terrain Updates
+  // 3. Dynamic Basemap Switching & 3D Terrain Updates
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !map.isStyleLoaded()) return;
@@ -712,7 +683,7 @@ export const MapComponent: React.FC<MapComponentProps> = ({
     }
   }, [visibility.basemap, visibility.terrain3d, visibility.hillshade, visibility.liveRadar]);
 
-  // 3. Render Live River Gauges Pulsing Markers
+  // 4. Render Live River Gauges Pulsing Markers
   useEffect(() => {
     const map = mapRef.current;
     if (!map) return;
@@ -726,15 +697,11 @@ export const MapComponent: React.FC<MapComponentProps> = ({
       const el = document.createElement('div');
       el.className = 'cursor-pointer select-none group';
       
-      const s = gauge.status || gauge.status_label || '';
-      const isAlert = s.includes('Alert') || s.includes('Flood') || s.includes('Critical');
+      const isAlert = gauge.status.includes('Alert') || gauge.status.includes('Flood') || gauge.status.includes('Critical');
       const badgeBg = isAlert 
         ? 'bg-rose-950/90 border-rose-500/90 text-rose-300 shadow-[0_0_15px_rgba(244,63,94,0.6)]' 
         : 'bg-slate-950/90 border-cyan-500/80 text-cyan-300 shadow-[0_0_15px_rgba(6,182,212,0.5)]';
       const beaconPing = isAlert ? 'bg-rose-500' : 'bg-cyan-400';
-      const displayName = (gauge.station_name || gauge.name || 'Station').split(' ')[0];
-      const stageM = typeof gauge.current_stage_m === 'number' ? gauge.current_stage_m.toFixed(2) : '0.00';
-      const markerCoords = (gauge.coordinates || gauge.coords || [79.9, 6.9]) as [number, number];
 
       el.innerHTML = `
         <div class="flex items-center space-x-1.5 px-2.5 py-1 rounded-xl border backdrop-blur-xl transition-all group-hover:scale-110 ${badgeBg}">
@@ -742,8 +709,8 @@ export const MapComponent: React.FC<MapComponentProps> = ({
             <span class="animate-ping absolute inline-flex h-full w-full rounded-full opacity-75 ${beaconPing}"></span>
             <span class="relative inline-flex rounded-full h-2 w-2 ${beaconPing}"></span>
           </span>
-          <span class="text-[10px] font-bold font-mono tracking-tight">${displayName}</span>
-          <span class="text-[10px] font-mono font-black text-white">${stageM}m</span>
+          <span class="text-[10px] font-bold font-mono tracking-tight">${(gauge.station_name || gauge.name || '').split(' ')[0]}</span>
+          <span class="text-[10px] font-mono font-black text-white">${gauge.current_stage_m.toFixed(2)}m</span>
         </div>
       `;
 
@@ -751,38 +718,48 @@ export const MapComponent: React.FC<MapComponentProps> = ({
         onSelectEntity({ type: 'gauge', data: gauge });
       });
 
+      const coords = gauge.coords || gauge.coordinates || [80.0, 7.0];
       const marker = new maplibregl.Marker({ element: el })
-        .setLngLat(markerCoords)
+        .setLngLat(coords)
         .addTo(map);
 
       gaugeMarkersRef.current.push(marker);
     });
   }, [riverGauges, appMode, visibility.liveGauges]);
 
-  // 4. Handle 3D Camera Presets ("God's Eye" Views)
+  // 5. Handle Google Earth-like 3D Camera Presets
   useEffect(() => {
     const map = mapRef.current;
     if (!map) return;
 
-    if (cameraPreset === 'tactical_overhead') {
+    if (cameraPreset === 'island') {
       map.flyTo({
-        center: [79.945, 6.945],
-        zoom: 11.2,
-        pitch: 0,
-        bearing: 0,
-        duration: 1800,
+        center: [80.7718, 7.8731],
+        zoom: 7.2,
+        pitch: 45,
+        bearing: -10,
+        duration: 2200,
         essential: true
       });
-    } else if (cameraPreset === 'perspective_3d') {
+    } else if (cameraPreset === 'kelani' || cameraPreset === 'perspective_3d') {
       map.flyTo({
-        center: [79.940, 6.940],
-        zoom: 12.3,
+        center: [79.980, 6.940],
+        zoom: 11.6,
         pitch: 58,
         bearing: 68,
         duration: 2000,
         essential: true
       });
-    } else if (cameraPreset === 'delta_focus') {
+    } else if (cameraPreset === 'kalu' || cameraPreset === 'highland_focus') {
+      map.flyTo({
+        center: [80.220, 6.680],
+        zoom: 11.2,
+        pitch: 55,
+        bearing: 40,
+        duration: 2000,
+        essential: true
+      });
+    } else if (cameraPreset === 'delta' || cameraPreset === 'delta_focus') {
       map.flyTo({
         center: [79.885, 6.948],
         zoom: 13.8,
@@ -791,19 +768,19 @@ export const MapComponent: React.FC<MapComponentProps> = ({
         duration: 1800,
         essential: true
       });
-    } else if (cameraPreset === 'highland_focus') {
+    } else if (cameraPreset === 'tactical_overhead') {
       map.flyTo({
-        center: [80.100, 6.910],
-        zoom: 12.6,
-        pitch: 54,
-        bearing: 78,
+        center: [79.945, 6.945],
+        zoom: 11.2,
+        pitch: 0,
+        bearing: 0,
         duration: 1800,
         essential: true
       });
     }
   }, [cameraPreset]);
 
-  // 5. Handle Layer Visibility & Dynamic Stage Updates
+  // 6. Handle Layer Visibility & Dynamic 3D Floating Stage Updates
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !map.isStyleLoaded()) return;
@@ -817,8 +794,8 @@ export const MapComponent: React.FC<MapComponentProps> = ({
 
     if (appMode === 'live') {
       // In Live Mode: Hide historical flood layers
-      ['flood-june2024-deep', 'flood-june2024-sheen', 'flood-june2024-line',
-       'flood-may2016-deep', 'flood-may2016-sheen', 'flood-may2016-line'].forEach((lId) => {
+      ['flood-june2024-3d', 'flood-june2024-line',
+       'flood-may2016-3d', 'flood-may2016-line'].forEach((lId) => {
         if (map.getLayer(lId)) map.setLayoutProperty(lId, 'visibility', 'none');
       });
 
@@ -828,10 +805,10 @@ export const MapComponent: React.FC<MapComponentProps> = ({
         if (map.getLayer(lId)) map.setLayoutProperty(lId, 'visibility', 'none');
       });
 
-      // Show the active dynamic live stage (0 to 4)
+      // Show the active dynamic live 3D floating stage (0 to 4)
       for (let s = 0; s < 5; s++) {
         const isCurrentStage = s === currentStage;
-        ['deep', 'sheen', 'line'].forEach((part) => {
+        ['3d', 'line'].forEach((part) => {
           const lId = `live-inundation-stage-${s}-${part}`;
           if (map.getLayer(lId)) {
             map.setLayoutProperty(lId, 'visibility', isCurrentStage ? 'visible' : 'none');
@@ -849,7 +826,7 @@ export const MapComponent: React.FC<MapComponentProps> = ({
     } else {
       // In Archive Mode: Hide live dynamic stages
       for (let s = 0; s < 5; s++) {
-        ['deep', 'sheen', 'line'].forEach((part) => {
+        ['3d', 'line'].forEach((part) => {
           const lId = `live-inundation-stage-${s}-${part}`;
           if (map.getLayer(lId)) map.setLayoutProperty(lId, 'visibility', 'none');
         });
@@ -861,7 +838,7 @@ export const MapComponent: React.FC<MapComponentProps> = ({
 
       // Show historical event
       const isJune = floodEvent === 'june_2024';
-      ['deep', 'sheen', 'line'].forEach((part) => {
+      ['3d', 'line'].forEach((part) => {
         const juneId = `flood-june2024-${part}`;
         const mayId = `flood-may2016-${part}`;
         if (map.getLayer(juneId)) {
@@ -912,7 +889,7 @@ export const MapComponent: React.FC<MapComponentProps> = ({
     }
   }, [appMode, floodEvent, currentStage, visibility]);
 
-  // 6. Handle FlyTo from search / analytics card
+  // 7. Handle FlyTo from search / analytics card
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !flyToCoords) return;
@@ -929,6 +906,50 @@ export const MapComponent: React.FC<MapComponentProps> = ({
   return (
     <div className="relative w-full h-full">
       <div ref={mapContainer} className="w-full h-full" />
+
+      {/* Apple-style Glassmorphic Floating Tooltip on Hovered 3D Flood Water */}
+      {hoveredFlood && (
+        <div
+          style={{ left: hoveredFlood.x, top: hoveredFlood.y }}
+          className="absolute pointer-events-none transform -translate-x-1/2 -translate-y-full -mt-4 z-40 animate-in fade-in zoom-in-95 duration-150"
+        >
+          <div className="bg-slate-950/85 backdrop-blur-2xl border border-cyan-400/30 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.85)] p-3 text-xs w-64 text-white">
+            <div className="flex items-center justify-between pb-1.5 border-b border-white/10">
+              <div className="flex items-center space-x-1.5">
+                <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping" />
+                <span className="font-bold text-cyan-300 font-mono text-[10px] uppercase tracking-wider">
+                  3D Flood Hydrodynamics
+                </span>
+              </div>
+              <span className="text-[10px] px-1.5 py-0.5 rounded-full bg-cyan-950 text-cyan-200 border border-cyan-800 font-mono font-bold">
+                {hoveredFlood.riskLevel}
+              </span>
+            </div>
+            <div className="mt-2 space-y-1 text-[11px]">
+              <div className="flex justify-between">
+                <span className="text-slate-400 text-[10px]">Basin:</span>
+                <span className="font-semibold text-slate-200">{hoveredFlood.basin}</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-slate-400 text-[10px]">Condition:</span>
+                <span className="font-semibold text-cyan-300">{hoveredFlood.stageName}</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-slate-400 text-[10px]">Extruded Water Depth:</span>
+                <span className="font-bold font-mono text-white text-xs">+{hoveredFlood.waterDepthM.toFixed(1)}m</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-slate-400 text-[10px]">Inundation Area:</span>
+                <span className="font-mono text-slate-300">{hoveredFlood.areaSqKm.toFixed(2)} km²</span>
+              </div>
+              <div className="flex justify-between pt-1 border-t border-white/10 text-[10px]">
+                <span className="text-rose-400 font-semibold">Severed Roads:</span>
+                <span className="font-mono text-rose-300 font-bold">{hoveredFlood.affectedRoadKm.toFixed(2)} km ({hoveredFlood.affectedBridges} Brg)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

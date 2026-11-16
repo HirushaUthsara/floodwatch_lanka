@@ -26,6 +26,7 @@ import { OrbitTrackerHUD } from './components/OrbitTrackerHUD';
 import { BasemapSelector } from './components/BasemapSelector';
 import { GuideModal } from './components/GuideModal';
 import { TownJumpChips, TownTarget } from './components/TownJumpChips';
+import { RainCanvas } from './components/RainCanvas';
 import { fetchRainViewerRadar } from './services/rainviewer';
 import { CheckCircle2 } from 'lucide-react';
 
@@ -49,11 +50,12 @@ export const App: React.FC = () => {
   });
 
   const [basin, setBasin] = useState<BasinId>('all');
-  const [cameraPreset, setCameraPreset] = useState<CameraPreset>('perspective_3d');
+  const [cameraPreset, setCameraPreset] = useState<CameraPreset>('island'); // Default Google Earth-like Island view
+  const [rainEnabled, setRainEnabled] = useState(true); // Default TV Weather rain animation ON
   const [currentStage, setCurrentStage] = useState<number>(1); // Default to Alert (+1.5m)
-  const [sidebarOpen, setSidebarOpen] = useState(true);
+  const [sidebarOpen, setSidebarOpen] = useState(false); // Collapsed by default for clean Google Earth view!
   const [layersPanelOpen, setLayersPanelOpen] = useState(false);
-  const [orbitHUDOpen, setOrbitHUDOpen] = useState(true);
+  const [orbitHUDOpen, setOrbitHUDOpen] = useState(false);
   const [guideOpen, setGuideOpen] = useState(() => {
     return !localStorage.getItem('floodwatch_seen_guide');
   });
@@ -266,7 +268,7 @@ export const App: React.FC = () => {
 
   return (
     <div className="h-screen w-screen flex flex-col bg-slate-950 text-slate-100 overflow-hidden font-sans relative">
-      {/* 1. Top Navigation Bar */}
+      {/* 1. Top Navigation Bar: Apple Dynamic Island */}
       <Header
         language={language}
         onLanguageChange={setLanguage}
@@ -284,14 +286,16 @@ export const App: React.FC = () => {
         onToggleLayersPanel={() => setLayersPanelOpen(!layersPanelOpen)}
         orbitHUDOpen={orbitHUDOpen}
         onToggleOrbitHUD={() => setOrbitHUDOpen(!orbitHUDOpen)}
+        rainEnabled={rainEnabled}
+        onToggleRain={() => setRainEnabled(!rainEnabled)}
         onOpenGuide={() => setGuideOpen(true)}
         onShare={handleShare}
       />
 
       {/* 2. Main Content Viewport */}
       <div className="flex-1 relative flex overflow-hidden">
-        {/* Floating Search Bar & Quick Town Jump Chips (Top Left) */}
-        <div className="absolute top-3 left-3 md:left-4 z-20 pointer-events-auto flex flex-col space-y-2">
+        {/* Floating Search Bar & Quick Town Jump Chips (Top Left below Dynamic Island) */}
+        <div className="absolute top-16 left-4 z-20 pointer-events-auto flex flex-col space-y-2">
           <SearchFilter
             language={language}
             gndList={gndList}
@@ -304,8 +308,8 @@ export const App: React.FC = () => {
           />
         </div>
 
-        {/* Floating Photorealistic Basemap & 3D Terrain Dock (Top Center) */}
-        <div className="absolute top-3 left-1/2 -translate-x-1/2 z-20 pointer-events-auto hidden md:block">
+        {/* Floating Photorealistic Basemap & 3D Terrain Dock (Top Right) */}
+        <div className="absolute top-16 right-4 z-20 pointer-events-auto hidden md:block">
           <BasemapSelector
             language={language}
             activeBasemap={visibility.basemap}
@@ -320,7 +324,7 @@ export const App: React.FC = () => {
 
         {/* Orbit Tracker HUD (Top Right, in Live Mode) */}
         {appMode === 'live' && orbitHUDOpen && (
-          <div className="absolute top-3 right-3 md:right-4 z-20 pointer-events-auto hidden md:block">
+          <div className="absolute top-28 right-4 z-20 pointer-events-auto hidden md:block">
             <OrbitTrackerHUD
               language={language}
               orbitInfo={orbitInfo}
@@ -332,7 +336,7 @@ export const App: React.FC = () => {
 
         {/* Floating Layer Control Panel */}
         {layersPanelOpen && (
-          <div className="absolute top-14 right-3 md:right-4 z-25 pointer-events-auto animate-in fade-in zoom-in-95 duration-200">
+          <div className="absolute top-16 right-4 z-25 pointer-events-auto animate-in fade-in zoom-in-95 duration-200">
             <LayerControlPanel
               language={language}
               appMode={appMode}
@@ -355,9 +359,9 @@ export const App: React.FC = () => {
           </div>
         )}
 
-        {/* Analytics Drawer (Collapsible Desktop Sidebar & Responsive Mobile Drawer) */}
+        {/* Apple-style Floating Analytics Sheet (Collapsible without crushing map canvas) */}
         {sidebarOpen && (
-          <div className="absolute md:relative inset-y-0 left-0 z-20 md:z-10 h-full max-w-[85vw] md:max-w-none pointer-events-auto animate-in slide-in-from-left duration-200">
+          <div className="absolute top-16 left-4 bottom-6 z-25 max-w-[calc(100vw-32px)] pointer-events-auto animate-in slide-in-from-left duration-200">
             <AnalyticsDrawer
               language={language}
               appMode={appMode}
@@ -376,9 +380,13 @@ export const App: React.FC = () => {
               gndList={gndList}
               riverGauges={riverGauges}
               weatherFeed={weatherFeed}
+              onClose={() => setSidebarOpen(false)}
             />
           </div>
         )}
+
+        {/* TV Weather News Rain Particle Animation Canvas */}
+        <RainCanvas enabled={rainEnabled} />
 
         {/* WebGL Map Viewport */}
         <div className="flex-1 h-full w-full relative z-0">
