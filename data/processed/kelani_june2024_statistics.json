@@ -1,0 +1,25 @@
+{
+  "event_id": "june_2024",
+  "pixel_size_m": 30.0,
+  "grid_dimensions": [
+    400,
+    400
+  ],
+  "open_water_inundation_sqkm": 1.706,
+  "flooded_paddy_sqkm": 1.534,
+  "total_flood_extent_sqkm": 3.24,
+  "open_water_cells": 1896,
+  "flooded_paddy_cells": 1704,
+  "total_flood_cells": 3600,
+  "bragg_recovered_pixels": 175,
+  "mmu_sqm": 1000.0,
+  "polygon_count": 63,
+  "hsba_summary": {
+    "total_tiles": 4,
+    "bimodal_tiles": 0,
+    "bimodal_fraction": 0.0,
+    "regional_calibrated_tau": -15.5,
+    "fallback_tau": -15.5,
+    "mean_bimodal_tau": -15.5
+  }
+}

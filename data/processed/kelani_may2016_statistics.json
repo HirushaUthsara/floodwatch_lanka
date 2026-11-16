@@ -1,0 +1,25 @@
+{
+  "event_id": "may_2016",
+  "pixel_size_m": 30.0,
+  "grid_dimensions": [
+    300,
+    300
+  ],
+  "open_water_inundation_sqkm": 4.519,
+  "flooded_paddy_sqkm": 0.337,
+  "total_flood_extent_sqkm": 4.856,
+  "open_water_cells": 5021,
+  "flooded_paddy_cells": 374,
+  "total_flood_cells": 5395,
+  "bragg_recovered_pixels": 0,
+  "mmu_sqm": 1000.0,
+  "polygon_count": 424,
+  "hsba_summary": {
+    "total_tiles": 4,
+    "bimodal_tiles": 2,
+    "bimodal_fraction": 0.5,
+    "regional_calibrated_tau": -13.61248111298474,
+    "fallback_tau": -15.5,
+    "mean_bimodal_tau": -13.61248111298474
+  }
+}
