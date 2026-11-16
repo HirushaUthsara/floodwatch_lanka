@@ -1,0 +1,362 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "live_sev_minor_0",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.883,
+            6.942
+          ],
+          [
+            79.898,
+            6.94
+          ],
+          [
+            79.912,
+            6.938
+          ],
+          [
+            79.93,
+            6.936
+          ],
+          [
+            79.952,
+            6.935
+          ],
+          [
+            79.982,
+            6.932
+          ],
+          [
+            80.015,
+            6.928
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sev_minor_0",
+        "osm_id": "way/osm_low_level_rd",
+        "name": "Low Level Road (B240 Colombo - Avissawella via Kaduwela)",
+        "name_en": "Low Level Road (B240 Colombo - Avissawella via Kaduwela)",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "B240",
+        "highway": "primary",
+        "tier": 1,
+        "tier_name": "Tier 1: Strategic Evacuation Arteries",
+        "is_bridge": false,
+        "severed_length_m": 14676.0,
+        "severed_length_km": 14.676,
+        "stage_idx": 2,
+        "stage_key": "minor",
+        "stage_name": "Minor Flood (+2.5m)",
+        "delta_h_m": 2.5,
+        "water_depth_est_m": 1.7,
+        "impassable_for": "all_vehicles",
+        "hazard_level": "critical",
+        "stroke_color": "#ea580c",
+        "line_width": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "live_sev_minor_1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.885,
+            6.945
+          ],
+          [
+            79.887,
+            6.9465
+          ],
+          [
+            79.889,
+            6.948
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sev_minor_1",
+        "osm_id": "way/osm_bridge_sedawatte",
+        "name": "Sedawatte Bridge / Kolonnawa Crossing",
+        "name_en": "Sedawatte Bridge / Kolonnawa Crossing",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "",
+        "highway": "secondary",
+        "tier": 2,
+        "tier_name": "Tier 2: Regional Connectors",
+        "is_bridge": true,
+        "severed_length_m": 552.7,
+        "severed_length_km": 0.553,
+        "stage_idx": 2,
+        "stage_key": "minor",
+        "stage_name": "Minor Flood (+2.5m)",
+        "delta_h_m": 2.5,
+        "water_depth_est_m": 2.0,
+        "impassable_for": "all_vehicles",
+        "hazard_level": "critical",
+        "stroke_color": "#ea580c",
+        "line_width": 3.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "live_sev_minor_2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.888,
+            6.96
+          ],
+          [
+            79.896,
+            6.955
+          ],
+          [
+            79.905,
+            6.95
+          ],
+          [
+            79.915,
+            6.945
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sev_minor_2",
+        "osm_id": "way/osm_b096",
+        "name": "B096 Kelaniya - Peliyagoda Link",
+        "name_en": "B096 Kelaniya - Peliyagoda Link",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "B096",
+        "highway": "secondary",
+        "tier": 2,
+        "tier_name": "Tier 2: Regional Connectors",
+        "is_bridge": false,
+        "severed_length_m": 3416.4,
+        "severed_length_km": 3.416,
+        "stage_idx": 2,
+        "stage_key": "minor",
+        "stage_name": "Minor Flood (+2.5m)",
+        "delta_h_m": 2.5,
+        "water_depth_est_m": 2.0,
+        "impassable_for": "all_vehicles",
+        "hazard_level": "critical",
+        "stroke_color": "#ea580c",
+        "line_width": 3.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "live_sev_minor_3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.882,
+            6.945
+          ],
+          [
+            79.885,
+            6.944
+          ],
+          [
+            79.889,
+            6.943
+          ],
+          [
+            79.892,
+            6.941
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sev_minor_3",
+        "osm_id": "way/osm_sedawatte_main_st",
+        "name": "Sedawatte Main Street",
+        "name_en": "Sedawatte Main Street",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "",
+        "highway": "residential",
+        "tier": 3,
+        "tier_name": "Tier 3: Local Community Access",
+        "is_bridge": false,
+        "severed_length_m": 1203.7,
+        "severed_length_km": 1.204,
+        "stage_idx": 2,
+        "stage_key": "minor",
+        "stage_name": "Minor Flood (+2.5m)",
+        "delta_h_m": 2.5,
+        "water_depth_est_m": 2.3,
+        "impassable_for": "all_vehicles",
+        "hazard_level": "critical",
+        "stroke_color": "#ea580c",
+        "line_width": 2.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "live_sev_minor_4",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.89,
+            6.938
+          ],
+          [
+            79.893,
+            6.935
+          ],
+          [
+            79.896,
+            6.932
+          ],
+          [
+            79.9,
+            6.93
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sev_minor_4",
+        "osm_id": "way/osm_wellampitiya_access",
+        "name": "Wellampitiya - Brandiyawatte Access Road",
+        "name_en": "Wellampitiya - Brandiyawatte Access Road",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "",
+        "highway": "residential",
+        "tier": 3,
+        "tier_name": "Tier 3: Local Community Access",
+        "is_bridge": false,
+        "severed_length_m": 1432.4,
+        "severed_length_km": 1.432,
+        "stage_idx": 2,
+        "stage_key": "minor",
+        "stage_name": "Minor Flood (+2.5m)",
+        "delta_h_m": 2.5,
+        "water_depth_est_m": 2.3,
+        "impassable_for": "all_vehicles",
+        "hazard_level": "critical",
+        "stroke_color": "#ea580c",
+        "line_width": 2.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "live_sev_minor_5",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.915,
+            6.932
+          ],
+          [
+            79.92,
+            6.93
+          ],
+          [
+            79.926,
+            6.928
+          ],
+          [
+            79.932,
+            6.925
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sev_minor_5",
+        "osm_id": "way/osm_kotikawatta_link",
+        "name": "Kotikawatta Lowland Community Byway",
+        "name_en": "Kotikawatta Lowland Community Byway",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "",
+        "highway": "residential",
+        "tier": 3,
+        "tier_name": "Tier 3: Local Community Access",
+        "is_bridge": false,
+        "severed_length_m": 2035.7,
+        "severed_length_km": 2.036,
+        "stage_idx": 2,
+        "stage_key": "minor",
+        "stage_name": "Minor Flood (+2.5m)",
+        "delta_h_m": 2.5,
+        "water_depth_est_m": 2.3,
+        "impassable_for": "all_vehicles",
+        "hazard_level": "critical",
+        "stroke_color": "#ea580c",
+        "line_width": 2.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "live_sev_minor_6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.005,
+            6.925
+          ],
+          [
+            80.012,
+            6.923
+          ],
+          [
+            80.018,
+            6.92
+          ],
+          [
+            80.024,
+            6.918
+          ]
+        ]
+      },
+      "properties": {
+        "id": "sev_minor_6",
+        "osm_id": "way/osm_nawagamuwa_temple_lane",
+        "name": "Nawagamuwa Riverbank Lane",
+        "name_en": "Nawagamuwa Riverbank Lane",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "",
+        "highway": "unclassified",
+        "tier": 3,
+        "tier_name": "Tier 3: Local Community Access",
+        "is_bridge": false,
+        "severed_length_m": 2245.0,
+        "severed_length_km": 2.245,
+        "stage_idx": 2,
+        "stage_key": "minor",
+        "stage_name": "Minor Flood (+2.5m)",
+        "delta_h_m": 2.5,
+        "water_depth_est_m": 2.3,
+        "impassable_for": "all_vehicles",
+        "hazard_level": "critical",
+        "stroke_color": "#ea580c",
+        "line_width": 2.0
+      }
+    }
+  ]
+}

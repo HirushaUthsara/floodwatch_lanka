@@ -1,0 +1,604 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_0",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.882,
+            6.958
+          ],
+          [
+            79.894261,
+            6.961773
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_a1_01",
+        "name": "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)",
+        "name_en": "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "A1",
+        "highway": "primary",
+        "tier": 1,
+        "tier_name": "Tier 1: Strategic Evacuation Arteries",
+        "is_bridge": false,
+        "severed_length_m": 1417.8,
+        "severed_length_km": 1.418,
+        "hazard_level": "critical",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_1",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.900312,
+            6.964125
+          ],
+          [
+            79.903125,
+            6.96525
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_a1_01",
+        "name": "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)",
+        "name_en": "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "A1",
+        "highway": "primary",
+        "tier": 1,
+        "tier_name": "Tier 1: Strategic Evacuation Arteries",
+        "is_bridge": false,
+        "severed_length_m": 334.8,
+        "severed_length_km": 0.335,
+        "hazard_level": "critical",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_2",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.90875,
+            6.9675
+          ],
+          [
+            79.91,
+            6.968
+          ],
+          [
+            79.9135,
+            6.969167
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_a1_01",
+        "name": "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)",
+        "name_en": "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "A1",
+        "highway": "primary",
+        "tier": 1,
+        "tier_name": "Tier 1: Strategic Evacuation Arteries",
+        "is_bridge": false,
+        "severed_length_m": 556.5,
+        "severed_length_km": 0.556,
+        "hazard_level": "critical",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_3",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.953312,
+            6.9825
+          ],
+          [
+            79.965,
+            6.988
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_a1_01",
+        "name": "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)",
+        "name_en": "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "A1",
+        "highway": "primary",
+        "tier": 1,
+        "tier_name": "Tier 1: Strategic Evacuation Arteries",
+        "is_bridge": false,
+        "severed_length_m": 1427.5,
+        "severed_length_km": 1.427,
+        "hazard_level": "critical",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_4",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.883,
+            6.942
+          ],
+          [
+            79.887737,
+            6.941368
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_low_level_rd",
+        "name": "Low Level Road (B240 Colombo - Avissawella via Kaduwela)",
+        "name_en": "Low Level Road (B240 Colombo - Avissawella via Kaduwela)",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "B240",
+        "highway": "primary",
+        "tier": 1,
+        "tier_name": "Tier 1: Strategic Evacuation Arteries",
+        "is_bridge": false,
+        "severed_length_m": 528.1,
+        "severed_length_km": 0.528,
+        "hazard_level": "critical",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_5",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.883313,
+            6.941958
+          ],
+          [
+            79.884458,
+            6.941806
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_low_level_rd",
+        "name": "Low Level Road (B240 Colombo - Avissawella via Kaduwela)",
+        "name_en": "Low Level Road (B240 Colombo - Avissawella via Kaduwela)",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "B240",
+        "highway": "primary",
+        "tier": 1,
+        "tier_name": "Tier 1: Strategic Evacuation Arteries",
+        "is_bridge": false,
+        "severed_length_m": 127.8,
+        "severed_length_km": 0.128,
+        "hazard_level": "critical",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_6",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.98462,
+            6.990511
+          ],
+          [
+            79.98474,
+            6.9935
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_e02_expressway",
+        "name": "E02 Outer Circular Expressway (OCH - Kaduwela Interchange)",
+        "name_en": "E02 Outer Circular Expressway (OCH - Kaduwela Interchange)",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "E02",
+        "highway": "motorway",
+        "tier": 1,
+        "tier_name": "Tier 1: Strategic Evacuation Arteries",
+        "is_bridge": false,
+        "severed_length_m": 330.8,
+        "severed_length_km": 0.331,
+        "hazard_level": "critical",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_7",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.98434,
+            6.9835
+          ],
+          [
+            79.984459,
+            6.986473
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_e02_expressway",
+        "name": "E02 Outer Circular Expressway (OCH - Kaduwela Interchange)",
+        "name_en": "E02 Outer Circular Expressway (OCH - Kaduwela Interchange)",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "E02",
+        "highway": "motorway",
+        "tier": 1,
+        "tier_name": "Tier 1: Strategic Evacuation Arteries",
+        "is_bridge": false,
+        "severed_length_m": 329.0,
+        "severed_length_km": 0.329,
+        "hazard_level": "critical",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_8",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.984741,
+            6.993523
+          ],
+          [
+            79.985,
+            7.0
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_e02_expressway",
+        "name": "E02 Outer Circular Expressway (OCH - Kaduwela Interchange)",
+        "name_en": "E02 Outer Circular Expressway (OCH - Kaduwela Interchange)",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "E02",
+        "highway": "motorway",
+        "tier": 1,
+        "tier_name": "Tier 1: Strategic Evacuation Arteries",
+        "is_bridge": false,
+        "severed_length_m": 716.9,
+        "severed_length_km": 0.717,
+        "hazard_level": "critical",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_9",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.984,
+            6.975
+          ],
+          [
+            79.984295,
+            6.982363
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_e02_expressway",
+        "name": "E02 Outer Circular Expressway (OCH - Kaduwela Interchange)",
+        "name_en": "E02 Outer Circular Expressway (OCH - Kaduwela Interchange)",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "E02",
+        "highway": "motorway",
+        "tier": 1,
+        "tier_name": "Tier 1: Strategic Evacuation Arteries",
+        "is_bridge": false,
+        "severed_length_m": 814.9,
+        "severed_length_km": 0.815,
+        "hazard_level": "critical",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_10",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.885,
+            6.945
+          ],
+          [
+            79.887,
+            6.9465
+          ],
+          [
+            79.889,
+            6.948
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_bridge_sedawatte",
+        "name": "Sedawatte Bridge / Kolonnawa Crossing",
+        "name_en": "Sedawatte Bridge / Kolonnawa Crossing",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "",
+        "highway": "secondary",
+        "tier": 2,
+        "tier_name": "Tier 2: Regional Connectors",
+        "is_bridge": true,
+        "severed_length_m": 552.7,
+        "severed_length_km": 0.553,
+        "hazard_level": "critical",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_11",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.88025,
+            6.955875
+          ],
+          [
+            79.881,
+            6.9565
+          ],
+          [
+            79.884,
+            6.959
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_bridge_new_kelani",
+        "name": "New Kelani Bridge / Golden Gate Kelani (A1 Entry)",
+        "name_en": "New Kelani Bridge / Golden Gate Kelani (A1 Entry)",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "",
+        "highway": "trunk",
+        "tier": 1,
+        "tier_name": "Tier 1: Strategic Evacuation Arteries",
+        "is_bridge": true,
+        "severed_length_m": 539.6,
+        "severed_length_km": 0.54,
+        "hazard_level": "critical",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_12",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.9455,
+            6.973167
+          ],
+          [
+            79.94125,
+            6.974583
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_b214",
+        "name": "B214 Kaduwela - Biyagama Road",
+        "name_en": "B214 Kaduwela - Biyagama Road",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "B214",
+        "highway": "secondary",
+        "tier": 2,
+        "tier_name": "Tier 2: Regional Connectors",
+        "is_bridge": false,
+        "severed_length_m": 495.1,
+        "severed_length_km": 0.495,
+        "hazard_level": "high",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_13",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.955812,
+            6.9695
+          ],
+          [
+            79.955,
+            6.97
+          ],
+          [
+            79.94575,
+            6.973083
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_b214",
+        "name": "B214 Kaduwela - Biyagama Road",
+        "name_en": "B214 Kaduwela - Biyagama Road",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "B214",
+        "highway": "secondary",
+        "tier": 2,
+        "tier_name": "Tier 2: Regional Connectors",
+        "is_bridge": false,
+        "severed_length_m": 1183.0,
+        "severed_length_km": 1.183,
+        "hazard_level": "high",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_14",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.888,
+            6.96
+          ],
+          [
+            79.889115,
+            6.959303
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_b096",
+        "name": "B096 Kelaniya - Peliyagoda Link",
+        "name_en": "B096 Kelaniya - Peliyagoda Link",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "B096",
+        "highway": "secondary",
+        "tier": 2,
+        "tier_name": "Tier 2: Regional Connectors",
+        "is_bridge": false,
+        "severed_length_m": 145.3,
+        "severed_length_km": 0.145,
+        "hazard_level": "high",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_15",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.892806,
+            6.956996
+          ],
+          [
+            79.896,
+            6.955
+          ],
+          [
+            79.905,
+            6.95
+          ],
+          [
+            79.9056,
+            6.9497
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_b096",
+        "name": "B096 Kelaniya - Peliyagoda Link",
+        "name_en": "B096 Kelaniya - Peliyagoda Link",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "B096",
+        "highway": "secondary",
+        "tier": 2,
+        "tier_name": "Tier 2: Regional Connectors",
+        "is_bridge": false,
+        "severed_length_m": 1628.5,
+        "severed_length_km": 1.629,
+        "hazard_level": "high",
+        "flood_event": "june2024"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sev_road_june2024_16",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.882,
+            6.945
+          ],
+          [
+            79.885,
+            6.944
+          ],
+          [
+            79.889,
+            6.943
+          ],
+          [
+            79.889857,
+            6.942429
+          ]
+        ]
+      },
+      "properties": {
+        "osm_id": "way/osm_sedawatte_main_st",
+        "name": "Sedawatte Main Street",
+        "name_en": "Sedawatte Main Street",
+        "name_si": "",
+        "name_ta": "",
+        "ref": "",
+        "highway": "residential",
+        "tier": 3,
+        "tier_name": "Tier 3: Local Community Access",
+        "is_bridge": false,
+        "severed_length_m": 919.0,
+        "severed_length_km": 0.919,
+        "hazard_level": "moderate",
+        "flood_event": "june2024"
+      }
+    }
+  ]
+}

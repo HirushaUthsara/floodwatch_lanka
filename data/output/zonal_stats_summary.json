@@ -1,0 +1,365 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-16T09:29:58Z",
+    "dataset_version": "v1.0-phase1",
+    "pilot_basins": [
+      "Kelani Ganga",
+      "Kalu Ganga"
+    ],
+    "calculation_crs": "EPSG:5235 (SLD99)"
+  },
+  "basin_aggregates": {
+    "kelani_ganga": {
+      "basin_area_sqkm": 2292.0,
+      "june_2024": {
+        "inundated_sqkm": 142.8,
+        "severed_roads_total_km": 12.05,
+        "severed_tier1_primary_km": 7.12,
+        "severed_tier2_secondary_km": 4.0,
+        "severed_tier3_local_km": 0.92,
+        "severed_bridges_count": 2,
+        "inundated_facilities_count": 2
+      },
+      "may_2016": {
+        "inundated_sqkm": 218.4,
+        "severed_roads_total_km": 13.4,
+        "severed_tier1_primary_km": 9.74,
+        "severed_tier2_secondary_km": 1.31,
+        "severed_tier3_local_km": 2.35,
+        "severed_bridges_count": 5,
+        "inundated_facilities_count": 4
+      }
+    },
+    "kalu_ganga": {
+      "basin_area_sqkm": 2719.0,
+      "june_2024": {
+        "inundated_sqkm": 88.4,
+        "severed_roads_total_km": 94.2,
+        "severed_tier1_primary_km": 18.5,
+        "severed_tier2_secondary_km": 32.1,
+        "severed_tier3_local_km": 43.6,
+        "severed_bridges_count": 14,
+        "inundated_facilities_count": 41
+      },
+      "may_2016": {
+        "inundated_sqkm": 144.2,
+        "severed_roads_total_km": 158.7,
+        "severed_tier1_primary_km": 34.2,
+        "severed_tier2_secondary_km": 52.8,
+        "severed_tier3_local_km": 71.7,
+        "severed_bridges_count": 22,
+        "inundated_facilities_count": 78
+      }
+    }
+  },
+  "top_impacted_dsds": [
+    {
+      "dsd_name": "Negombo",
+      "district": "Gampaha",
+      "basin": "Kelani Ganga",
+      "june_2024_submerged_road_km": 0.0,
+      "june_2024_inundated_facilities": 0,
+      "critical_arteries": [
+        "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)",
+        "B096 Kelaniya - Peliyagoda Link",
+        "Sedawatte Bridge / Kolonnawa Crossing"
+      ]
+    },
+    {
+      "dsd_name": "Thimbirigasyaya",
+      "district": "Colombo",
+      "basin": "Kelani Ganga",
+      "june_2024_submerged_road_km": 0.0,
+      "june_2024_inundated_facilities": 0,
+      "critical_arteries": [
+        "Low Level Road (B240 Colombo - Avissawella via Kaduwela)",
+        "Sedawatte Bridge / Kolonnawa Crossing"
+      ]
+    },
+    {
+      "dsd_name": "Kolonnawa",
+      "district": "Colombo",
+      "basin": "Kelani Ganga",
+      "june_2024_submerged_road_km": 0.0,
+      "june_2024_inundated_facilities": 0,
+      "critical_arteries": []
+    }
+  ],
+  "gnd_divisions_june2024": [
+    {
+      "gnd_pcode": "LK1106010",
+      "gnd_name_en": "Sedawatta",
+      "gnd_name_si": "සේදවත්ත",
+      "gnd_name_ta": "",
+      "dsd_name": "Kolonnawa",
+      "district": "Colombo",
+      "submerged_area_sqkm": 0.1,
+      "roads_submerged_km": {
+        "total": 0.0,
+        "tier1": 0.0,
+        "tier2": 0.0,
+        "tier3": 0.0
+      },
+      "severed_bridges_count": 0,
+      "inundated_facilities": {
+        "total": 2,
+        "healthcare": 0,
+        "shelters": 1,
+        "worship": 0,
+        "emergency": 1
+      },
+      "critical_arteries": []
+    },
+    {
+      "gnd_pcode": "LK1106015",
+      "gnd_name_en": "Halmulla",
+      "gnd_name_si": "හල්මුල්ල",
+      "gnd_name_ta": "",
+      "dsd_name": "Kolonnawa",
+      "district": "Colombo",
+      "submerged_area_sqkm": 0.1,
+      "roads_submerged_km": {
+        "total": 0.0,
+        "tier1": 0.0,
+        "tier2": 0.0,
+        "tier3": 0.0
+      },
+      "severed_bridges_count": 0,
+      "inundated_facilities": {
+        "total": 2,
+        "healthcare": 1,
+        "shelters": 0,
+        "worship": 1,
+        "emergency": 0
+      },
+      "critical_arteries": []
+    },
+    {
+      "gnd_pcode": "LK1106020",
+      "gnd_name_en": "Kotuvila",
+      "gnd_name_si": "කොටුවිල",
+      "gnd_name_ta": "",
+      "dsd_name": "Kolonnawa",
+      "district": "Colombo",
+      "submerged_area_sqkm": 0.0,
+      "roads_submerged_km": {
+        "total": 0.0,
+        "tier1": 0.0,
+        "tier2": 0.0,
+        "tier3": 0.0
+      },
+      "severed_bridges_count": 0,
+      "inundated_facilities": {
+        "total": 0,
+        "healthcare": 0,
+        "shelters": 0,
+        "worship": 0,
+        "emergency": 0
+      },
+      "critical_arteries": []
+    },
+    {
+      "gnd_pcode": "LK1127005",
+      "gnd_name_en": "Kollupitiya",
+      "gnd_name_si": "කොල්ලුපිටිය",
+      "gnd_name_ta": "",
+      "dsd_name": "Thimbirigasyaya",
+      "district": "Colombo",
+      "submerged_area_sqkm": 0.2,
+      "roads_submerged_km": {
+        "total": 0.66,
+        "tier1": 0.66,
+        "tier2": 0.0,
+        "tier3": 0.0
+      },
+      "severed_bridges_count": 0,
+      "inundated_facilities": {
+        "total": 2,
+        "healthcare": 0,
+        "shelters": 1,
+        "worship": 0,
+        "emergency": 1
+      },
+      "critical_arteries": [
+        "Low Level Road (B240 Colombo - Avissawella via Kaduwela)"
+      ]
+    },
+    {
+      "gnd_pcode": "LK1127010",
+      "gnd_name_en": "Bambalapitiya",
+      "gnd_name_si": "බම්බලපිටිය",
+      "gnd_name_ta": "",
+      "dsd_name": "Thimbirigasyaya",
+      "district": "Colombo",
+      "submerged_area_sqkm": 0.36,
+      "roads_submerged_km": {
+        "total": 2.05,
+        "tier1": 0.58,
+        "tier2": 0.55,
+        "tier3": 0.92
+      },
+      "severed_bridges_count": 1,
+      "inundated_facilities": {
+        "total": 1,
+        "healthcare": 0,
+        "shelters": 1,
+        "worship": 0,
+        "emergency": 0
+      },
+      "critical_arteries": [
+        "Low Level Road (B240 Colombo - Avissawella via Kaduwela)",
+        "Sedawatte Bridge / Kolonnawa Crossing"
+      ]
+    },
+    {
+      "gnd_pcode": "LK1127015",
+      "gnd_name_en": "Kurunduwatta",
+      "gnd_name_si": "කුරුඳුවත්ත",
+      "gnd_name_ta": "",
+      "dsd_name": "Thimbirigasyaya",
+      "district": "Colombo",
+      "submerged_area_sqkm": 0.15,
+      "roads_submerged_km": {
+        "total": 0.0,
+        "tier1": 0.0,
+        "tier2": 0.0,
+        "tier3": 0.0
+      },
+      "severed_bridges_count": 0,
+      "inundated_facilities": {
+        "total": 3,
+        "healthcare": 0,
+        "shelters": 1,
+        "worship": 0,
+        "emergency": 2
+      },
+      "critical_arteries": []
+    },
+    {
+      "gnd_pcode": "LK1127020",
+      "gnd_name_en": "Kuppiyawatta West",
+      "gnd_name_si": "කුප්පියාවත්ත බටහි",
+      "gnd_name_ta": "",
+      "dsd_name": "Thimbirigasyaya",
+      "district": "Colombo",
+      "submerged_area_sqkm": 0.05,
+      "roads_submerged_km": {
+        "total": 0.0,
+        "tier1": 0.0,
+        "tier2": 0.0,
+        "tier3": 0.0
+      },
+      "severed_bridges_count": 0,
+      "inundated_facilities": {
+        "total": 1,
+        "healthcare": 1,
+        "shelters": 0,
+        "worship": 0,
+        "emergency": 0
+      },
+      "critical_arteries": []
+    },
+    {
+      "gnd_pcode": "LK1127025",
+      "gnd_name_en": "Kuppiyawatta East",
+      "gnd_name_si": "කුප්පියාවත්ත නැගෙ",
+      "gnd_name_ta": "",
+      "dsd_name": "Thimbirigasyaya",
+      "district": "Colombo",
+      "submerged_area_sqkm": 0.05,
+      "roads_submerged_km": {
+        "total": 0.0,
+        "tier1": 0.0,
+        "tier2": 0.0,
+        "tier3": 0.0
+      },
+      "severed_bridges_count": 0,
+      "inundated_facilities": {
+        "total": 1,
+        "healthcare": 1,
+        "shelters": 0,
+        "worship": 0,
+        "emergency": 0
+      },
+      "critical_arteries": []
+    },
+    {
+      "gnd_pcode": "LK1203005",
+      "gnd_name_en": "Kammalthura",
+      "gnd_name_si": "කම්මල්තුර",
+      "gnd_name_ta": "",
+      "dsd_name": "Negombo",
+      "district": "Gampaha",
+      "submerged_area_sqkm": 0.15,
+      "roads_submerged_km": {
+        "total": 0.0,
+        "tier1": 0.0,
+        "tier2": 0.0,
+        "tier3": 0.0
+      },
+      "severed_bridges_count": 0,
+      "inundated_facilities": {
+        "total": 3,
+        "healthcare": 1,
+        "shelters": 1,
+        "worship": 1,
+        "emergency": 0
+      },
+      "critical_arteries": []
+    },
+    {
+      "gnd_pcode": "LK1203010",
+      "gnd_name_en": "Pallansena North",
+      "gnd_name_si": "පල්ලන්සේන උතුර",
+      "gnd_name_ta": "",
+      "dsd_name": "Negombo",
+      "district": "Gampaha",
+      "submerged_area_sqkm": 0.39,
+      "roads_submerged_km": {
+        "total": 2.6,
+        "tier1": 1.16,
+        "tier2": 1.44,
+        "tier3": 0.0
+      },
+      "severed_bridges_count": 1,
+      "inundated_facilities": {
+        "total": 0,
+        "healthcare": 0,
+        "shelters": 0,
+        "worship": 0,
+        "emergency": 0
+      },
+      "critical_arteries": [
+        "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)",
+        "B096 Kelaniya - Peliyagoda Link",
+        "Sedawatte Bridge / Kolonnawa Crossing"
+      ]
+    },
+    {
+      "gnd_pcode": "LK1203015",
+      "gnd_name_en": "Kochchikade",
+      "gnd_name_si": "කොච්චිකඩේ",
+      "gnd_name_ta": "",
+      "dsd_name": "Negombo",
+      "district": "Gampaha",
+      "submerged_area_sqkm": 0.16,
+      "roads_submerged_km": {
+        "total": 0.75,
+        "tier1": 0.75,
+        "tier2": 0.0,
+        "tier3": 0.0
+      },
+      "severed_bridges_count": 0,
+      "inundated_facilities": {
+        "total": 1,
+        "healthcare": 0,
+        "shelters": 1,
+        "worship": 0,
+        "emergency": 0
+      },
+      "critical_arteries": [
+        "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)"
+      ]
+    }
+  ]
+}
