@@ -1,0 +1,152 @@
+{
+  "type": "FeatureCollection",
+  "name": "live_weather_feed",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "WX_KITULGALA",
+        "name": "Kitulgala (Kelani Headwaters)",
+        "name_si": "කිතුල්ගල (කැළණි ඉහළ ද්‍රෝණිය)",
+        "name_ta": "கித்துல்கல (களனி மேல் நீரேந்து)",
+        "basin": "Kelani Ganga",
+        "role": "Upper Catchment Convective Cloudburst Sensor",
+        "past_24h_mm": 1.5,
+        "forecast_24h_mm": 3.4,
+        "api_index": 2.5,
+        "severity_code": "normal_monsoon",
+        "severity_label": "Normal Monsoonal Showers (<50 mm)",
+        "badge_color": "#10b981",
+        "downstream_lag_h": 12.0,
+        "flash_flood_risk": "Low",
+        "landslide_risk": "Low / Stable",
+        "advisory_en": "Normal rainfall across Kitulgala (Kelani Headwaters). River catchment absorption capacity is optimal. No active flood alerts.",
+        "advisory_si": "කිතුල්ගල (කැළණි ඉහළ ද්‍රෝණිය) අවට සාමාන්‍ය වර්ෂාපතනයක්. ගංවතුර අවදානමක් නොමැත. සාමාන්‍ය කටයුතු සුපුරුදු පරිදි.",
+        "advisory_ta": "கித்துல்கல (களனி மேல் நீரேந்து) பகுதியில் இயல்பான மழை. வெள்ள அபாயம் இல்லை.",
+        "temp_c": 25.0,
+        "humidity": 92,
+        "wind_kmh": 5.9,
+        "timestamp_utc": "2026-11-16T13:08:33Z",
+        "timestamp_ist": "2026-11-16 18:38:33 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.4184,
+          6.9932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "WX_AVISSAWELLA",
+        "name": "Avissawella / Glencourse (Midstream)",
+        "name_si": "අවිස්සාවේල්ල (කැළණි මැද ද්‍රෝණිය)",
+        "name_ta": "அவிசாவளை (களனி நடுத்தர நீரேந்து)",
+        "basin": "Kelani Ganga",
+        "role": "Midstream Alluvial Inflow Sensor",
+        "past_24h_mm": 1.0,
+        "forecast_24h_mm": 1.8,
+        "api_index": 1.7,
+        "severity_code": "normal_monsoon",
+        "severity_label": "Normal Monsoonal Showers (<50 mm)",
+        "badge_color": "#10b981",
+        "downstream_lag_h": 6.0,
+        "flash_flood_risk": "Low",
+        "landslide_risk": "Low / Stable",
+        "advisory_en": "Normal rainfall across Avissawella / Glencourse (Midstream). River catchment absorption capacity is optimal. No active flood alerts.",
+        "advisory_si": "අවිස්සාවේල්ල (කැළණි මැද ද්‍රෝණිය) අවට සාමාන්‍ය වර්ෂාපතනයක්. ගංවතුර අවදානමක් නොමැත. සාමාන්‍ය කටයුතු සුපුරුදු පරිදි.",
+        "advisory_ta": "அவிசாவளை (களனி நடுத்தர நீரேந்து) பகுதியில் இயல்பான மழை. வெள்ள அபாயம் இல்லை.",
+        "temp_c": 25.8,
+        "humidity": 87,
+        "wind_kmh": 3.5,
+        "timestamp_utc": "2026-11-16T13:08:33Z",
+        "timestamp_ist": "2026-11-16 18:38:33 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2031,
+          6.9542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "WX_COLOMBO",
+        "name": "Colombo / Modara (Lower Estuary)",
+        "name_si": "කොළඹ / මෝදර (කැළණි මෝය)",
+        "name_ta": "கொழும்பு / மோதரை (களனி முகத்துவாரம்)",
+        "basin": "Kelani Ganga",
+        "role": "Coastal Tidal Backwater & Urban Runoff Sensor",
+        "past_24h_mm": 0.8,
+        "forecast_24h_mm": 0.3,
+        "api_index": 1.3,
+        "severity_code": "normal_monsoon",
+        "severity_label": "Normal Monsoonal Showers (<50 mm)",
+        "badge_color": "#10b981",
+        "downstream_lag_h": 0.0,
+        "flash_flood_risk": "Low",
+        "landslide_risk": "Low / Stable",
+        "advisory_en": "Normal rainfall across Colombo / Modara (Lower Estuary). River catchment absorption capacity is optimal. No active flood alerts.",
+        "advisory_si": "කොළඹ / මෝදර (කැළණි මෝය) අවට සාමාන්‍ය වර්ෂාපතනයක්. ගංවතුර අවදානමක් නොමැත. සාමාන්‍ය කටයුතු සුපුරුදු පරිදි.",
+        "advisory_ta": "கொழும்பு / மோதரை (களனி முகத்துவாரம்) பகுதியில் இயல்பான மழை. வெள்ள அபாயம் இல்லை.",
+        "temp_c": 27.4,
+        "humidity": 80,
+        "wind_kmh": 6.9,
+        "timestamp_utc": "2026-11-16T13:08:33Z",
+        "timestamp_ist": "2026-11-16 18:38:33 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8732,
+          6.9564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "WX_RATNAPURA",
+        "name": "Ratnapura (Kalu Ganga Basin)",
+        "name_si": "රත්නපුර (කළු ගඟ ද්‍රෝණිය)",
+        "name_ta": "இரத்தினபுரி (களு கங்கை நீரேந்து)",
+        "basin": "Kalu Ganga",
+        "role": "Flash Flood Mountain Escarpment Sensor",
+        "past_24h_mm": 1.0,
+        "forecast_24h_mm": 2.6,
+        "api_index": 1.7,
+        "severity_code": "normal_monsoon",
+        "severity_label": "Normal Monsoonal Showers (<50 mm)",
+        "badge_color": "#10b981",
+        "downstream_lag_h": 4.0,
+        "flash_flood_risk": "Low",
+        "landslide_risk": "Low / Stable",
+        "advisory_en": "Normal rainfall across Ratnapura (Kalu Ganga Basin). River catchment absorption capacity is optimal. No active flood alerts.",
+        "advisory_si": "රත්නපුර (කළු ගඟ ද්‍රෝණිය) අවට සාමාන්‍ය වර්ෂාපතනයක්. ගංවතුර අවදානමක් නොමැත. සාමාන්‍ය කටයුතු සුපුරුදු පරිදි.",
+        "advisory_ta": "இரத்தினபுரி (களு கங்கை நீரேந்து) பகுதியில் இயல்பான மழை. வெள்ள அபாயம் இல்லை.",
+        "temp_c": 26.1,
+        "humidity": 85,
+        "wind_kmh": 6.1,
+        "timestamp_utc": "2026-11-16T13:08:33Z",
+        "timestamp_ist": "2026-11-16 18:38:33 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.4021,
+          6.6828
+        ]
+      }
+    }
+  ]
+}
