@@ -1,0 +1,386 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "fac_may2016_0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.924,
+          6.931
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_idh_angoda",
+        "name": "National Institute of Infectious Diseases (IDH Angoda)",
+        "name_en": "National Institute of Infectious Diseases (IDH Angoda)",
+        "name_si": "",
+        "name_ta": "",
+        "category": "healthcare",
+        "facility_type": "hospital",
+        "status": "safe",
+        "inundated": false,
+        "distance_to_flood_m": 2446.5,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.869,
+          6.919
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_national_hospital",
+        "name": "National Hospital of Sri Lanka (NHSL Colombo)",
+        "name_en": "National Hospital of Sri Lanka (NHSL Colombo)",
+        "name_si": "",
+        "name_ta": "",
+        "category": "healthcare",
+        "facility_type": "hospital",
+        "status": "safe",
+        "inundated": false,
+        "distance_to_flood_m": 1468.1,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.918,
+          6.959
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_kelaniya_hospital",
+        "name": "Kelaniya Base Hospital",
+        "name_en": "Kelaniya Base Hospital",
+        "name_si": "",
+        "name_ta": "",
+        "category": "healthcare",
+        "facility_type": "hospital",
+        "status": "safe",
+        "inundated": false,
+        "distance_to_flood_m": 968.7,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.012,
+          6.924
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_nawagamuwa_hospital",
+        "name": "Nawagamuwa Regional Hospital",
+        "name_en": "Nawagamuwa Regional Hospital",
+        "name_si": "",
+        "name_ta": "",
+        "category": "healthcare",
+        "facility_type": "hospital",
+        "status": "safe",
+        "inundated": false,
+        "distance_to_flood_m": 10042.8,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.932,
+          6.925
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_mulleriyawa_hospital",
+        "name": "Mulleriyawa Base Hospital (Colombo East)",
+        "name_en": "Mulleriyawa Base Hospital (Colombo East)",
+        "name_si": "",
+        "name_ta": "",
+        "category": "healthcare",
+        "facility_type": "hospital",
+        "status": "safe",
+        "inundated": false,
+        "distance_to_flood_m": 3512.6,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.885,
+          6.943
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_sedawatte_school",
+        "name": "Sedawatte Siddhartha Maha Vidyalaya (Evacuation Centre)",
+        "name_en": "Sedawatte Siddhartha Maha Vidyalaya (Evacuation Centre)",
+        "name_si": "",
+        "name_ta": "",
+        "category": "shelter_education",
+        "facility_type": "school",
+        "status": "inundated",
+        "inundated": true,
+        "distance_to_flood_m": 0.0,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.894,
+          6.938
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_wellampitiya_school",
+        "name": "Wellampitiya Sri Rahula Maha Vidyalaya",
+        "name_en": "Wellampitiya Sri Rahula Maha Vidyalaya",
+        "name_si": "",
+        "name_ta": "",
+        "category": "shelter_education",
+        "facility_type": "school",
+        "status": "inundated",
+        "inundated": true,
+        "distance_to_flood_m": 0.0,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.978,
+          6.934
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_kaduwela_college",
+        "name": "Kaduwela Central College",
+        "name_en": "Kaduwela Central College",
+        "name_si": "",
+        "name_ta": "",
+        "category": "shelter_education",
+        "facility_type": "school",
+        "status": "safe",
+        "inundated": false,
+        "distance_to_flood_m": 6605.5,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.912,
+          6.962
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_kelaniya_presidents",
+        "name": "Kelaniya President's College",
+        "name_en": "Kelaniya President's College",
+        "name_si": "",
+        "name_ta": "",
+        "category": "shelter_education",
+        "facility_type": "school",
+        "status": "safe",
+        "inundated": false,
+        "distance_to_flood_m": 317.9,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.921,
+          6.953
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_kelaniya_temple",
+        "name": "Kelaniya Raja Maha Vihara (Historic Temple & Relief Haven)",
+        "name_en": "Kelaniya Raja Maha Vihara (Historic Temple & Relief Haven)",
+        "name_si": "",
+        "name_ta": "",
+        "category": "community_worship",
+        "facility_type": "place_of_worship",
+        "status": "safe",
+        "inundated": false,
+        "distance_to_flood_m": 1702.8,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.015,
+          6.925
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_nawagamuwa_devalaya",
+        "name": "Nawagamuwa Sri Sugathabimbaramaya & Devalaya",
+        "name_en": "Nawagamuwa Sri Sugathabimbaramaya & Devalaya",
+        "name_si": "",
+        "name_ta": "",
+        "category": "community_worship",
+        "facility_type": "place_of_worship",
+        "status": "safe",
+        "inundated": false,
+        "distance_to_flood_m": 10038.6,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.905,
+          6.948
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_st_seba_church",
+        "name": "St. Anne's Church Pilapitiya (Kelani Floodplain)",
+        "name_en": "St. Anne's Church Pilapitiya (Kelani Floodplain)",
+        "name_si": "",
+        "name_ta": "",
+        "category": "community_worship",
+        "facility_type": "place_of_worship",
+        "status": "safe",
+        "inundated": false,
+        "distance_to_flood_m": 911.3,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.892,
+          6.937
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_wellampitiya_police",
+        "name": "Wellampitiya Police Station & Flood Incident Command",
+        "name_en": "Wellampitiya Police Station & Flood Incident Command",
+        "name_si": "",
+        "name_ta": "",
+        "category": "emergency",
+        "facility_type": "police",
+        "status": "inundated",
+        "inundated": true,
+        "distance_to_flood_m": 0.0,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.897,
+          6.933
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_kolonnawa_fire",
+        "name": "Kolonnawa Municipal Fire & Rescue Station",
+        "name_en": "Kolonnawa Municipal Fire & Rescue Station",
+        "name_si": "",
+        "name_ta": "",
+        "category": "emergency",
+        "facility_type": "fire_station",
+        "status": "inundated",
+        "inundated": true,
+        "distance_to_flood_m": 0.0,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fac_may2016_14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.979,
+          6.933
+        ]
+      },
+      "properties": {
+        "osm_id": "node/osm_kaduwela_police",
+        "name": "Kaduwela Police Division HQ",
+        "name_en": "Kaduwela Police Division HQ",
+        "name_si": "",
+        "name_ta": "",
+        "category": "emergency",
+        "facility_type": "police",
+        "status": "safe",
+        "inundated": false,
+        "distance_to_flood_m": 6761.9,
+        "flood_event": "may2016",
+        "address": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "event_id": "june_2024_s1",
+        "basin": "Kelani Ganga",
+        "region": "Lower Alluvial Corridor (Modara to Hanwella)",
+        "flood_class": 1,
+        "class_label": "Calibrated Radar Water",
+        "sar_sensor": "Sentinel-1A IW GRDH Dual-Pol (VV+VH)",
+        "area_sqkm": 45.6,
+        "max_depth_m": 2.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.859,
+              6.9686
+            ],
+            [
+              79.872,
+              6.9616
+            ],
+            [
+              79.884,
+              6.9566
+            ],
+            [
+              79.899,
+              6.9536
+            ],
+            [
+              79.914,
+              6.9566
+            ],
+            [
+              79.934,
+              6.9536
+            ],
+            [
+              79.954,
+              6.9506
+            ],
+            [
+              79.974,
+              6.9466
+            ],
+            [
+              79.999,
+              6.9406
+            ],
+            [
+              80.034,
+              6.9236
+            ],
+            [
+              80.074,
+              6.9066
+            ],
+            [
+              80.086,
+              6.8894
+            ],
+            [
+              80.046,
+              6.9064
+            ],
+            [
+              80.011,
+              6.9234
+            ],
+            [
+              79.986,
+              6.9294
+            ],
+            [
+              79.966,
+              6.9334
+            ],
+            [
+              79.946,
+              6.9364
+            ],
+            [
+              79.926,
+              6.9394
+            ],
+            [
+              79.911,
+              6.9364
+            ],
+            [
+              79.896,
+              6.9394
+            ],
+            [
+              79.884,
+              6.9444
+            ],
+            [
+              79.871,
+              6.9514
+            ],
+            [
+              79.859,
+              6.9686
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "event_id": "june_2024_s1",
+        "basin": "Kelani Ganga",
+        "region": "Kolonnawa Basin & Sedawatte Pan",
+        "flood_class": 1,
+        "class_label": "Submerged Lowland Settlement",
+        "sar_sensor": "Sentinel-1A IW GRDH Dual-Pol (VV+VH)",
+        "area_sqkm": 18.5,
+        "max_depth_m": 2.1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.873,
+              6.927
+            ],
+            [
+              79.923,
+              6.928
+            ],
+            [
+              79.934,
+              6.954
+            ],
+            [
+              79.892,
+              6.959
+            ],
+            [
+              79.871,
+              6.945
+            ],
+            [
+              79.873,
+              6.927
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "event_id": "june_2024_s1",
+        "basin": "Kelani Ganga",
+        "region": "Kaduwela & Biyagama Industrial Lowlands",
+        "flood_class": 1,
+        "class_label": "Alluvial Inundation Pool",
+        "sar_sensor": "Sentinel-1A IW GRDH Dual-Pol (VV+VH)",
+        "area_sqkm": 24.2,
+        "max_depth_m": 2.6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.949,
+              6.92
+            ],
+            [
+              80.003,
+              6.919
+            ],
+            [
+              80.025,
+              6.962
+            ],
+            [
+              79.96,
+              6.966
+            ],
+            [
+              79.949,
+              6.92
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "event_id": "june_2024_s1",
+        "basin": "Kalu Ganga",
+        "region": "Welipenna E01 Corridor",
+        "flood_class": 1,
+        "class_label": "Expressway Causeway Inundation",
+        "sar_sensor": "Sentinel-1A IW GRDH Dual-Pol (VV+VH)",
+        "area_sqkm": 14.6,
+        "max_depth_m": 1.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.025,
+              6.433
+            ],
+            [
+              80.064,
+              6.431
+            ],
+            [
+              80.069,
+              6.474
+            ],
+            [
+              80.028,
+              6.47
+            ],
+            [
+              80.025,
+              6.433
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "event_id": "june_2024_s1",
+        "basin": "Kelani Ganga",
+        "region": "Malwana & Dompe Agricultural Polders",
+        "flood_class": 2,
+        "class_label": "Flooded Agricultural Paddy (Double-Bounce)",
+        "sar_sensor": "Sentinel-1A IW GRDH Dual-Pol (VV+VH)",
+        "area_sqkm": 16.8,
+        "max_depth_m": 1.2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.97,
+              6.95
+            ],
+            [
+              80.005,
+              6.952
+            ],
+            [
+              80.008,
+              6.965
+            ],
+            [
+              79.972,
+              6.963
+            ],
+            [
+              79.97,
+              6.95
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

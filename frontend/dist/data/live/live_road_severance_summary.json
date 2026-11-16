@@ -1,0 +1,472 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-16T13:45:59.129994+00:00",
+    "engine": "FloodWatch Lanka Real-Time Crisis Operations Center",
+    "calculation_crs": "EPSG:5235 (SLD99)",
+    "output_crs": "EPSG:4326 (WGS84)",
+    "active_live_stage": {
+      "stage_idx": 0,
+      "stage_key": "normal",
+      "stage_name": "Normal / Baseflow",
+      "delta_h_m": 0.0
+    }
+  },
+  "stages": {
+    "normal": {
+      "stage_idx": 0,
+      "stage_key": "normal",
+      "stage_name": "Normal / Baseflow",
+      "delta_h_m": 0.0,
+      "hazard_color": "#10b981",
+      "calculation_crs": "EPSG:5235 (SLD99)",
+      "output_crs": "EPSG:4326 (WGS84)",
+      "total_severed_km": 0.0,
+      "total_severed_segments": 0,
+      "tier_breakdown": {
+        "tier1_km": 0.0,
+        "tier2_km": 0.0,
+        "tier3_km": 0.0
+      },
+      "tier1_primary_km": 0.0,
+      "tier2_secondary_km": 0.0,
+      "tier3_local_km": 0.0,
+      "severed_bridges_count": 0,
+      "named_corridors_impacted": 0,
+      "by_highway": []
+    },
+    "alert": {
+      "stage_idx": 1,
+      "stage_key": "alert",
+      "stage_name": "Alert Level (+1.5m)",
+      "delta_h_m": 1.5,
+      "hazard_color": "#f59e0b",
+      "calculation_crs": "EPSG:5235 (SLD99)",
+      "output_crs": "EPSG:4326 (WGS84)",
+      "total_severed_km": 1.62,
+      "total_severed_segments": 3,
+      "tier_breakdown": {
+        "tier1_km": 0.0,
+        "tier2_km": 0.0,
+        "tier3_km": 1.62
+      },
+      "tier1_primary_km": 0.0,
+      "tier2_secondary_km": 0.0,
+      "tier3_local_km": 1.62,
+      "severed_bridges_count": 0,
+      "named_corridors_impacted": 3,
+      "by_highway": [
+        {
+          "name": "Nawagamuwa Riverbank Lane",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 0.81,
+          "segments": 1,
+          "max_depth_m": 1.3,
+          "is_bridge": false
+        },
+        {
+          "name": "Wellampitiya - Brandiyawatte Access Road",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 0.47,
+          "segments": 1,
+          "max_depth_m": 1.3,
+          "is_bridge": false
+        },
+        {
+          "name": "Sedawatte Main Street",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 0.35,
+          "segments": 1,
+          "max_depth_m": 1.3,
+          "is_bridge": false
+        }
+      ]
+    },
+    "minor": {
+      "stage_idx": 2,
+      "stage_key": "minor",
+      "stage_name": "Minor Flood (+2.5m)",
+      "delta_h_m": 2.5,
+      "hazard_color": "#ea580c",
+      "calculation_crs": "EPSG:5235 (SLD99)",
+      "output_crs": "EPSG:4326 (WGS84)",
+      "total_severed_km": 25.56,
+      "total_severed_segments": 7,
+      "tier_breakdown": {
+        "tier1_km": 14.68,
+        "tier2_km": 3.97,
+        "tier3_km": 6.92
+      },
+      "tier1_primary_km": 14.68,
+      "tier2_secondary_km": 3.97,
+      "tier3_local_km": 6.92,
+      "severed_bridges_count": 1,
+      "named_corridors_impacted": 7,
+      "by_highway": [
+        {
+          "name": "Low Level Road (B240 Colombo - Avissawella via Kaduwela)",
+          "ref": "B240",
+          "tier": 1,
+          "submerged_km": 14.68,
+          "segments": 1,
+          "max_depth_m": 1.7,
+          "is_bridge": false
+        },
+        {
+          "name": "B096 Kelaniya - Peliyagoda Link",
+          "ref": "B096",
+          "tier": 2,
+          "submerged_km": 3.42,
+          "segments": 1,
+          "max_depth_m": 2.0,
+          "is_bridge": false
+        },
+        {
+          "name": "Nawagamuwa Riverbank Lane",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 2.25,
+          "segments": 1,
+          "max_depth_m": 2.3,
+          "is_bridge": false
+        },
+        {
+          "name": "Kotikawatta Lowland Community Byway",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 2.04,
+          "segments": 1,
+          "max_depth_m": 2.3,
+          "is_bridge": false
+        },
+        {
+          "name": "Wellampitiya - Brandiyawatte Access Road",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 1.43,
+          "segments": 1,
+          "max_depth_m": 2.3,
+          "is_bridge": false
+        },
+        {
+          "name": "Sedawatte Main Street",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 1.2,
+          "segments": 1,
+          "max_depth_m": 2.3,
+          "is_bridge": false
+        },
+        {
+          "name": "Sedawatte Bridge / Kolonnawa Crossing",
+          "ref": "",
+          "tier": 2,
+          "submerged_km": 0.55,
+          "segments": 1,
+          "max_depth_m": 2.0,
+          "is_bridge": true
+        }
+      ]
+    },
+    "major": {
+      "stage_idx": 3,
+      "stage_key": "major",
+      "stage_name": "Major Flood (+4.0m)",
+      "delta_h_m": 4.0,
+      "hazard_color": "#dc2626",
+      "calculation_crs": "EPSG:5235 (SLD99)",
+      "output_crs": "EPSG:4326 (WGS84)",
+      "total_severed_km": 58.06,
+      "total_severed_segments": 12,
+      "tier_breakdown": {
+        "tier1_km": 33.82,
+        "tier2_km": 17.32,
+        "tier3_km": 6.92
+      },
+      "tier1_primary_km": 33.82,
+      "tier2_secondary_km": 17.32,
+      "tier3_local_km": 6.92,
+      "severed_bridges_count": 3,
+      "named_corridors_impacted": 12,
+      "by_highway": [
+        {
+          "name": "Low Level Road (B240 Colombo - Avissawella via Kaduwela)",
+          "ref": "B240",
+          "tier": 1,
+          "submerged_km": 22.62,
+          "segments": 1,
+          "max_depth_m": 3.2,
+          "is_bridge": false
+        },
+        {
+          "name": "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)",
+          "ref": "A1",
+          "tier": 1,
+          "submerged_km": 9.77,
+          "segments": 1,
+          "max_depth_m": 3.2,
+          "is_bridge": false
+        },
+        {
+          "name": "Malwana - Biyagama River Road",
+          "ref": "",
+          "tier": 2,
+          "submerged_km": 6.84,
+          "segments": 1,
+          "max_depth_m": 3.5,
+          "is_bridge": false
+        },
+        {
+          "name": "B214 Kaduwela - Biyagama Road",
+          "ref": "B214",
+          "tier": 2,
+          "submerged_km": 6.51,
+          "segments": 1,
+          "max_depth_m": 3.5,
+          "is_bridge": false
+        },
+        {
+          "name": "B096 Kelaniya - Peliyagoda Link",
+          "ref": "B096",
+          "tier": 2,
+          "submerged_km": 3.42,
+          "segments": 1,
+          "max_depth_m": 3.5,
+          "is_bridge": false
+        },
+        {
+          "name": "Nawagamuwa Riverbank Lane",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 2.25,
+          "segments": 1,
+          "max_depth_m": 3.8,
+          "is_bridge": false
+        },
+        {
+          "name": "Kotikawatta Lowland Community Byway",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 2.04,
+          "segments": 1,
+          "max_depth_m": 3.8,
+          "is_bridge": false
+        },
+        {
+          "name": "Wellampitiya - Brandiyawatte Access Road",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 1.43,
+          "segments": 1,
+          "max_depth_m": 3.8,
+          "is_bridge": false
+        },
+        {
+          "name": "Sedawatte Main Street",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 1.2,
+          "segments": 1,
+          "max_depth_m": 3.8,
+          "is_bridge": false
+        },
+        {
+          "name": "New Kelani Bridge / Golden Gate Kelani (A1 Entry)",
+          "ref": "",
+          "tier": 1,
+          "submerged_km": 0.86,
+          "segments": 1,
+          "max_depth_m": 3.2,
+          "is_bridge": true
+        },
+        {
+          "name": "Kaduwela Bridge (Kelani Ganga Crossing B214)",
+          "ref": "",
+          "tier": 1,
+          "submerged_km": 0.57,
+          "segments": 1,
+          "max_depth_m": 3.2,
+          "is_bridge": true
+        },
+        {
+          "name": "Sedawatte Bridge / Kolonnawa Crossing",
+          "ref": "",
+          "tier": 2,
+          "submerged_km": 0.55,
+          "segments": 1,
+          "max_depth_m": 3.5,
+          "is_bridge": true
+        }
+      ]
+    },
+    "critical": {
+      "stage_idx": 4,
+      "stage_key": "critical",
+      "stage_name": "Critical / Catastrophic Crest (+5.5m)",
+      "delta_h_m": 5.5,
+      "hazard_color": "#7f1d1d",
+      "calculation_crs": "EPSG:5235 (SLD99)",
+      "output_crs": "EPSG:4326 (WGS84)",
+      "total_severed_km": 77.93,
+      "total_severed_segments": 14,
+      "tier_breakdown": {
+        "tier1_km": 53.14,
+        "tier2_km": 17.87,
+        "tier3_km": 6.92
+      },
+      "tier1_primary_km": 53.14,
+      "tier2_secondary_km": 17.87,
+      "tier3_local_km": 6.92,
+      "severed_bridges_count": 4,
+      "named_corridors_impacted": 14,
+      "by_highway": [
+        {
+          "name": "Low Level Road (B240 Colombo - Avissawella via Kaduwela)",
+          "ref": "B240",
+          "tier": 1,
+          "submerged_km": 22.62,
+          "segments": 1,
+          "max_depth_m": 4.7,
+          "is_bridge": false
+        },
+        {
+          "name": "A4 High Level Road (Colombo - Homagama - Meepe)",
+          "ref": "A4",
+          "tier": 1,
+          "submerged_km": 19.31,
+          "segments": 1,
+          "max_depth_m": 4.7,
+          "is_bridge": false
+        },
+        {
+          "name": "A1 Colombo - Kandy Road (Peliyagoda - Kelaniya)",
+          "ref": "A1",
+          "tier": 1,
+          "submerged_km": 9.77,
+          "segments": 1,
+          "max_depth_m": 4.7,
+          "is_bridge": false
+        },
+        {
+          "name": "Malwana - Biyagama River Road",
+          "ref": "",
+          "tier": 2,
+          "submerged_km": 6.84,
+          "segments": 1,
+          "max_depth_m": 5.0,
+          "is_bridge": false
+        },
+        {
+          "name": "B214 Kaduwela - Biyagama Road",
+          "ref": "B214",
+          "tier": 2,
+          "submerged_km": 6.51,
+          "segments": 1,
+          "max_depth_m": 5.0,
+          "is_bridge": false
+        },
+        {
+          "name": "B096 Kelaniya - Peliyagoda Link",
+          "ref": "B096",
+          "tier": 2,
+          "submerged_km": 3.42,
+          "segments": 1,
+          "max_depth_m": 5.0,
+          "is_bridge": false
+        },
+        {
+          "name": "Nawagamuwa Riverbank Lane",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 2.25,
+          "segments": 1,
+          "max_depth_m": 5.3,
+          "is_bridge": false
+        },
+        {
+          "name": "Kotikawatta Lowland Community Byway",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 2.04,
+          "segments": 1,
+          "max_depth_m": 5.3,
+          "is_bridge": false
+        },
+        {
+          "name": "Wellampitiya - Brandiyawatte Access Road",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 1.43,
+          "segments": 1,
+          "max_depth_m": 5.3,
+          "is_bridge": false
+        },
+        {
+          "name": "Sedawatte Main Street",
+          "ref": "",
+          "tier": 3,
+          "submerged_km": 1.2,
+          "segments": 1,
+          "max_depth_m": 5.3,
+          "is_bridge": false
+        },
+        {
+          "name": "New Kelani Bridge / Golden Gate Kelani (A1 Entry)",
+          "ref": "",
+          "tier": 1,
+          "submerged_km": 0.86,
+          "segments": 1,
+          "max_depth_m": 4.7,
+          "is_bridge": true
+        },
+        {
+          "name": "Kaduwela Bridge (Kelani Ganga Crossing B214)",
+          "ref": "",
+          "tier": 1,
+          "submerged_km": 0.57,
+          "segments": 1,
+          "max_depth_m": 4.7,
+          "is_bridge": true
+        },
+        {
+          "name": "Sedawatte Bridge / Kolonnawa Crossing",
+          "ref": "",
+          "tier": 2,
+          "submerged_km": 0.55,
+          "segments": 1,
+          "max_depth_m": 5.0,
+          "is_bridge": true
+        },
+        {
+          "name": "Hanwella Bridge (Kelani Valley Upstream Bottleneck)",
+          "ref": "",
+          "tier": 2,
+          "submerged_km": 0.55,
+          "segments": 1,
+          "max_depth_m": 5.0,
+          "is_bridge": true
+        }
+      ]
+    }
+  },
+  "critical_bridges_status": {
+    "New Kelani Bridge / Golden Gate (A1)": {
+      "severed_at_stage": 3,
+      "description": "Primary northern arterial bridge connecting Colombo Fort to Kandy Road"
+    },
+    "Sedawatte Bridge / Kolonnawa Crossing": {
+      "severed_at_stage": 2,
+      "description": "Regional connector linking Sedawatte to Kolonnawa and Wellampitiya"
+    },
+    "Kaduwela Bridge (Kelani Ganga Crossing B214)": {
+      "severed_at_stage": 3,
+      "description": "Vital eastern river crossing connecting Kaduwela to Biyagama Free Trade Zone"
+    },
+    "Hanwella Bridge (Kelani Valley Upstream)": {
+      "severed_at_stage": 4,
+      "description": "Upstream alluvial bottleneck crossing in Hanwella"
+    }
+  }
+}

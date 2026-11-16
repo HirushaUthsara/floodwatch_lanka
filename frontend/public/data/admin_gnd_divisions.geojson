@@ -1,0 +1,691 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1127005",
+        "name_en": "Kolonnawa West",
+        "name_si": "කොලොන්නාව බටහිර",
+        "name_ta": "கொலொன்னாவ மேற்கு",
+        "dsd_name": "Kolonnawa",
+        "district": "Colombo",
+        "basin": "Kelani Ganga",
+        "population": 14250,
+        "roads_submerged_km_june2024": 18.4,
+        "roads_submerged_km_may2016": 32.1,
+        "facilities_inundated_june2024": 6,
+        "facilities_inundated_may2016": 12,
+        "risk_level": "Critical",
+        "center": [
+          79.889,
+          6.936
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.882,
+              6.93
+            ],
+            [
+              79.895,
+              6.93
+            ],
+            [
+              79.897,
+              6.942
+            ],
+            [
+              79.884,
+              6.942
+            ],
+            [
+              79.882,
+              6.93
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1127010",
+        "name_en": "Sedawatte",
+        "name_si": "සෙදවත්ත",
+        "name_ta": "செடவத்தை",
+        "dsd_name": "Kolonnawa",
+        "district": "Colombo",
+        "basin": "Kelani Ganga",
+        "population": 11800,
+        "roads_submerged_km_june2024": 22.8,
+        "roads_submerged_km_may2016": 38.5,
+        "facilities_inundated_june2024": 9,
+        "facilities_inundated_may2016": 15,
+        "risk_level": "Critical",
+        "center": [
+          79.886,
+          6.946
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.878,
+              6.94
+            ],
+            [
+              79.892,
+              6.94
+            ],
+            [
+              79.895,
+              6.952
+            ],
+            [
+              79.88,
+              6.953
+            ],
+            [
+              79.878,
+              6.94
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1127015",
+        "name_en": "Wellampitiya",
+        "name_si": "වැල්ලම්පිටිය",
+        "name_ta": "வெல்லம்பிட்டிய",
+        "dsd_name": "Kolonnawa",
+        "district": "Colombo",
+        "basin": "Kelani Ganga",
+        "population": 21400,
+        "roads_submerged_km_june2024": 24.2,
+        "roads_submerged_km_may2016": 41.7,
+        "facilities_inundated_june2024": 8,
+        "facilities_inundated_may2016": 16,
+        "risk_level": "Critical",
+        "center": [
+          79.902,
+          6.938
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.893,
+              6.932
+            ],
+            [
+              79.91,
+              6.932
+            ],
+            [
+              79.912,
+              6.944
+            ],
+            [
+              79.895,
+              6.944
+            ],
+            [
+              79.893,
+              6.932
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1127020",
+        "name_en": "Kotikawatta",
+        "name_si": "කොටිකාවත්ත",
+        "name_ta": "கொட்டிகாவத்தை",
+        "dsd_name": "Kolonnawa",
+        "district": "Colombo",
+        "basin": "Kelani Ganga",
+        "population": 16700,
+        "roads_submerged_km_june2024": 19.5,
+        "roads_submerged_km_may2016": 33.6,
+        "facilities_inundated_june2024": 5,
+        "facilities_inundated_may2016": 11,
+        "risk_level": "High",
+        "center": [
+          79.919,
+          6.939
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.91,
+              6.932
+            ],
+            [
+              79.928,
+              6.932
+            ],
+            [
+              79.93,
+              6.946
+            ],
+            [
+              79.911,
+              6.945
+            ],
+            [
+              79.91,
+              6.932
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1127025",
+        "name_en": "Mulleriyawa / Angoda",
+        "name_si": "මුල්ලේරියාව / අංගොඩ",
+        "name_ta": "முல்லேரியாவை / அங்கொட",
+        "dsd_name": "Kolonnawa",
+        "district": "Colombo",
+        "basin": "Kelani Ganga",
+        "population": 19300,
+        "roads_submerged_km_june2024": 14.1,
+        "roads_submerged_km_may2016": 26.8,
+        "facilities_inundated_june2024": 4,
+        "facilities_inundated_may2016": 8,
+        "risk_level": "High",
+        "center": [
+          79.939,
+          6.937
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.928,
+              6.93
+            ],
+            [
+              79.95,
+              6.93
+            ],
+            [
+              79.952,
+              6.945
+            ],
+            [
+              79.929,
+              6.946
+            ],
+            [
+              79.928,
+              6.93
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1128005",
+        "name_en": "Kaduwela Town",
+        "name_si": "කඩුවෙල නගරය",
+        "name_ta": "கடுவெல நகரம்",
+        "dsd_name": "Kaduwela",
+        "district": "Colombo",
+        "basin": "Kelani Ganga",
+        "population": 18200,
+        "roads_submerged_km_june2024": 28.6,
+        "roads_submerged_km_may2016": 48.2,
+        "facilities_inundated_june2024": 9,
+        "facilities_inundated_may2016": 18,
+        "risk_level": "Critical",
+        "center": [
+          79.979,
+          6.936
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.965,
+              6.928
+            ],
+            [
+              79.992,
+              6.928
+            ],
+            [
+              79.994,
+              6.944
+            ],
+            [
+              79.967,
+              6.943
+            ],
+            [
+              79.965,
+              6.928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1128010",
+        "name_en": "Nawagamuwa",
+        "name_si": "නවාගමුව",
+        "name_ta": "நவகமுவ",
+        "dsd_name": "Kaduwela",
+        "district": "Colombo",
+        "basin": "Kelani Ganga",
+        "population": 15400,
+        "roads_submerged_km_june2024": 15.3,
+        "roads_submerged_km_may2016": 29.4,
+        "facilities_inundated_june2024": 4,
+        "facilities_inundated_may2016": 9,
+        "risk_level": "High",
+        "center": [
+          80.003,
+          6.928
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.99,
+              6.92
+            ],
+            [
+              80.015,
+              6.92
+            ],
+            [
+              80.017,
+              6.936
+            ],
+            [
+              79.992,
+              6.935
+            ],
+            [
+              79.99,
+              6.92
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1205005",
+        "name_en": "Kelaniya Raja Maha Vihara Division",
+        "name_si": "කැලණිය රජ මහා විහාර කොට්ඨාසය",
+        "name_ta": "களனி ரஜ மகா விகாரை பிரிவு",
+        "dsd_name": "Kelaniya",
+        "district": "Gampaha",
+        "basin": "Kelani Ganga",
+        "population": 16900,
+        "roads_submerged_km_june2024": 16.7,
+        "roads_submerged_km_may2016": 34.2,
+        "facilities_inundated_june2024": 5,
+        "facilities_inundated_may2016": 12,
+        "risk_level": "Critical",
+        "center": [
+          79.919,
+          6.957
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.905,
+              6.948
+            ],
+            [
+              79.932,
+              6.948
+            ],
+            [
+              79.934,
+              6.966
+            ],
+            [
+              79.907,
+              6.965
+            ],
+            [
+              79.905,
+              6.948
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1205010",
+        "name_en": "Peliyagoda Gangabada",
+        "name_si": "පෑලියගොඩ ගඟබඩ",
+        "name_ta": "பேலியகொடை கங்கபட",
+        "dsd_name": "Kelaniya",
+        "district": "Gampaha",
+        "basin": "Kelani Ganga",
+        "population": 13600,
+        "roads_submerged_km_june2024": 21.3,
+        "roads_submerged_km_may2016": 39.1,
+        "facilities_inundated_june2024": 7,
+        "facilities_inundated_may2016": 14,
+        "risk_level": "Critical",
+        "center": [
+          79.893,
+          6.96
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.88,
+              6.952
+            ],
+            [
+              79.905,
+              6.952
+            ],
+            [
+              79.907,
+              6.968
+            ],
+            [
+              79.882,
+              6.967
+            ],
+            [
+              79.88,
+              6.952
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1206005",
+        "name_en": "Biyagama South",
+        "name_si": "බියගම දකුණ",
+        "name_ta": "பியகம தெற்கு",
+        "dsd_name": "Biyagama",
+        "district": "Gampaha",
+        "basin": "Kelani Ganga",
+        "population": 17800,
+        "roads_submerged_km_june2024": 26.2,
+        "roads_submerged_km_may2016": 44.8,
+        "facilities_inundated_june2024": 8,
+        "facilities_inundated_may2016": 17,
+        "risk_level": "Critical",
+        "center": [
+          79.966,
+          6.952
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.95,
+              6.942
+            ],
+            [
+              79.98,
+              6.942
+            ],
+            [
+              79.982,
+              6.962
+            ],
+            [
+              79.952,
+              6.961
+            ],
+            [
+              79.95,
+              6.942
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1206015",
+        "name_en": "Malwana",
+        "name_si": "මල්වාන",
+        "name_ta": "மல்வான",
+        "dsd_name": "Biyagama",
+        "district": "Gampaha",
+        "basin": "Kelani Ganga",
+        "population": 14100,
+        "roads_submerged_km_june2024": 17.9,
+        "roads_submerged_km_may2016": 31.4,
+        "facilities_inundated_june2024": 5,
+        "facilities_inundated_may2016": 10,
+        "risk_level": "High",
+        "center": [
+          80.001,
+          6.95
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.98,
+              6.94
+            ],
+            [
+              80.02,
+              6.94
+            ],
+            [
+              80.022,
+              6.96
+            ],
+            [
+              79.982,
+              6.959
+            ],
+            [
+              79.98,
+              6.94
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK1129005",
+        "name_en": "Hanwella Pahala",
+        "name_si": "හංවැල්ල පහළ",
+        "name_ta": "ஹன்வெல்ல கீழ்",
+        "dsd_name": "Seethawaka",
+        "district": "Colombo",
+        "basin": "Kelani Ganga",
+        "population": 12900,
+        "roads_submerged_km_june2024": 12.8,
+        "roads_submerged_km_may2016": 25.0,
+        "facilities_inundated_june2024": 3,
+        "facilities_inundated_may2016": 7,
+        "risk_level": "Moderate",
+        "center": [
+          80.078,
+          6.9
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.06,
+              6.885
+            ],
+            [
+              80.095,
+              6.885
+            ],
+            [
+              80.098,
+              6.915
+            ],
+            [
+              80.063,
+              6.914
+            ],
+            [
+              80.06,
+              6.885
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK2105005",
+        "name_en": "Kalutara North Floodplain",
+        "name_si": "කළුතර උතුර ගංවතුර තැන්න",
+        "name_ta": "களுத்துறை வடக்கு வெள்ளச்சமவெளி",
+        "dsd_name": "Kalutara",
+        "district": "Kalutara",
+        "basin": "Kalu Ganga",
+        "population": 15800,
+        "roads_submerged_km_june2024": 14.5,
+        "roads_submerged_km_may2016": 27.9,
+        "facilities_inundated_june2024": 4,
+        "facilities_inundated_may2016": 9,
+        "risk_level": "High",
+        "center": [
+          79.961,
+          6.585
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.945,
+              6.57
+            ],
+            [
+              79.975,
+              6.57
+            ],
+            [
+              79.978,
+              6.6
+            ],
+            [
+              79.948,
+              6.599
+            ],
+            [
+              79.945,
+              6.57
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "pcode": "LK2108005",
+        "name_en": "Welipenna Expressway Basin",
+        "name_si": "වැලිපැන්න අධිවේගී ද්‍රෝණිය",
+        "name_ta": "வெலிபென்ன விரைவுப்பாதை வடிநிலம்",
+        "dsd_name": "Madurawala",
+        "district": "Kalutara",
+        "basin": "Kalu Ganga",
+        "population": 9800,
+        "roads_submerged_km_june2024": 16.4,
+        "roads_submerged_km_may2016": 28.5,
+        "facilities_inundated_june2024": 3,
+        "facilities_inundated_may2016": 6,
+        "risk_level": "Critical",
+        "center": [
+          80.043,
+          6.452
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.025,
+              6.435
+            ],
+            [
+              80.06,
+              6.435
+            ],
+            [
+              80.063,
+              6.47
+            ],
+            [
+              80.028,
+              6.468
+            ],
+            [
+              80.025,
+              6.435
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

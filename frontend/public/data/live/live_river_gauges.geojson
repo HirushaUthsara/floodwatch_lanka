@@ -1,0 +1,517 @@
+{
+  "type": "FeatureCollection",
+  "name": "live_river_gauges",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "LK_KEL_01",
+        "name": "Nagalagam Street (Modara / Colombo)",
+        "name_si": "නාගලගම් වීදිය (මෝදර / කොළඹ)",
+        "name_ta": "நாகலகம் வீதி (மோதரை / கொழும்பு)",
+        "river": "Kelani Ganga",
+        "basin": "Kelani Ganga",
+        "current_stage_m": 1.18,
+        "current_stage_ft": 3.87,
+        "status_code": "normal",
+        "status_label": "Normal River Flow",
+        "status_phrase_en": "NORMAL BASEFLOW: River flowing well within bankfull capacity at 1.18m. Zero inundation threat.",
+        "status_phrase_si": "සාමාන්‍ය ජල මට්ටම: ගංගාව ඉවුරු තුළ සාමකාමීව ගලා බසී (1.18m). ගංවතුර අවදානමක් නොමැත.",
+        "status_phrase_ta": "வழக்கமான நீர் மட்டம்: கங்கை கரைகளுக்குள் சீராக பாய்கிறது (1.18 மீ). எவ்வித ஆபத்தும் இல்லை.",
+        "evacuation_status": "NO EVACUATION NEEDED",
+        "frontline_gnds": [
+          "Sedawatte",
+          "Sammanthranapura",
+          "Wadullawatte",
+          "Peliyagoda Gangabada"
+        ],
+        "vulnerable_bridges": [
+          "Victoria Bridge",
+          "Sedawatte Bridge",
+          "New Kelani Bridge"
+        ],
+        "upstream_rain_mm": 1.5,
+        "marker_color": "#10b981",
+        "trend": "Steady",
+        "trend_direction": "flat",
+        "rate_of_change": 0.005,
+        "alert_m": 1.52,
+        "minor_m": 2.13,
+        "major_m": 2.74,
+        "critical_m": 3.35,
+        "timestamp_utc": "2026-11-16T13:08:40Z",
+        "timestamp_ist": "2026-11-16 18:38:40 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8732,
+          6.9564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "LK_KEL_02",
+        "name": "Hanwella (Alluvial Choke Point)",
+        "name_si": "හංවැල්ල (ගංවතුර සීමා මුරපොල)",
+        "name_ta": "ஹன்வெல்ல (வெள்ளக் கட்டுப்பாட்டு நிலை)",
+        "river": "Kelani Ganga",
+        "basin": "Kelani Ganga",
+        "current_stage_m": 5.46,
+        "current_stage_ft": 17.91,
+        "status_code": "normal",
+        "status_label": "Normal River Flow",
+        "status_phrase_en": "NORMAL BASEFLOW: River flowing well within bankfull capacity at 5.46m. Zero inundation threat.",
+        "status_phrase_si": "සාමාන්‍ය ජල මට්ටම: ගංගාව ඉවුරු තුළ සාමකාමීව ගලා බසී (5.46m). ගංවතුර අවදානමක් නොමැත.",
+        "status_phrase_ta": "வழக்கமான நீர் மட்டம்: கங்கை கரைகளுக்குள் சீராக பாய்கிறது (5.46 மீ). எவ்வித ஆபத்தும் இல்லை.",
+        "evacuation_status": "NO EVACUATION NEEDED",
+        "frontline_gnds": [
+          "Hanwella Town",
+          "Kaduwela",
+          "Nawagamuwa",
+          "Biyagama South"
+        ],
+        "vulnerable_bridges": [
+          "Hanwella Bridge",
+          "Kaduwela Bridge"
+        ],
+        "upstream_rain_mm": 1.0,
+        "marker_color": "#10b981",
+        "trend": "Steady",
+        "trend_direction": "flat",
+        "rate_of_change": 0.004,
+        "alert_m": 7.0,
+        "minor_m": 8.5,
+        "major_m": 10.0,
+        "critical_m": 11.5,
+        "timestamp_utc": "2026-11-16T13:08:40Z",
+        "timestamp_ist": "2026-11-16 18:38:40 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0824,
+          6.9031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "LK_KEL_03",
+        "name": "Glencourse (Avissawella / Seethawaka)",
+        "name_si": "ග්ලෙන්කෝස් (අවිස්සාවේල්ල)",
+        "name_ta": "கிளென்கோர்ஸ் (அவிசாவளை)",
+        "river": "Kelani Ganga",
+        "basin": "Kelani Ganga",
+        "current_stage_m": 12.94,
+        "current_stage_ft": 42.45,
+        "status_code": "normal",
+        "status_label": "Normal River Flow",
+        "status_phrase_en": "NORMAL BASEFLOW: River flowing well within bankfull capacity at 12.94m. Zero inundation threat.",
+        "status_phrase_si": "සාමාන්‍ය ජල මට්ටම: ගංගාව ඉවුරු තුළ සාමකාමීව ගලා බසී (12.94m). ගංවතුර අවදානමක් නොමැත.",
+        "status_phrase_ta": "வழக்கமான நீர் மட்டம்: கங்கை கரைகளுக்குள் சீராக பாய்கிறது (12.94 மீ). எவ்வித ஆபத்தும் இல்லை.",
+        "evacuation_status": "NO EVACUATION NEEDED",
+        "frontline_gnds": [
+          "Avissawella Town",
+          "Seethawaka",
+          "Talduwa"
+        ],
+        "vulnerable_bridges": [
+          "Seethawaka Bridge",
+          "Avissawella Rail Bridge"
+        ],
+        "upstream_rain_mm": 1.0,
+        "marker_color": "#10b981",
+        "trend": "Rising",
+        "trend_direction": "up",
+        "rate_of_change": 0.035,
+        "alert_m": 15.0,
+        "minor_m": 16.5,
+        "major_m": 18.0,
+        "critical_m": 19.5,
+        "timestamp_utc": "2026-11-16T13:08:40Z",
+        "timestamp_ist": "2026-11-16 18:38:40 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2031,
+          6.9542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "LK_KEL_04",
+        "name": "Holombuwa (Gurugoda Oya)",
+        "name_si": "හොලොම්බුව (ගුරුගොඩ ඔය)",
+        "name_ta": "ஹொலொம்புவ (குருஹொட ஓயா)",
+        "river": "Gurugoda Oya",
+        "basin": "Kelani Ganga",
+        "current_stage_m": 2.21,
+        "current_stage_ft": 7.25,
+        "status_code": "normal",
+        "status_label": "Normal River Flow",
+        "status_phrase_en": "NORMAL BASEFLOW: River flowing well within bankfull capacity at 2.21m. Zero inundation threat.",
+        "status_phrase_si": "සාමාන්‍ය ජල මට්ටම: ගංගාව ඉවුරු තුළ සාමකාමීව ගලා බසී (2.21m). ගංවතුර අවදානමක් නොමැත.",
+        "status_phrase_ta": "வழக்கமான நீர் மட்டம்: கங்கை கரைகளுக்குள் சீராக பாய்கிறது (2.21 மீ). எவ்வித ஆபத்தும் இல்லை.",
+        "evacuation_status": "NO EVACUATION NEEDED",
+        "frontline_gnds": [
+          "Holombuwa",
+          "Warakapola South",
+          "Kotiyakumbura"
+        ],
+        "vulnerable_bridges": [
+          "Holombuwa Bridge"
+        ],
+        "upstream_rain_mm": 1.5,
+        "marker_color": "#10b981",
+        "trend": "Steady",
+        "trend_direction": "flat",
+        "rate_of_change": 0.02,
+        "alert_m": 3.0,
+        "minor_m": 4.5,
+        "major_m": 6.0,
+        "critical_m": 7.2,
+        "timestamp_utc": "2026-11-16T13:08:40Z",
+        "timestamp_ist": "2026-11-16 18:38:40 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2781,
+          7.1812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "LK_KEL_05",
+        "name": "Kitulgala (Upper Headwaters)",
+        "name_si": "කිතුල්ගල (ඉහළ ද්‍රෝණිය)",
+        "name_ta": "கித்துல்கல (மேல் நீரேந்து)",
+        "river": "Kelani Ganga",
+        "basin": "Kelani Ganga",
+        "current_stage_m": 2.34,
+        "current_stage_ft": 7.68,
+        "status_code": "normal",
+        "status_label": "Normal River Flow",
+        "status_phrase_en": "NORMAL BASEFLOW: River flowing well within bankfull capacity at 2.34m. Zero inundation threat.",
+        "status_phrase_si": "සාමාන්‍ය ජල මට්ටම: ගංගාව ඉවුරු තුළ සාමකාමීව ගලා බසී (2.34m). ගංවතුර අවදානමක් නොමැත.",
+        "status_phrase_ta": "வழக்கமான நீர் மட்டம்: கங்கை கரைகளுக்குள் சீராக பாய்கிறது (2.34 மீ). எவ்வித ஆபத்தும் இல்லை.",
+        "evacuation_status": "NO EVACUATION NEEDED",
+        "frontline_gnds": [
+          "Kitulgala",
+          "Ginigathena",
+          "Yatiyantota"
+        ],
+        "vulnerable_bridges": [
+          "Kitulgala Suspension Bridge"
+        ],
+        "upstream_rain_mm": 1.5,
+        "marker_color": "#10b981",
+        "trend": "Steady",
+        "trend_direction": "flat",
+        "rate_of_change": 0.006,
+        "alert_m": 3.0,
+        "minor_m": 4.5,
+        "major_m": 6.0,
+        "critical_m": 7.5,
+        "timestamp_utc": "2026-11-16T13:08:40Z",
+        "timestamp_ist": "2026-11-16 18:38:40 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.4184,
+          6.9932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "LK_KEL_06",
+        "name": "Deraniyagala (Magal Ganga)",
+        "name_si": "දැරණියගල (මගල් ගඟ)",
+        "name_ta": "தெரணியகல (மகல் கங்கை)",
+        "river": "Magal Ganga",
+        "basin": "Kelani Ganga",
+        "current_stage_m": 3.21,
+        "current_stage_ft": 10.53,
+        "status_code": "normal",
+        "status_label": "Normal River Flow",
+        "status_phrase_en": "NORMAL BASEFLOW: River flowing well within bankfull capacity at 3.21m. Zero inundation threat.",
+        "status_phrase_si": "සාමාන්‍ය ජල මට්ටම: ගංගාව ඉවුරු තුළ සාමකාමීව ගලා බසී (3.21m). ගංවතුර අවදානමක් නොමැත.",
+        "status_phrase_ta": "வழக்கமான நீர் மட்டம்: கங்கை கரைகளுக்குள் சீராக பாய்கிறது (3.21 மீ). எவ்வித ஆபத்தும் இல்லை.",
+        "evacuation_status": "NO EVACUATION NEEDED",
+        "frontline_gnds": [
+          "Deraniyagala",
+          "Maliboda",
+          "Noori"
+        ],
+        "vulnerable_bridges": [
+          "Deraniyagala Town Bridge"
+        ],
+        "upstream_rain_mm": 1.5,
+        "marker_color": "#10b981",
+        "trend": "Steady",
+        "trend_direction": "flat",
+        "rate_of_change": 0.015,
+        "alert_m": 4.2,
+        "minor_m": 5.2,
+        "major_m": 6.2,
+        "critical_m": 7.5,
+        "timestamp_utc": "2026-11-16T13:08:40Z",
+        "timestamp_ist": "2026-11-16 18:38:40 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3421,
+          6.9321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "LK_KAL_01",
+        "name": "Ratnapura (Intramontane Flash Basin)",
+        "name_si": "රත්නපුර (අතුරුදන් නිම්නය)",
+        "name_ta": "இரத்தினபுரி (உள்மலை நிலப்பரப்பு)",
+        "river": "Kalu Ganga",
+        "basin": "Kalu Ganga",
+        "current_stage_m": 4.29,
+        "current_stage_ft": 14.07,
+        "status_code": "normal",
+        "status_label": "Normal River Flow",
+        "status_phrase_en": "NORMAL BASEFLOW: River flowing well within bankfull capacity at 4.29m. Zero inundation threat.",
+        "status_phrase_si": "සාමාන්‍ය ජල මට්ටම: ගංගාව ඉවුරු තුළ සාමකාමීව ගලා බසී (4.29m). ගංවතුර අවදානමක් නොමැත.",
+        "status_phrase_ta": "வழக்கமான நீர் மட்டம்: கங்கை கரைகளுக்குள் சீராக பாய்கிறது (4.29 மீ). எவ்வித ஆபத்தும் இல்லை.",
+        "evacuation_status": "NO EVACUATION NEEDED",
+        "frontline_gnds": [
+          "Ratnapura Town",
+          "Muwayagama",
+          "Weralupa",
+          "Diyagala"
+        ],
+        "vulnerable_bridges": [
+          "Kalu Ganga Bridge Ratnapura",
+          "Batugedara Bridge"
+        ],
+        "upstream_rain_mm": 1.0,
+        "marker_color": "#10b981",
+        "trend": "Steady",
+        "trend_direction": "flat",
+        "rate_of_change": 0.014,
+        "alert_m": 5.2,
+        "minor_m": 7.5,
+        "major_m": 8.6,
+        "critical_m": 10.0,
+        "timestamp_utc": "2026-11-16T13:08:40Z",
+        "timestamp_ist": "2026-11-16 18:38:40 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.4021,
+          6.6828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "LK_KAL_02",
+        "name": "Ellagawa (Midstream Constriction)",
+        "name_si": "ඇල්ලගාව (මැද ගිරි දුර්ගය)",
+        "name_ta": "எல்லகாவ (நடுத்தர பள்ளத்தாக்கு)",
+        "river": "Kalu Ganga",
+        "basin": "Kalu Ganga",
+        "current_stage_m": 8.33,
+        "current_stage_ft": 27.33,
+        "status_code": "normal",
+        "status_label": "Normal River Flow",
+        "status_phrase_en": "NORMAL BASEFLOW: River flowing well within bankfull capacity at 8.33m. Zero inundation threat.",
+        "status_phrase_si": "සාමාන්‍ය ජල මට්ටම: ගංගාව ඉවුරු තුළ සාමකාමීව ගලා බසී (8.33m). ගංවතුර අවදානමක් නොමැත.",
+        "status_phrase_ta": "வழக்கமான நீர் மட்டம்: கங்கை கரைகளுக்குள் சீராக பாய்கிறது (8.33 மீ). எவ்வித ஆபத்தும் இல்லை.",
+        "evacuation_status": "NO EVACUATION NEEDED",
+        "frontline_gnds": [
+          "Ellagawa",
+          "Kuruwita",
+          "Kiriella"
+        ],
+        "vulnerable_bridges": [
+          "Ellagawa Bridge"
+        ],
+        "upstream_rain_mm": 1.0,
+        "marker_color": "#10b981",
+        "trend": "Rising",
+        "trend_direction": "up",
+        "rate_of_change": 0.033,
+        "alert_m": 10.0,
+        "minor_m": 11.5,
+        "major_m": 13.0,
+        "critical_m": 14.5,
+        "timestamp_utc": "2026-11-16T13:08:40Z",
+        "timestamp_ist": "2026-11-16 18:38:40 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3341,
+          6.6974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "LK_KAL_03",
+        "name": "Putupaula (Alluvial Floodplain)",
+        "name_si": "පුටුපවුල (පහත් නිම්නය)",
+        "name_ta": "புதுபவுல (வண்டல் சமவெளி)",
+        "river": "Kalu Ganga",
+        "basin": "Kalu Ganga",
+        "current_stage_m": 2.14,
+        "current_stage_ft": 7.02,
+        "status_code": "normal",
+        "status_label": "Normal River Flow",
+        "status_phrase_en": "NORMAL BASEFLOW: River flowing well within bankfull capacity at 2.14m. Zero inundation threat.",
+        "status_phrase_si": "සාමාන්‍ය ජල මට්ටම: ගංගාව ඉවුරු තුළ සාමකාමීව ගලා බසී (2.14m). ගංවතුර අවදානමක් නොමැත.",
+        "status_phrase_ta": "வழக்கமான நீர் மட்டம்: கங்கை கரைகளுக்குள் சீராக பாய்கிறது (2.14 மீ). எவ்வித ஆபத்தும் இல்லை.",
+        "evacuation_status": "NO EVACUATION NEEDED",
+        "frontline_gnds": [
+          "Putupaula",
+          "Horana South",
+          "Ingiriya"
+        ],
+        "vulnerable_bridges": [
+          "Putupaula Ferry Crossing",
+          "Ingiriya Bridge"
+        ],
+        "upstream_rain_mm": 1.0,
+        "marker_color": "#10b981",
+        "trend": "Steady",
+        "trend_direction": "flat",
+        "rate_of_change": 0.002,
+        "alert_m": 3.0,
+        "minor_m": 4.0,
+        "major_m": 5.0,
+        "critical_m": 6.5,
+        "timestamp_utc": "2026-11-16T13:08:40Z",
+        "timestamp_ist": "2026-11-16 18:38:40 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1784,
+          6.6432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "LK_KAL_04",
+        "name": "Magura (Maguru Ganga)",
+        "name_si": "මගුර (මගුරු ගඟ)",
+        "name_ta": "மகுர (மகுரு கங்கை)",
+        "river": "Maguru Ganga",
+        "basin": "Kalu Ganga",
+        "current_stage_m": 2.94,
+        "current_stage_ft": 9.65,
+        "status_code": "normal",
+        "status_label": "Normal River Flow",
+        "status_phrase_en": "NORMAL BASEFLOW: River flowing well within bankfull capacity at 2.94m. Zero inundation threat.",
+        "status_phrase_si": "සාමාන්‍ය ජල මට්ටම: ගංගාව ඉවුරු තුළ සාමකාමීව ගලා බසී (2.94m). ගංවතුර අවදානමක් නොමැත.",
+        "status_phrase_ta": "வழக்கமான நீர் மட்டம்: கங்கை கரைகளுக்குள் சீராக பாய்கிறது (2.94 மீ). எவ்வித ஆபத்தும் இல்லை.",
+        "evacuation_status": "NO EVACUATION NEEDED",
+        "frontline_gnds": [
+          "Magura",
+          "Palindanuwara",
+          "Baduraliya"
+        ],
+        "vulnerable_bridges": [
+          "Magura Bridge"
+        ],
+        "upstream_rain_mm": 1.0,
+        "marker_color": "#10b981",
+        "trend": "Rising",
+        "trend_direction": "up",
+        "rate_of_change": 0.022,
+        "alert_m": 4.0,
+        "minor_m": 6.0,
+        "major_m": 7.5,
+        "critical_m": 9.0,
+        "timestamp_utc": "2026-11-16T13:08:40Z",
+        "timestamp_ist": "2026-11-16 18:38:40 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2154,
+          6.5512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "station_id": "LK_KAL_05",
+        "name": "Kalutara / Millakanda (Coastal Estuary)",
+        "name_si": "කළුතර / මිල්ලකන්ද (මෝය)",
+        "name_ta": "களுத்துறை / மில்லகந்த (முகத்துவாரம்)",
+        "river": "Kuda Ganga / Kalu Delta",
+        "basin": "Kalu Ganga",
+        "current_stage_m": 3.95,
+        "current_stage_ft": 12.96,
+        "status_code": "normal",
+        "status_label": "Normal River Flow",
+        "status_phrase_en": "NORMAL BASEFLOW: River flowing well within bankfull capacity at 3.95m. Zero inundation threat.",
+        "status_phrase_si": "සාමාන්‍ය ජල මට්ටම: ගංගාව ඉවුරු තුළ සාමකාමීව ගලා බසී (3.95m). ගංවතුර අවදානමක් නොමැත.",
+        "status_phrase_ta": "வழக்கமான நீர் மட்டம்: கங்கை கரைகளுக்குள் சீராக பாய்கிறது (3.95 மீ). எவ்வித ஆபத்தும் இல்லை.",
+        "evacuation_status": "NO EVACUATION NEEDED",
+        "frontline_gnds": [
+          "Millakanda",
+          "Bulathsinhala",
+          "Kalutara South"
+        ],
+        "vulnerable_bridges": [
+          "Kalutara Calido Bridge",
+          "Southern Expressway Welipenna Span"
+        ],
+        "upstream_rain_mm": 1.0,
+        "marker_color": "#10b981",
+        "trend": "Steady",
+        "trend_direction": "flat",
+        "rate_of_change": 0.003,
+        "alert_m": 5.0,
+        "minor_m": 6.5,
+        "major_m": 8.0,
+        "critical_m": 9.5,
+        "timestamp_utc": "2026-11-16T13:08:40Z",
+        "timestamp_ist": "2026-11-16 18:38:40 IST"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0892,
+          6.5921
+        ]
+      }
+    }
+  ]
+}

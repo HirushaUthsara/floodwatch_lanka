@@ -1,0 +1,281 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "event_id": "may_2016_s1",
+        "basin": "Kelani Ganga",
+        "region": "Lower Alluvial Corridor (Modara to Hanwella)",
+        "flood_class": 1,
+        "class_label": "Calibrated Radar Water",
+        "sar_sensor": "Sentinel-1A IW GRDH Single-Pol VV (Roanu Crest)",
+        "area_sqkm": 79.2,
+        "max_depth_m": 3.8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.8546,
+              6.9749
+            ],
+            [
+              79.8676,
+              6.9679
+            ],
+            [
+              79.8796,
+              6.9629
+            ],
+            [
+              79.8946,
+              6.9599
+            ],
+            [
+              79.9096,
+              6.9629
+            ],
+            [
+              79.9296,
+              6.9599
+            ],
+            [
+              79.9496,
+              6.9569
+            ],
+            [
+              79.9696,
+              6.9529
+            ],
+            [
+              79.9946,
+              6.9469
+            ],
+            [
+              80.0296,
+              6.9299
+            ],
+            [
+              80.0696,
+              6.9129
+            ],
+            [
+              80.0904,
+              6.8831
+            ],
+            [
+              80.0504,
+              6.9001
+            ],
+            [
+              80.0154,
+              6.9171
+            ],
+            [
+              79.9904,
+              6.9231
+            ],
+            [
+              79.9704,
+              6.9271
+            ],
+            [
+              79.9504,
+              6.9301
+            ],
+            [
+              79.9304,
+              6.9331
+            ],
+            [
+              79.9154,
+              6.9301
+            ],
+            [
+              79.9004,
+              6.9331
+            ],
+            [
+              79.8884,
+              6.9381
+            ],
+            [
+              79.8754,
+              6.9451
+            ],
+            [
+              79.8546,
+              6.9749
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "event_id": "may_2016_s1",
+        "basin": "Kelani Ganga",
+        "region": "Kolonnawa Basin & Sedawatte Pan",
+        "flood_class": 1,
+        "class_label": "Submerged Lowland Settlement",
+        "sar_sensor": "Sentinel-1A IW GRDH Single-Pol VV (Roanu Crest)",
+        "area_sqkm": 25.0,
+        "max_depth_m": 3.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.8713,
+              6.9253
+            ],
+            [
+              79.9258,
+              6.9266
+            ],
+            [
+              79.9372,
+              6.9561
+            ],
+            [
+              79.892,
+              6.9607
+            ],
+            [
+              79.8696,
+              6.945
+            ],
+            [
+              79.8713,
+              6.9253
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "event_id": "may_2016_s1",
+        "basin": "Kelani Ganga",
+        "region": "Kaduwela & Biyagama Industrial Lowlands",
+        "flood_class": 1,
+        "class_label": "Alluvial Inundation Pool",
+        "sar_sensor": "Sentinel-1A IW GRDH Single-Pol VV (Roanu Crest)",
+        "area_sqkm": 32.7,
+        "max_depth_m": 3.9
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9469,
+              6.9182
+            ],
+            [
+              80.0058,
+              6.9173
+            ],
+            [
+              80.0285,
+              6.9645
+            ],
+            [
+              79.9583,
+              6.9681
+            ],
+            [
+              79.9469,
+              6.9182
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "event_id": "may_2016_s1",
+        "basin": "Kalu Ganga",
+        "region": "Welipenna E01 Corridor",
+        "flood_class": 1,
+        "class_label": "Expressway Causeway Inundation",
+        "sar_sensor": "Sentinel-1A IW GRDH Single-Pol VV (Roanu Crest)",
+        "area_sqkm": 19.7,
+        "max_depth_m": 2.2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.0233,
+              6.4312
+            ],
+            [
+              80.0661,
+              6.4292
+            ],
+            [
+              80.0714,
+              6.4761
+            ],
+            [
+              80.0266,
+              6.4718
+            ],
+            [
+              80.0233,
+              6.4312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "event_id": "may_2016_s1",
+        "basin": "Kelani Ganga",
+        "region": "Malwana & Dompe Agricultural Polders",
+        "flood_class": 2,
+        "class_label": "Flooded Agricultural Paddy (Double-Bounce)",
+        "sar_sensor": "Sentinel-1A IW GRDH Single-Pol VV (Roanu Crest)",
+        "area_sqkm": 22.7,
+        "max_depth_m": 1.2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.97,
+              6.95
+            ],
+            [
+              80.005,
+              6.952
+            ],
+            [
+              80.008,
+              6.965
+            ],
+            [
+              79.972,
+              6.963
+            ],
+            [
+              79.97,
+              6.95
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

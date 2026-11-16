@@ -1,0 +1,192 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "hand_tier": 1,
+        "hand_range": "< 1.5m",
+        "risk_label": "Extreme Risk (Active Floodplain)",
+        "risk_label_si": "අධික අවදානම (ක්‍රියාකාරී ගංවතුර තැන්න)",
+        "risk_label_ta": "தீவிர ஆபத்து (செயலில் உள்ள வெள்ளச்சமவெளி)",
+        "color": "#f97316",
+        "opacity": 0.55,
+        "drainage_basin": "Kelani Ganga",
+        "coverage_sqkm": 114.2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.87,
+              6.935
+            ],
+            [
+              79.925,
+              6.935
+            ],
+            [
+              79.99,
+              6.925
+            ],
+            [
+              80.05,
+              6.905
+            ],
+            [
+              80.085,
+              6.89
+            ],
+            [
+              80.095,
+              6.905
+            ],
+            [
+              80.045,
+              6.928
+            ],
+            [
+              79.985,
+              6.95
+            ],
+            [
+              79.92,
+              6.96
+            ],
+            [
+              79.875,
+              6.962
+            ],
+            [
+              79.87,
+              6.935
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "hand_tier": 2,
+        "hand_range": "1.5m - 3.0m",
+        "risk_label": "Moderate Risk (Decadal Buffer)",
+        "risk_label_si": "මධ්‍යම අවදානම (දසවස් බෆරය)",
+        "risk_label_ta": "நடுத்தர ஆபத்து (பத்தாண்டு இடைப்பகுதி)",
+        "color": "#facc15",
+        "opacity": 0.4,
+        "drainage_basin": "Kelani Ganga",
+        "coverage_sqkm": 198.6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.86,
+              6.925
+            ],
+            [
+              79.935,
+              6.925
+            ],
+            [
+              80.005,
+              6.915
+            ],
+            [
+              80.065,
+              6.895
+            ],
+            [
+              80.11,
+              6.88
+            ],
+            [
+              80.115,
+              6.918
+            ],
+            [
+              80.055,
+              6.94
+            ],
+            [
+              79.995,
+              6.965
+            ],
+            [
+              79.915,
+              6.975
+            ],
+            [
+              79.865,
+              6.975
+            ],
+            [
+              79.86,
+              6.925
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "hand_tier": 1,
+        "hand_range": "< 1.5m",
+        "risk_label": "Extreme Risk (Kalu Alluvial Swell)",
+        "risk_label_si": "අධික අවදානම (කළු ගංවතුර තැන්න)",
+        "risk_label_ta": "தீவிர ஆபத்து (களு வெள்ளச்சமவெளி)",
+        "color": "#f97316",
+        "opacity": 0.55,
+        "drainage_basin": "Kalu Ganga",
+        "coverage_sqkm": 92.4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.94,
+              6.565
+            ],
+            [
+              79.985,
+              6.565
+            ],
+            [
+              80.045,
+              6.44
+            ],
+            [
+              80.07,
+              6.44
+            ],
+            [
+              80.075,
+              6.475
+            ],
+            [
+              80.035,
+              6.485
+            ],
+            [
+              79.99,
+              6.61
+            ],
+            [
+              79.945,
+              6.608
+            ],
+            [
+              79.94,
+              6.565
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

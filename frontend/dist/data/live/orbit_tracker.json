@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "title": "Sentinel-1 SAR Real-Time Overpass Telemetry",
+    "constellation": "Copernicus Sentinel-1 (Sentinel-1A & 1C)",
+    "sensor": "C-band Synthetic Aperture Radar (SAR)",
+    "generated_at": "2026-11-16T13:08:45Z"
+  },
+  "next_overpass": {
+    "platform": "Sentinel-1A",
+    "track_id": 19,
+    "orbit_direction": "descending",
+    "pass_type": "Morning Descending Pass",
+    "timestamp_utc": "2026-11-21T00:25:51Z",
+    "timestamp_ist": "2026-11-21 05:55:51 IST",
+    "seconds_remaining": 386225,
+    "countdown_formatted": "4d 11h 17m 5s",
+    "acquisition_mode": "IW (Interferometric Wide Swath)",
+    "polarization": "VV+VH (Dual Polarization)",
+    "swath_width_km": 250,
+    "incidence_angle": "29.1° - 46.0°",
+    "expected_ingestion_latency": "51 minutes (Copernicus CDSE NRT API)",
+    "coverage_target": "Western & Sabaragamuwa Basins (Kelani & Kalu Ganga)"
+  },
+  "satellite_telemetry": {
+    "altitude_km": 693.0,
+    "velocity_kms": 7.5,
+    "inclination_deg": 98.18,
+    "current_estimated_position": [
+      81.831,
+      65.801
+    ],
+    "orbital_status": "OPERATIONAL / ACTIVE STAC POLLING"
+  },
+  "upcoming_schedule": [
+    {
+      "track": 19,
+      "direction": "descending",
+      "utc": "2026-11-21T00:25:51Z",
+      "ist": "2026-11-21 05:55:51 IST",
+      "countdown": "4d 11h 17m 5s"
+    },
+    {
+      "track": 27,
+      "direction": "ascending",
+      "utc": "2026-11-21T12:49:28Z",
+      "ist": "2026-11-21 18:19:28 IST",
+      "countdown": "4d 23h 40m 42s"
+    }
+  ]
+}
