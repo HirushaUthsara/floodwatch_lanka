@@ -336,7 +336,7 @@ export const App: React.FC = () => {
 
         {/* Floating Layer Control Panel */}
         {layersPanelOpen && (
-          <div className="absolute top-16 right-4 z-25 pointer-events-auto animate-in fade-in zoom-in-95 duration-200">
+          <div className="absolute top-16 right-4 z-40 pointer-events-auto animate-in fade-in zoom-in-95 duration-200">
             <LayerControlPanel
               language={language}
               appMode={appMode}
@@ -350,7 +350,7 @@ export const App: React.FC = () => {
 
         {/* Dynamic River Stage Simulator (Bottom Center in Live Mode) */}
         {appMode === 'live' && (
-          <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-25 pointer-events-auto w-[92%] sm:w-auto animate-in slide-in-from-bottom-4 duration-300">
+          <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-40 pointer-events-auto w-[92%] sm:w-auto animate-in slide-in-from-bottom-4 duration-300">
             <RiverStageSimulator
               language={language}
               currentStage={currentStage}
@@ -361,7 +361,7 @@ export const App: React.FC = () => {
 
         {/* Apple-style Floating Analytics Sheet (Collapsible without crushing map canvas) */}
         {sidebarOpen && (
-          <div className="absolute top-16 left-4 bottom-6 z-25 max-w-[calc(100vw-32px)] pointer-events-auto animate-in slide-in-from-left duration-200">
+          <div className="absolute top-16 left-4 bottom-6 z-30 max-w-[calc(100vw-32px)] pointer-events-auto animate-in slide-in-from-left duration-200">
             <AnalyticsDrawer
               language={language}
               appMode={appMode}
